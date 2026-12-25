@@ -1,0 +1,520 @@
+{
+  "schema_version": "1.0.0",
+  "subject_code": "ENV",
+  "mappings": {
+    "pre-home-guards-26-q27": {
+      "question_id": "pre-home-guards-26-q27",
+      "module_id": "ENV-M003",
+      "parent_topic_id": "ENV-T02",
+      "microtopic_id": "ENV-M003",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M003-ALLIED-HOME-027"
+      ]
+    },
+    "pre-home-guards-26-q28": {
+      "question_id": "pre-home-guards-26-q28",
+      "module_id": "ENV-M005",
+      "parent_topic_id": "ENV-T03",
+      "microtopic_id": "ENV-M005",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M005-ALLIED-HOME-028"
+      ]
+    },
+    "pre-home-guards-26-q34": {
+      "question_id": "pre-home-guards-26-q34",
+      "module_id": "ENV-M017",
+      "parent_topic_id": "ENV-T08",
+      "microtopic_id": "ENV-M017",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M017-ALLIED-HOME-034"
+      ]
+    },
+    "pre-home-guards-26-q38": {
+      "question_id": "pre-home-guards-26-q38",
+      "module_id": "ENV-M026",
+      "parent_topic_id": "ENV-T11",
+      "microtopic_id": "ENV-M026",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M026-ALLIED-HOME-038"
+      ]
+    },
+    "pre-home-guards-26-q56": {
+      "question_id": "pre-home-guards-26-q56",
+      "module_id": "ENV-M025",
+      "parent_topic_id": "ENV-T11",
+      "microtopic_id": "ENV-M025",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M025-ALLIED-HOME-056"
+      ]
+    },
+    "pre-home-guards-26-q64": {
+      "question_id": "pre-home-guards-26-q64",
+      "module_id": "ENV-M025",
+      "parent_topic_id": "ENV-T11",
+      "microtopic_id": "ENV-M025",
+      "eligible_question_card": false,
+      "ineligible_reason": "2026 theme needs independent official confirmation.",
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": []
+    },
+    "pre-scr-25-q13": {
+      "question_id": "pre-scr-25-q13",
+      "module_id": "ENV-M028",
+      "parent_topic_id": "ENV-T12",
+      "microtopic_id": "ENV-M028",
+      "eligible_question_card": false,
+      "ineligible_reason": "Academic pairing B conflicts with official provisional C.",
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": []
+    },
+    "pre-scr-25-q23": {
+      "question_id": "pre-scr-25-q23",
+      "module_id": "ENV-M014",
+      "parent_topic_id": "ENV-T07",
+      "microtopic_id": "ENV-M014",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M014-ALLIED-SOIL-023"
+      ]
+    },
+    "pre-scr-25-q25": {
+      "question_id": "pre-scr-25-q25",
+      "module_id": "ENV-M001",
+      "parent_topic_id": "ENV-T01",
+      "microtopic_id": "ENV-M001",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M001-ALLIED-SOIL-025"
+      ]
+    },
+    "pre-scr-25-q31": {
+      "question_id": "pre-scr-25-q31",
+      "module_id": "ENV-M021",
+      "parent_topic_id": "ENV-T09",
+      "microtopic_id": "ENV-M021",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M021-ALLIED-SOIL-031"
+      ]
+    },
+    "pre-scr-25-q32": {
+      "question_id": "pre-scr-25-q32",
+      "module_id": "ENV-M022",
+      "parent_topic_id": "ENV-T09",
+      "microtopic_id": "ENV-M022",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M022-ALLIED-SOIL-032"
+      ]
+    },
+    "pre-scr-25-q33": {
+      "question_id": "pre-scr-25-q33",
+      "module_id": "ENV-M010",
+      "parent_topic_id": "ENV-T05",
+      "microtopic_id": "ENV-M010",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M010-ALLIED-SOIL-033"
+      ]
+    },
+    "pre-scr-25-q56": {
+      "question_id": "pre-scr-25-q56",
+      "module_id": "ENV-M001",
+      "parent_topic_id": "ENV-T01",
+      "microtopic_id": "ENV-M001",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M001-ALLIED-SOIL-056"
+      ]
+    },
+    "pre-scr-25-q64": {
+      "question_id": "pre-scr-25-q64",
+      "module_id": "ENV-M027",
+      "parent_topic_id": "ENV-T12",
+      "microtopic_id": "ENV-M027",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M027-ALLIED-SOIL-064"
+      ]
+    },
+    "upsc-pre-1681": {
+      "question_id": "upsc-pre-1681",
+      "module_id": "ENV-M020",
+      "parent_topic_id": "ENV-T09",
+      "microtopic_id": "ENV-M020",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M020-UPSC-2025-009"
+      ],
+      "answer_key_status": "secondary_key_aligned"
+    },
+    "upsc-pre-1702": {
+      "question_id": "upsc-pre-1702",
+      "module_id": "ENV-M020",
+      "parent_topic_id": "ENV-T09",
+      "microtopic_id": "ENV-M020",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M020-UPSC-2025-031",
+        "FC-ENV-M020-UPSC-2025-009"
+      ],
+      "answer_key_status": "secondary_key_aligned"
+    },
+    "upsc-pre-1795": {
+      "question_id": "upsc-pre-1795",
+      "module_id": "ENV-M025",
+      "parent_topic_id": "ENV-T11",
+      "microtopic_id": "ENV-M025",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M025-UPSC-2025-032",
+        "FC-ENV-M025-ALLIED-HOME-056"
+      ],
+      "answer_key_status": "secondary_key_aligned"
+    },
+    "upsc-pre-1796": {
+      "question_id": "upsc-pre-1796",
+      "module_id": "ENV-M025",
+      "parent_topic_id": "ENV-T11",
+      "microtopic_id": "ENV-M025",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M025-UPSC-2025-034",
+        "FC-ENV-M025-ALLIED-HOME-056",
+        "FC-ENV-M025-UPSC-2025-032"
+      ],
+      "answer_key_status": "secondary_key_aligned"
+    },
+    "upsc-pre-1757": {
+      "question_id": "upsc-pre-1757",
+      "module_id": "ENV-M018",
+      "parent_topic_id": "ENV-T08",
+      "microtopic_id": "ENV-M018",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M018-UPSC-2025-036"
+      ],
+      "answer_key_status": "secondary_key_aligned"
+    },
+    "upsc-pre-1852": {
+      "question_id": "upsc-pre-1852",
+      "module_id": "ENV-M001",
+      "parent_topic_id": "ENV-T01",
+      "microtopic_id": "ENV-M001",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M001-UPSC-2025-037",
+        "FC-ENV-M001-ALLIED-SOIL-025",
+        "FC-ENV-M001-ALLIED-SOIL-056"
+      ],
+      "answer_key_status": "secondary_key_aligned"
+    },
+    "upsc-pre-1743": {
+      "question_id": "upsc-pre-1743",
+      "module_id": "ENV-M020",
+      "parent_topic_id": "ENV-T09",
+      "microtopic_id": "ENV-M020",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M020-UPSC-2025-038",
+        "FC-ENV-M020-UPSC-2025-009",
+        "FC-ENV-M020-UPSC-2025-031"
+      ],
+      "answer_key_status": "secondary_key_aligned"
+    },
+    "upsc-pre-1853": {
+      "question_id": "upsc-pre-1853",
+      "module_id": "ENV-M012",
+      "parent_topic_id": "ENV-T06",
+      "microtopic_id": "ENV-M012",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M012-UPSC-2025-039"
+      ],
+      "answer_key_status": "secondary_key_aligned"
+    },
+    "upsc-pre-1680": {
+      "question_id": "upsc-pre-1680",
+      "module_id": "ENV-M003",
+      "parent_topic_id": "ENV-T02",
+      "microtopic_id": "ENV-M003",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M003-UPSC-2025-040",
+        "FC-ENV-M003-ALLIED-HOME-027"
+      ],
+      "answer_key_status": "secondary_key_aligned"
+    },
+    "upsc-pre-1732": {
+      "question_id": "upsc-pre-1732",
+      "module_id": "ENV-M018",
+      "parent_topic_id": "ENV-T08",
+      "microtopic_id": "ENV-M018",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M018-UPSC-2025-044",
+        "FC-ENV-M018-UPSC-2025-036"
+      ],
+      "answer_key_status": "secondary_key_aligned"
+    },
+    "upsc-pre-1721": {
+      "question_id": "upsc-pre-1721",
+      "module_id": "ENV-M001",
+      "parent_topic_id": "ENV-T01",
+      "microtopic_id": "ENV-M001",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M001-UPSC-2025-050",
+        "FC-ENV-M001-ALLIED-SOIL-025",
+        "FC-ENV-M001-ALLIED-SOIL-056",
+        "FC-ENV-M001-UPSC-2025-037"
+      ],
+      "answer_key_status": "secondary_key_aligned"
+    },
+    "upsc-pre-1742": {
+      "question_id": "upsc-pre-1742",
+      "module_id": "ENV-M001",
+      "parent_topic_id": "ENV-T01",
+      "microtopic_id": "ENV-M001",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M001-UPSC-2025-064",
+        "FC-ENV-M001-ALLIED-SOIL-025",
+        "FC-ENV-M001-ALLIED-SOIL-056",
+        "FC-ENV-M001-UPSC-2025-037",
+        "FC-ENV-M001-UPSC-2025-050"
+      ],
+      "answer_key_status": "secondary_key_aligned"
+    },
+    "upsc-pre-1703": {
+      "question_id": "upsc-pre-1703",
+      "module_id": "ENV-M016",
+      "parent_topic_id": "ENV-T08",
+      "microtopic_id": "ENV-M016",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M016-UPSC-2025-085"
+      ],
+      "answer_key_status": "secondary_key_aligned"
+    },
+    "upsc-pre-1822": {
+      "question_id": "upsc-pre-1822",
+      "module_id": "ENV-M013",
+      "parent_topic_id": "ENV-T06",
+      "microtopic_id": "ENV-M013",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M013-UPSC-2026-022"
+      ],
+      "answer_key_status": "best_estimated"
+    },
+    "upsc-pre-1851": {
+      "question_id": "upsc-pre-1851",
+      "module_id": "ENV-M028",
+      "parent_topic_id": "ENV-T12",
+      "microtopic_id": "ENV-M028",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M028-UPSC-2026-026"
+      ],
+      "answer_key_status": "best_estimated"
+    },
+    "upsc-pre-1794": {
+      "question_id": "upsc-pre-1794",
+      "module_id": "ENV-M001",
+      "parent_topic_id": "ENV-T01",
+      "microtopic_id": "ENV-M001",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M001-UPSC-2026-030",
+        "FC-ENV-M001-ALLIED-SOIL-025",
+        "FC-ENV-M001-ALLIED-SOIL-056",
+        "FC-ENV-M001-UPSC-2025-037",
+        "FC-ENV-M001-UPSC-2025-050",
+        "FC-ENV-M001-UPSC-2025-064"
+      ],
+      "answer_key_status": "best_estimated"
+    },
+    "upsc-pre-1755": {
+      "question_id": "upsc-pre-1755",
+      "module_id": "ENV-M022",
+      "parent_topic_id": "ENV-T09",
+      "microtopic_id": "ENV-M022",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M022-UPSC-2026-031",
+        "FC-ENV-M022-ALLIED-SOIL-032"
+      ],
+      "answer_key_status": "best_estimated"
+    },
+    "upsc-pre-1849": {
+      "question_id": "upsc-pre-1849",
+      "module_id": "ENV-M027",
+      "parent_topic_id": "ENV-T12",
+      "microtopic_id": "ENV-M027",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M027-UPSC-2026-032",
+        "FC-ENV-M027-ALLIED-SOIL-064"
+      ],
+      "answer_key_status": "best_estimated"
+    },
+    "upsc-pre-1627": {
+      "question_id": "upsc-pre-1627",
+      "module_id": "ENV-M015",
+      "parent_topic_id": "ENV-T07",
+      "microtopic_id": "ENV-M015",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M015-UPSC-2026-033"
+      ],
+      "answer_key_status": "best_estimated"
+    },
+    "upsc-pre-1850": {
+      "question_id": "upsc-pre-1850",
+      "module_id": "ENV-M001",
+      "parent_topic_id": "ENV-T01",
+      "microtopic_id": "ENV-M001",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M001-UPSC-2026-037",
+        "FC-ENV-M001-ALLIED-SOIL-025",
+        "FC-ENV-M001-ALLIED-SOIL-056",
+        "FC-ENV-M001-UPSC-2025-037",
+        "FC-ENV-M001-UPSC-2025-050",
+        "FC-ENV-M001-UPSC-2025-064"
+      ],
+      "answer_key_status": "best_estimated"
+    },
+    "upsc-pre-1648": {
+      "question_id": "upsc-pre-1648",
+      "module_id": "ENV-M024",
+      "parent_topic_id": "ENV-T10",
+      "microtopic_id": "ENV-M024",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M024-UPSC-2026-042"
+      ],
+      "answer_key_status": "best_estimated"
+    },
+    "upsc-pre-1756": {
+      "question_id": "upsc-pre-1756",
+      "module_id": "ENV-M001",
+      "parent_topic_id": "ENV-T01",
+      "microtopic_id": "ENV-M001",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M001-UPSC-2026-057",
+        "FC-ENV-M001-ALLIED-SOIL-025",
+        "FC-ENV-M001-ALLIED-SOIL-056",
+        "FC-ENV-M001-UPSC-2025-037",
+        "FC-ENV-M001-UPSC-2025-050",
+        "FC-ENV-M001-UPSC-2025-064"
+      ],
+      "answer_key_status": "best_estimated"
+    },
+    "upsc-pre-1664": {
+      "question_id": "upsc-pre-1664",
+      "module_id": "ENV-M022",
+      "parent_topic_id": "ENV-T09",
+      "microtopic_id": "ENV-M022",
+      "eligible_question_card": true,
+      "ineligible_reason": null,
+      "mapping_level": "exact_module",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M022-UPSC-2026-070",
+        "FC-ENV-M022-ALLIED-SOIL-032",
+        "FC-ENV-M022-UPSC-2026-031"
+      ],
+      "answer_key_status": "best_estimated"
+    },
+    "upsc-cse-2020-gs1-a-q095": {
+      "question_id": "upsc-cse-2020-gs1-a-q095",
+      "module_id": "ENV-M012",
+      "parent_topic_id": "ENV-T06",
+      "microtopic_id": "ENV-M012",
+      "eligible_question_card": false,
+      "ineligible_reason": "new secondary-source question pending editorial review",
+      "mapping_level": "reviewed_existing_concept",
+      "recommended_concept_card_ids": [
+        "FC-ENV-M012-UPSC-2025-039"
+      ],
+      "answer_key_status": "secondary_unverified"
+    }
+  },
+  "total_questions": 38,
+  "eligible_question_cards": 12
+}

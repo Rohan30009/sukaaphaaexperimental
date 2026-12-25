@@ -1,0 +1,142 @@
+exam,source_position_candidate,page,nearest_question_id,stem_score,review_status,option_order_candidate
+Assistant Manager – AEGCL,4,2,nda-2023-2-gat-q83,0.362,needs_review,
+Assistant Manager – AEGCL,28,6,capf-2025-q117,0.41,needs_review,
+Assistant Manager – AEGCL,63,12,pre-am-aegcl-23-q63,0.941,needs_review,
+Assistant Manager – AEGCL,71,14,pre-am-aegcl-23-q71,0.646,needs_review,
+Assistant Manager – APDCL,1,2,upsc-pre-1768,0.199,needs_review,
+Assistant Manager – APDCL,2,2,upsc-pre-9,0.269,needs_review,
+Assistant Manager – APDCL,3,2,upsc-pre-2183,0.254,needs_review,
+Assistant Manager – APDCL,5,2,upsc-pre-1948,0.18,needs_review,
+Assistant Manager – APDCL,12,3,upsc-pre-2301,0.351,needs_review,
+Assistant Manager – APDCL,42,10,pre-je-soil-25-q26,0.261,needs_review,
+Assistant Manager – APDCL,43,10,pre-cce-2001-q15,0.225,needs_review,
+Assistant Manager – APDCL,44,10,upsc-pre-2503,0.177,needs_review,
+Assistant Manager – APDCL,85,15,pre-cce-2013-q14,0.31,needs_review,
+Assistant Manager – APDCL,86,15,upsc-pre-811,0.263,needs_review,
+Assistant Manager – APDCL,87,15,capf-2019-q82,0.266,needs_review,
+Assistant Manager – APDCL,88,15,cds-disha-misc-q167,0.375,needs_review,
+Assistant Manager (HR) – APDCL,19,5,upsc-pre-2171,0.196,needs_review,
+Assistant Manager (HR) – APDCL,69,13,capf-2021-q75,0.297,needs_review,
+Assistant Manager (HR) – APDCL,71,13,capf-2018-q123,0.283,needs_review,
+Assistant Manager – APGCL,23,4,upsc-pre-1870,0.401,needs_review,
+Assistant Manager – APGCL,4,8,nda-2023-1-gat-q146,0.507,needs_review,
+Assistant Manager – APGCL,53,9,capf-2025-q117,0.335,needs_review,
+Assistant Manager – APGCL,54,9,upsc-pre-1237,0.139,needs_review,
+Cultural Development Officer,72,11,capf-2019-q82,0.45,needs_review,
+Forest Ranger,2,2,pre-forest-ranger-25-q2,0.874,strong_stem_and_option_candidate,ABCD
+Forest Ranger,9,4,pre-forest-ranger-25-q9,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,10,4,pre-forest-ranger-25-q10,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,11,4,pre-forest-ranger-25-q11,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,12,4,pre-forest-ranger-25-q12,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,13,4,pre-forest-ranger-25-q13,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,14,4,pre-forest-ranger-25-q14,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,19,5,pre-forest-ranger-25-q19,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,20,5,pre-forest-ranger-25-q20,1.0,needs_review,
+Forest Ranger,21,5,pre-forest-ranger-25-q21,1.0,needs_review,
+Forest Ranger,23,5,pre-forest-ranger-25-q23,0.857,strong_stem_and_option_candidate,ABCD
+Forest Ranger,24,6,pre-forest-ranger-25-q24,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,25,6,pre-forest-ranger-25-q25,0.958,strong_stem_and_option_candidate,ABCD
+Forest Ranger,27,6,pre-forest-ranger-25-q27,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,28,6,cds-disha-geography-q185,0.295,needs_review,
+Forest Ranger,29,6,pre-forest-ranger-25-q29,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,30,6,pre-forest-ranger-25-q30,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,44,8,pre-forest-ranger-25-q44,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,47,8,pre-forest-ranger-25-q47,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,48,9,pre-forest-ranger-25-q48,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,49,9,pre-forest-ranger-25-q49,0.999,strong_stem_and_option_candidate,ABCD
+Forest Ranger,50,9,pre-forest-ranger-25-q50,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,51,9,pre-jipro-23-q43,0.261,needs_review,
+Forest Ranger,52,9,pre-forest-ranger-25-q52,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,53,9,pre-forest-ranger-25-q53,1.0,needs_review,
+Forest Ranger,79,13,pre-forest-ranger-25-q79,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,81,13,pre-forest-ranger-25-q81,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,82,13,pre-forest-ranger-25-q82,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,83,13,pre-forest-ranger-25-q83,0.996,strong_stem_and_option_candidate,ABCD
+Forest Ranger,88,14,pre-forest-ranger-25-q88,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,89,14,pre-forest-ranger-25-q89,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,90,14,pre-forest-ranger-25-q90,1.0,needs_review,
+Forest Ranger,92,14,pre-forest-ranger-25-q92,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,93,15,pre-forest-ranger-25-q93,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,99,15,pre-forest-ranger-25-q99,1.0,strong_stem_and_option_candidate,ABCD
+Forest Ranger,100,15,pre-forest-ranger-25-q100,1.0,strong_stem_and_option_candidate,ABCD
+"Excise recruitment – General Awareness, Acts & Rules",61,9,cds-disha-gk-q121,0.277,needs_review,
+"Excise recruitment – General Awareness, Acts & Rules",63,10,upsc-pre-1525,0.292,needs_review,
+"Excise recruitment – General Awareness, Acts & Rules",90,14,pre-cce-2011-q73,0.27,needs_review,
+Assistant Engineer – PHE,82,19,pre-jaa-25-q57,0.963,needs_review,
+Assistant Director – Cottage Industries,3,2,pre-adci-25-q3,1.0,strong_stem_and_option_candidate,ABCD
+Assistant Director – Cottage Industries,5,2,pre-adci-25-q5,1.0,strong_stem_and_option_candidate,ABCD
+Assistant Director – Cottage Industries,55,13,pre-cce-2011-q86,0.361,needs_review,
+Assistant Director – Cottage Industries,75,16,cds-disha-history-q265,0.162,needs_review,
+Assistant Geologist,2,2,pre-ast-geologist-26-q2,1.0,strong_stem_and_option_candidate,ABCD
+Assistant Geologist,58,14,pre-ast-geologist-26-q58,1.0,strong_stem_and_option_candidate,ABCD
+Junior Manager – AEGCL,33,6,pre-scr-25-q60,0.33,needs_review,
+Junior Manager – AEGCL,34,6,pre-jm-aegcl-23-q34,1.0,strong_stem_and_option_candidate,ABCD
+Junior Manager – AEGCL,35,6,pre-je-soil-25-q43,0.19,needs_review,
+Junior Manager – AEGCL,36,6,upsc-pre-6,0.227,needs_review,
+Junior Manager – AEGCL,1,8,cds-2026-2-q67,0.224,needs_review,
+Junior Manager – AEGCL,63,9,cds-disha-gk-q174,0.239,needs_review,
+Junior Manager – AEGCL,64,9,cds-disha-polity-q305,0.309,needs_review,
+Junior Manager – AEGCL,91,13,pre-mvi-24-q95,0.231,needs_review,
+Junior Manager – APGCL,37,6,pre-mvi-24-q8,0.285,needs_review,
+Junior Manager – APGCL,38,6,upsc-pre-1901,0.305,needs_review,
+Junior Manager – APGCL,40,6,pre-cce-2014-q39,0.334,needs_review,
+Junior Manager – APGCL,70,11,pre-aao-aegcl-25-q45,0.177,needs_review,
+Junior Manager – APGCL,71,11,upsc-pre-1348,0.236,needs_review,
+Junior Manager – APGCL,72,11,cds-disha-biology-q229,0.339,needs_review,
+Junior Manager – APGCL,84,12,pre-jm-apgcl-23-q81,1.0,strong_stem_and_option_candidate,ABCD
+Junior Manager – APGCL,90,13,pre-jm-apgcl-23-q90,1.0,strong_stem_and_option_candidate,ABCD
+Junior Manager – APGCL,93,13,pre-jm-apgcl-23-q93,1.0,needs_review,
+Junior Manager – APGCL,100,14,pre-jm-apgcl-23-q100,1.0,strong_stem_and_option_candidate,ABCD
+Home Guards,1,2,pre-je-phe-25-q5,0.462,needs_review,
+Home Guards,42,9,pre-home-guards-26-q42,1.0,strong_stem_and_option_candidate,ABCD
+Home Guards,44,9,pre-home-guards-26-q44,1.0,needs_review,
+Home Guards,49,10,pre-home-guards-26-q49,1.0,strong_stem_and_option_candidate,ABCD
+Home Guards,50,10,nda-2024-1-gat-q70,0.253,needs_review,
+Home Guards,67,13,pre-jm-apgcl-23-q95,0.312,needs_review,
+Home Guards,68,13,pre-home-guards-26-q68,1.0,strong_stem_and_option_candidate,ABCD
+Home Guards,69,13,pre-jipro-23-q99,1.0,needs_review,
+Home Guards,87,16,pre-home-guards-26-q87,1.0,strong_stem_and_option_candidate,ABCD
+Home Guards,89,17,pre-home-guards-26-q89,1.0,strong_stem_and_option_candidate,ABCD
+Home Guards,90,17,pre-cce-1998-q36,0.544,needs_review,
+Home Guards,91,17,cds-2026-1-q57,0.262,needs_review,
+Inspector of Statistics,61,11,cds-disha-physics-q36,0.214,needs_review,
+Inspector of Schools,11,4,pre-inspt-of-schools-25-q11,0.978,needs_review,
+Inspector of Schools,41,10,pre-inspt-of-schools-25-q41,0.599,needs_review,
+Inspector of Schools,44,11,pre-inspt-of-schools-25-q44,0.969,needs_review,
+Inspector of Schools,46,11,pre-inspt-of-schools-25-q46,0.963,strong_stem_and_option_candidate,ABCD
+Inspector of Schools,8,12,pre-inspt-of-schools-25-q48,0.965,strong_stem_and_option_candidate,ABCD
+Inspector of Schools,55,13,upsc-pre-1710,0.975,needs_review,
+Inspector of Schools,57,14,pre-inspt-of-schools-25-q57,0.932,strong_stem_and_option_candidate,ABCD
+Junior Manager – APDCL,2,6,pre-jm-apdcl-23-q42,0.713,needs_review,
+Assistant Accounts Officer – APDCL,1,2,pre-aao-apdcl-24-q3,0.888,strong_stem_and_option_candidate,ABCD
+Assistant Accounts Officer – APDCL,7,3,pre-aao-apdcl-24-q7,0.936,strong_stem_and_option_candidate,ABCD
+Assistant Accounts Officer – APDCL,10,4,pre-aao-apdcl-24-q10,1.0,needs_review,
+Assistant Accounts Officer – APDCL,12,4,pre-aao-apdcl-24-q12,1.0,strong_stem_and_option_candidate,ABCD
+Assistant Accounts Officer – APDCL,14,5,pre-aao-apdcl-24-q14,1.0,strong_stem_and_option_candidate,ABCD
+Assistant Accounts Officer – APDCL,16,5,pre-aao-apdcl-24-q16,1.0,strong_stem_and_option_candidate,ABCD
+Assistant Accounts Officer – APDCL,20,6,pre-aao-apdcl-24-q20,0.895,strong_stem_and_option_candidate,ABCD
+Assistant Accounts Officer – APDCL,21,6,pre-aao-apdcl-24-q21,1.0,strong_stem_and_option_candidate,ABCD
+Assistant Accounts Officer – APDCL,22,7,pre-aao-apdcl-24-q22,1.0,strong_stem_and_option_candidate,ABCD
+Assistant Accounts Officer – APDCL,25,8,pre-aao-apdcl-24-q25,1.0,strong_stem_and_option_candidate,ABCD
+Assistant Accounts Officer – APDCL,31,9,pre-aao-apdcl-24-q31,1.0,strong_stem_and_option_candidate,ABCD
+Assistant Accounts Officer – APDCL,39,11,pre-aao-apdcl-24-q39,1.0,strong_stem_and_option_candidate,ABCD
+Assistant Accounts Officer – APDCL,44,13,pre-aao-apdcl-24-q44,1.0,needs_review,
+Assistant Accounts Officer – APDCL,45,13,pre-aao-apdcl-24-q45,1.0,strong_stem_and_option_candidate,ABCD
+Assistant Accounts Officer – APDCL,46,13,pre-aao-apdcl-24-q46,1.0,strong_stem_and_option_candidate,ABCD
+Assistant Accounts Officer – APDCL,48,14,pre-aao-apdcl-24-q48,1.0,needs_review,
+Assistant Accounts Officer – APDCL,50,14,pre-aao-apdcl-24-q50,1.0,strong_stem_and_option_candidate,ABCD
+Assistant Accounts Officer – AEGCL,8,3,pre-aao-aegcl-25-q8,1.0,strong_stem_and_option_candidate,ABCD
+Assistant Accounts Officer – AEGCL,3,7,pre-aao-aegcl-25-q22,0.638,needs_review,
+Assistant Accounts Officer – AEGCL,26,9,pre-aao-aegcl-25-q26,1.0,strong_stem_and_option_candidate,ABCD
+Assistant Accounts Officer – AEGCL,30,10,pre-aao-aegcl-25-q30,1.0,strong_stem_and_option_candidate,ABCD
+Assistant Accounts Officer – AEGCL,32,10,pre-aao-aegcl-25-q32,1.0,strong_stem_and_option_candidate,ABCD
+Assistant Accounts Officer – AEGCL,33,10,pre-aao-aegcl-25-q33,1.0,strong_stem_and_option_candidate,ABCD
+Assistant Accounts Officer – AEGCL,40,12,pre-aao-aegcl-25-q40,0.824,needs_review,
+Assistant Accounts Officer – AEGCL,43,13,pre-aao-aegcl-25-q43,1.0,strong_stem_and_option_candidate,ABCD
+Assistant Accounts Officer – AEGCL,44,13,pre-aao-aegcl-25-q44,1.0,needs_review,
+Assistant Accounts Officer – AEGCL,46,13,pre-aao-aegcl-25-q46,1.0,needs_review,
+Assistant Accounts Officer – AEGCL,47,14,pre-aao-aegcl-25-q47,1.0,strong_stem_and_option_candidate,ABCD
+Soil Conservation Ranger,4,2,pre-scr-25-q4,0.517,needs_review,
+Soil Conservation Ranger,10,3,pre-scr-25-q10,0.998,needs_review,
+Soil Conservation Ranger,43,10,upsc-pre-337,0.551,needs_review,
+Urban Technical Officer,5,18,pre-urban-tech-23-q85,0.256,needs_review,

@@ -1,0 +1,889 @@
+{
+  "schema_version": "1.0.0",
+  "subject_code": "ENV",
+  "subject_name": "Environment",
+  "cards": [
+    {
+      "card_id": "FC-ENV-M003-ALLIED-HOME-027",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T02",
+      "microtopic_id": "ENV-M003",
+      "child_concept_id": null,
+      "card_category": "core_concept",
+      "front": "Explain Omnivores and trophic levels.",
+      "back": "Omnivores eat organisms at different trophic levels. Producers occupy the first trophic level; detritivores feed on dead organic matter.",
+      "explanation": "Omnivores eat organisms at different trophic levels. Producers occupy the first trophic level; detritivores feed on dead organic matter.",
+      "recall_module_id": "ENV-M003",
+      "module_title": "Food Chains, Food Webs, Energy Flow & Ecological Pyramids",
+      "related_question_ids": [
+        "pre-home-guards-26-q27"
+      ],
+      "difficulty": "medium",
+      "source_reference": "https://apsc.nic.in/misc_2026/Home_Guards_Paper-I_Answerkey_02_2026.pdf · academic explanation (provisional exam key)",
+      "further_reading": "ENV-M003 · Concept Revision",
+      "verification_status": "academic_reviewed_provisional_key",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "APSC Allied"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M005-ALLIED-HOME-028",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T03",
+      "microtopic_id": "ENV-M005",
+      "child_concept_id": null,
+      "card_category": "core_concept",
+      "front": "Explain Nitrogen-cycle bacteria.",
+      "back": "Nitrobacter oxidizes nitrite to nitrate; Nitrosomonas oxidizes ammonia to nitrite. Rhizobium and Azotobacter fix atmospheric nitrogen.",
+      "explanation": "Nitrobacter oxidizes nitrite to nitrate; Nitrosomonas oxidizes ammonia to nitrite. Rhizobium and Azotobacter fix atmospheric nitrogen.",
+      "recall_module_id": "ENV-M005",
+      "module_title": "Gaseous Cycles: Water, Carbon, Nitrogen & Oxygen",
+      "related_question_ids": [
+        "pre-home-guards-26-q28"
+      ],
+      "difficulty": "medium",
+      "source_reference": "https://apsc.nic.in/misc_2026/Home_Guards_Paper-I_Answerkey_02_2026.pdf · academic explanation (provisional exam key)",
+      "further_reading": "ENV-M005 · Concept Revision",
+      "verification_status": "academic_reviewed_provisional_key",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "APSC Allied"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M017-ALLIED-HOME-034",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T08",
+      "microtopic_id": "ENV-M017",
+      "child_concept_id": null,
+      "card_category": "core_concept",
+      "front": "Explain Nitrates and methaemoglobinaemia.",
+      "back": "Nitrate can be converted to nitrite, which oxidizes haemoglobin and reduces its capacity to carry oxygen, causing methaemoglobinaemia.",
+      "explanation": "Nitrate can be converted to nitrite, which oxidizes haemoglobin and reduces its capacity to carry oxygen, causing methaemoglobinaemia.",
+      "recall_module_id": "ENV-M017",
+      "module_title": "Water Pollution, Eutrophication, BOD/COD & Heavy Metals",
+      "related_question_ids": [
+        "pre-home-guards-26-q34"
+      ],
+      "difficulty": "medium",
+      "source_reference": "https://apsc.nic.in/misc_2026/Home_Guards_Paper-I_Answerkey_02_2026.pdf · academic explanation (provisional exam key)",
+      "further_reading": "ENV-M017 · Concept Revision",
+      "verification_status": "academic_reviewed_provisional_key",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "APSC Allied"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M026-ALLIED-HOME-038",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T11",
+      "microtopic_id": "ENV-M026",
+      "child_concept_id": null,
+      "card_category": "core_concept",
+      "front": "Explain Vienna, Stockholm, Rotterdam and Basel conventions.",
+      "back": "Stockholm controls persistent organic pollutants, not greenhouse gas releases. Vienna concerns ozone; Rotterdam hazardous chemicals trade; Basel transboundary hazardous wastes.",
+      "explanation": "Stockholm controls persistent organic pollutants, not greenhouse gas releases. Vienna concerns ozone; Rotterdam hazardous chemicals trade; Basel transboundary hazardous wastes.",
+      "recall_module_id": "ENV-M026",
+      "module_title": "Biodiversity Conventions: CBD, Nagoya/Cartagena, CITES, CMS & Basel/Rotterdam/Stockholm",
+      "related_question_ids": [
+        "pre-home-guards-26-q38"
+      ],
+      "difficulty": "medium",
+      "source_reference": "https://apsc.nic.in/misc_2026/Home_Guards_Paper-I_Answerkey_02_2026.pdf · academic explanation (provisional exam key)",
+      "further_reading": "ENV-M026 · Concept Revision",
+      "verification_status": "academic_reviewed_provisional_key",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "APSC Allied"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M025-ALLIED-HOME-056",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T11",
+      "microtopic_id": "ENV-M025",
+      "child_concept_id": null,
+      "card_category": "core_concept",
+      "front": "Explain COP30 host.",
+      "back": "COP30 was hosted in Belém, Brazil, in 2025. Azerbaijan hosted COP29, UAE COP28 and Egypt COP27.",
+      "explanation": "COP30 was hosted in Belém, Brazil, in 2025. Azerbaijan hosted COP29, UAE COP28 and Egypt COP27.",
+      "recall_module_id": "ENV-M025",
+      "module_title": "UNFCCC, Kyoto Protocol, Paris Agreement & Major COPs",
+      "related_question_ids": [
+        "pre-home-guards-26-q56"
+      ],
+      "difficulty": "medium",
+      "source_reference": "https://apsc.nic.in/misc_2026/Home_Guards_Paper-I_Answerkey_02_2026.pdf · academic explanation (provisional exam key)",
+      "further_reading": "ENV-M025 · Concept Revision",
+      "verification_status": "academic_reviewed_provisional_key",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "APSC Allied"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M014-ALLIED-SOIL-023",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T07",
+      "microtopic_id": "ENV-M014",
+      "child_concept_id": null,
+      "card_category": "core_concept",
+      "front": "Explain Wetland ecosystem services.",
+      "back": "Wetlands store carbon, cycle nutrients and can filter water. They often moderate local temperature rather than inherently increasing land-surface temperature.",
+      "explanation": "Wetlands store carbon, cycle nutrients and can filter water. They often moderate local temperature rather than inherently increasing land-surface temperature.",
+      "recall_module_id": "ENV-M014",
+      "module_title": "Wetlands, Ramsar Convention & Montreux Record",
+      "related_question_ids": [
+        "pre-scr-25-q23"
+      ],
+      "difficulty": "medium",
+      "source_reference": "https://media.9curry.com/uploads/attachment/attachment/84171/apsc-apsc-soil-conservation-ranger-answer-key-2026-provisional-answer-key-pdf-535384.pdf · academic explanation (provisional exam key)",
+      "further_reading": "ENV-M014 · Concept Revision",
+      "verification_status": "academic_reviewed_provisional_key",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "APSC Allied"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M001-ALLIED-SOIL-025",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T01",
+      "microtopic_id": "ENV-M001",
+      "child_concept_id": null,
+      "card_category": "core_concept",
+      "front": "Explain Tragedy of commons.",
+      "back": "Hardin's tragedy of the commons describes the potential depletion of shared resources through individually rational but collectively harmful choices.",
+      "explanation": "Hardin's tragedy of the commons describes the potential depletion of shared resources through individually rational but collectively harmful choices.",
+      "recall_module_id": "ENV-M001",
+      "module_title": "Environment, Habitat, Niche & Ecosystem Components",
+      "related_question_ids": [
+        "pre-scr-25-q25"
+      ],
+      "difficulty": "medium",
+      "source_reference": "https://media.9curry.com/uploads/attachment/attachment/84171/apsc-apsc-soil-conservation-ranger-answer-key-2026-provisional-answer-key-pdf-535384.pdf · academic explanation (provisional exam key)",
+      "further_reading": "ENV-M001 · Concept Revision",
+      "verification_status": "academic_reviewed_provisional_key",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "APSC Allied"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M021-ALLIED-SOIL-031",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T09",
+      "microtopic_id": "ENV-M021",
+      "child_concept_id": null,
+      "card_category": "core_concept",
+      "front": "Explain Stratospheric ozone.",
+      "back": "The stratospheric ozone layer absorbs much harmful ultraviolet radiation, particularly UV-B and UV-C.",
+      "explanation": "The stratospheric ozone layer absorbs much harmful ultraviolet radiation, particularly UV-B and UV-C.",
+      "recall_module_id": "ENV-M021",
+      "module_title": "Ozone Layer Depletion, Polar Vortex & Montreal Protocol",
+      "related_question_ids": [
+        "pre-scr-25-q31"
+      ],
+      "difficulty": "medium",
+      "source_reference": "https://media.9curry.com/uploads/attachment/attachment/84171/apsc-apsc-soil-conservation-ranger-answer-key-2026-provisional-answer-key-pdf-535384.pdf · academic explanation (provisional exam key)",
+      "further_reading": "ENV-M021 · Concept Revision",
+      "verification_status": "academic_reviewed_provisional_key",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "APSC Allied"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M022-ALLIED-SOIL-032",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T09",
+      "microtopic_id": "ENV-M022",
+      "child_concept_id": null,
+      "card_category": "core_concept",
+      "front": "Explain Emissions trading.",
+      "back": "Cap-and-trade sets an emissions cap and permits trading of allowances. A carbon tax instead fixes a price per unit of emissions.",
+      "explanation": "Cap-and-trade sets an emissions cap and permits trading of allowances. A carbon tax instead fixes a price per unit of emissions.",
+      "recall_module_id": "ENV-M022",
+      "module_title": "Climate Change Impacts, IPCC Reports & Mitigation (Carbon Markets/Renewables)",
+      "related_question_ids": [
+        "pre-scr-25-q32"
+      ],
+      "difficulty": "medium",
+      "source_reference": "https://media.9curry.com/uploads/attachment/attachment/84171/apsc-apsc-soil-conservation-ranger-answer-key-2026-provisional-answer-key-pdf-535384.pdf · academic explanation (provisional exam key)",
+      "further_reading": "ENV-M022 · Concept Revision",
+      "verification_status": "academic_reviewed_provisional_key",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "APSC Allied"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M010-ALLIED-SOIL-033",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T05",
+      "microtopic_id": "ENV-M010",
+      "child_concept_id": null,
+      "card_category": "core_concept",
+      "front": "Explain Western Ghats flagship fauna.",
+      "back": "The king cobra is a prominent Western Ghats conservation species; the red panda occurs in eastern Himalayas, Asiatic lion in Gujarat and Ganges dolphin in river systems.",
+      "explanation": "The king cobra is a prominent Western Ghats conservation species; the red panda occurs in eastern Himalayas, Asiatic lion in Gujarat and Ganges dolphin in river systems.",
+      "recall_module_id": "ENV-M010",
+      "module_title": "IUCN Red List, Flagship/Keystone Species & Invasive Alien Species",
+      "related_question_ids": [
+        "pre-scr-25-q33"
+      ],
+      "difficulty": "medium",
+      "source_reference": "https://media.9curry.com/uploads/attachment/attachment/84171/apsc-apsc-soil-conservation-ranger-answer-key-2026-provisional-answer-key-pdf-535384.pdf · academic explanation (provisional exam key)",
+      "further_reading": "ENV-M010 · Concept Revision",
+      "verification_status": "academic_reviewed_provisional_key",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "APSC Allied"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M001-ALLIED-SOIL-056",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T01",
+      "microtopic_id": "ENV-M001",
+      "child_concept_id": null,
+      "card_category": "core_concept",
+      "front": "Explain 2025 Earth Day theme.",
+      "back": "Earth Day 2025 used the theme ‘Our Power, Our Planet’, emphasizing renewable energy.",
+      "explanation": "Earth Day 2025 used the theme ‘Our Power, Our Planet’, emphasizing renewable energy.",
+      "recall_module_id": "ENV-M001",
+      "module_title": "Environment, Habitat, Niche & Ecosystem Components",
+      "related_question_ids": [
+        "pre-scr-25-q56"
+      ],
+      "difficulty": "medium",
+      "source_reference": "https://media.9curry.com/uploads/attachment/attachment/84171/apsc-apsc-soil-conservation-ranger-answer-key-2026-provisional-answer-key-pdf-535384.pdf · academic explanation (provisional exam key)",
+      "further_reading": "ENV-M001 · Concept Revision",
+      "verification_status": "academic_reviewed_provisional_key",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "APSC Allied"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M027-ALLIED-SOIL-064",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T12",
+      "microtopic_id": "ENV-M027",
+      "child_concept_id": null,
+      "card_category": "core_concept",
+      "front": "Explain Assam UNESCO natural sites.",
+      "back": "Kaziranga and Manas are UNESCO World Heritage Sites; Nameri and Dehing Patkai are not inscribed on the World Heritage List as of the paper.",
+      "explanation": "Kaziranga and Manas are UNESCO World Heritage Sites; Nameri and Dehing Patkai are not inscribed on the World Heritage List as of the paper.",
+      "recall_module_id": "ENV-M027",
+      "module_title": "Assam's National Parks, Wildlife Sanctuaries, Tiger & Elephant Reserves",
+      "related_question_ids": [
+        "pre-scr-25-q64"
+      ],
+      "difficulty": "medium",
+      "source_reference": "https://media.9curry.com/uploads/attachment/attachment/84171/apsc-apsc-soil-conservation-ranger-answer-key-2026-provisional-answer-key-pdf-535384.pdf · academic explanation (provisional exam key)",
+      "further_reading": "ENV-M027 · Concept Revision",
+      "verification_status": "academic_reviewed_provisional_key",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "APSC Allied"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M020-UPSC-2025-009",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T09",
+      "microtopic_id": "ENV-M020",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2025 · Set A Q9: Explain the reasoning for the correct choice.\nConsider the following statements: \nStatement I: Circular economy reduces the emissions of greenhouse gases. \nStatement II: Circular economy reduces the use of raw materials as inputs. \nStatement III: Circular economy reduces wastage in the production process.\nWhich one of the following is correct in respect of the above statements?\nA. Both Statement II and Statement III are correct and both of them explain Statement I\nB. Both Statement II and Statement III are correct but only one of them explains Statement I\nC. Only one of the Statements II and III is correct and that explains Statement I\nD. Neither Statement II nor Statement III is correct",
+      "back": "Both Statement II and Statement III are correct and both of them explain Statement I. Supplied secondary key (not official): A. A circular economy reduces GHG emissions by promoting reuse, recycling, and longer product life cycles, thereby lowering the need for raw material extraction and reducing industrial waste. Less extraction and waste mean lower energy use, leading to fewer emissions. It replaces the traditional linear model of \"take-make-dispose\" with a closed-loop…",
+      "explanation": "Supplied secondary key (not official): A. A circular economy reduces GHG emissions by promoting reuse, recycling, and longer product life cycles, thereby lowering the need for raw material extraction and reducing industrial waste. Less extraction and waste mean lower energy use, leading to fewer emissions. It replaces the traditional linear model of \"take-make-dispose\" with a closed-loop system that prioritises resource efficiency, environmental sustainability, and long-term economic resilience.",
+      "recall_module_id": "ENV-M020",
+      "module_title": "Greenhouse Effect, GHGs, Global Warming Potential & Radiative Forcing",
+      "related_question_ids": [
+        "upsc-pre-1681"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2025, Set A, Q9 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M020 · Concept Revision",
+      "verification_status": "secondary_key_aligned",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M020-UPSC-2025-031",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T09",
+      "microtopic_id": "ENV-M020",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2025 · Set A Q31: Explain the reasoning for the correct choice.\nConsider the following statements: \nStatement I: Studies indicate that carbon dioxide emissions from cement industry account for more than 5% of global carbon emissions. \nStatement II: Silica-bearing clay is mixed with limestone while manufacturing cement. \nStatement III: Limestone is converted into lime during clinker production for cement manufacturing.\nWhich one of the following is correct in respect of the above statements?\nA. Both Statement II and Statement III are correct and both of them explain Statement I\nB. Both Statement II and Statement III are correct but only one of them explains Statement I.\nC. Only one of the Statements II and III is correct, and that explains Statement I\nD. Neither Statement II nor Statement III is correct",
+      "back": "Both Statement II and Statement III are correct but only one of them explains Statement I.. Supplied secondary key (not official): B. Statement 1 is correct: Global cement manufacturing is responsible for about 8% of the world's total CO2 emissions. The cement industry contributes significantly to global CO2 emissions – both from fuel combustion and from chemical processes such as calcination (heating limestone). Statement 2 is correct: In cement manufacturing, limestone…",
+      "explanation": "Supplied secondary key (not official): B. Statement 1 is correct: Global cement manufacturing is responsible for about 8% of the world's total CO2 emissions. The cement industry contributes significantly to global CO2 emissions – both from fuel combustion and from chemical processes such as calcination (heating limestone). Statement 2 is correct: In cement manufacturing, limestone (CaCO3) is mixed with clay (which contains silica, alumina, etc.) before heating to form clinker. Statement 3 is correct and explains statement 1: Limestone is converted into lime during clinker production for cement manufacturing. This refers to the calcination process: CaCO3 (limestone) → CaO (lime) + CO2. This process releases a significant amount of CO2, which directly explains Statement I. Clinker is the primary component of cement and is extremely carbon-intensive, accounting for 90% of overall cement emissions.",
+      "recall_module_id": "ENV-M020",
+      "module_title": "Greenhouse Effect, GHGs, Global Warming Potential & Radiative Forcing",
+      "related_question_ids": [
+        "upsc-pre-1702"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2025, Set A, Q31 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M020 · Concept Revision",
+      "verification_status": "secondary_key_aligned",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M025-UPSC-2025-032",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T11",
+      "microtopic_id": "ENV-M025",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2025 · Set A Q32: Explain the reasoning for the correct choice.\nConsider the following statements: \nStatement I: At the 28th United Nations Climate Change Conference (COP28), India refrained from signing the 'Declaration on Climate and Health'. \nStatement II: The COP28 Declaration on Climate and Health is a binding declaration; and if signed, it becomes mandatory to decarbonise health sector. \nStatement III: If India's health sector is decarbonised, the resilience of its healthcare system may be compromised.\nWhich one of the following is correct in respect of the above statements?\nA. Both Statement II and Statement III are correct and both of them explain Statement I\nB. Both Statement II and Statement III are correct but only one of them explains Statement I\nC. Only one of the Statements II and III is correct and that explains Statement I\nD. Neither",
+      "back": "Only one of the Statements II and III is correct and that explains Statement I. Supplied secondary key (not official): C. Statement II nor Statement III is correct Statement I is correct: At COP28 (Dubai), the UAE Declaration on Climate and Health was launched to integrate health into climate action. It aimed to promote sustainable practices within the health sector to contribute to broader climate goals. India refrained from signing the declaration. Statement II is…",
+      "explanation": "Supplied secondary key (not official): C. Statement II nor Statement III is correct Statement I is correct: At COP28 (Dubai), the UAE Declaration on Climate and Health was launched to integrate health into climate action. It aimed to promote sustainable practices within the health sector to contribute to broader climate goals. India refrained from signing the declaration. Statement II is incorrect: The declaration is non-binding and serves as a voluntary commitment for countries to consider health in their climate policies, but does not impose legal obligations. Statement III is correct and explains statement I: The declaration included reducing GHGs in healthcare infrastructure cooling applications. India expressed concerns that GHG reductions in cooling in the health sector could hinder its ability to meet growing demand for medical services, particularly in remote and underserved areas.",
+      "recall_module_id": "ENV-M025",
+      "module_title": "UNFCCC, Kyoto Protocol, Paris Agreement & Major COPs",
+      "related_question_ids": [
+        "upsc-pre-1795"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2025, Set A, Q32 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M025 · Concept Revision",
+      "verification_status": "secondary_key_aligned",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M025-UPSC-2025-034",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T11",
+      "microtopic_id": "ENV-M025",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2025 · Set A Q34: Explain the reasoning for the correct choice.\nConsider the following statements: \nStatement I: Article 6 of the Paris Agreement on climate change is frequently discussed in global discussions on sustainable development and climate change. \nStatement II: Article 6 of the Paris Agreement on climate change sets out the principles of carbon markets. \nStatement III: Article 6 of the Paris Agreement on climate change intends to promote inter-country non-market strategies to reach their climate targets.\nWhich one of the following is correct in respect of the above statements?\nA. Both Statement II and Statement III are correct and both of them explain Statement I\nB. Both Statement II and Statement III are correct but only one of them explains Statement I\nC. Only one of the Statements II and III is correct and that explains Statement I\nD. Neither",
+      "back": "Both Statement II and Statement III are correct and both of them explain Statement I. Supplied secondary key (not official): A. Statement II nor Statement III is correct Statement I is correct: Article 6 is central to global climate negotiations as it provides mechanisms for international cooperation through market and non-market approaches — essential for sustainable development and climate finance. Statement II is correct: It helps countries work together to reduce…",
+      "explanation": "Supplied secondary key (not official): A. Statement II nor Statement III is correct Statement I is correct: Article 6 is central to global climate negotiations as it provides mechanisms for international cooperation through market and non-market approaches — essential for sustainable development and climate finance. Statement II is correct: It helps countries work together to reduce their carbon emissions. It sets out options for countries and companies to trade offsets, helping them meet the goals they set to reduce greenhouse gas emissions in their climate action plans, known as nationally determined contributions (NDCs). One option allows two countries to set their own terms for a bilateral carbon trading agreement, which is known as Article 6.2. The second aims to create a central, UN-managed system for countries and companies to begin offsetting their carbon emissions and trading those offsets, known as Article 6.4. Statement III is correct: Article 6.8...",
+      "recall_module_id": "ENV-M025",
+      "module_title": "UNFCCC, Kyoto Protocol, Paris Agreement & Major COPs",
+      "related_question_ids": [
+        "upsc-pre-1796"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2025, Set A, Q34 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M025 · Concept Revision",
+      "verification_status": "secondary_key_aligned",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M018-UPSC-2025-036",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T08",
+      "microtopic_id": "ENV-M018",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2025 · Set A Q36: Explain the reasoning for the correct choice.\nWith reference to 'Direct Air Capture', an emerging technology, which of the following statements is/are correct? \nI. It can be used as a way of carbon sequestration. \nII. It can be a valuable approach for plastic production and in food processing. \nIII. In aviation, it can be a source of carbon for combining with hydrogen to create synthetic low-carbon fuel.\nSelect the correct answer using the code given below:\nA. I and II only\nB. III only\nC. I, II and III\nD. None of the above statements is correct",
+      "back": "I, II and III. Supplied secondary key (not official): C. Statement 1 is correct: Direct air capture (DAC) technologies extract CO2 directly from the atmosphere at any location, unlike carbon capture, which is generally carried out at the point of emissions, such as a steel plant. The CO2 can be permanently stored in deep geological formations or used for a variety of applications. Statement 2 is correct: The CO2 captured from the air can be utilised for various industrial…",
+      "explanation": "Supplied secondary key (not official): C. Statement 1 is correct: Direct air capture (DAC) technologies extract CO2 directly from the atmosphere at any location, unlike carbon capture, which is generally carried out at the point of emissions, such as a steel plant. The CO2 can be permanently stored in deep geological formations or used for a variety of applications. Statement 2 is correct: The CO2 captured from the air can be utilised for various industrial purposes. Captured CO2 can be used as a feedstock for producing plastics (e.g., polycarbonates). In food processing, CO2 is used for carbonated beverages, cold storage, and controlled-atmosphere packaging. This provides a sustainable CO2 source for industry. Statement 3 is correct: Early commercial efforts to develop synthetic aviation fuels using captured air CO2 and hydrogen have begun, reflecting the important role these fuels could play in the sector. • PMF Concept...",
+      "recall_module_id": "ENV-M018",
+      "module_title": "Solid Waste, Plastic Pollution, E-Waste, Hazardous & Noise Pollution",
+      "related_question_ids": [
+        "upsc-pre-1757"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2025, Set A, Q36 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M018 · Concept Revision",
+      "verification_status": "secondary_key_aligned",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M001-UPSC-2025-037",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T01",
+      "microtopic_id": "ENV-M001",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2025 · Set A Q37: Explain the reasoning for the correct choice.\nRegarding Peacock tarantula (Gooty tarantula), consider the following statements: \nI. It is an omnivorous crustacean. \nII. Its natural habitat in India is only limited to some forest areas. \nIII. In its natural habitat, it is an arboreal species.\nWhich of the statements given above is/are correct?\nA. I only\nB. I and III\nC. II only\nD. II and III",
+      "back": "II and III. Supplied secondary key (not official): D. Statement 1 is incorrect: The Peacock tarantula is a spider, not a crustacean. Statements 2 and 3 are correct: This species is endemic to a small region in the Eastern Ghats of Andhra Pradesh. The Gooty tarantula is an arboreal (tree-dwelling) spider.",
+      "explanation": "Supplied secondary key (not official): D. Statement 1 is incorrect: The Peacock tarantula is a spider, not a crustacean. Statements 2 and 3 are correct: This species is endemic to a small region in the Eastern Ghats of Andhra Pradesh. The Gooty tarantula is an arboreal (tree-dwelling) spider.",
+      "recall_module_id": "ENV-M001",
+      "module_title": "Environment, Habitat, Niche & Ecosystem Components",
+      "related_question_ids": [
+        "upsc-pre-1852"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2025, Set A, Q37 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M001 · Concept Revision",
+      "verification_status": "secondary_key_aligned",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M020-UPSC-2025-038",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T09",
+      "microtopic_id": "ENV-M020",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2025 · Set A Q38: Explain the reasoning for the correct choice.\nConsider the following statements: \nI. Carbon dioxide (CO2) emissions in India are less than 0.5 t CO2 / capita. \nII. In terms of CO2 emissions from fuel combustion, India ranks second in Asia-Pacific region. \nIII. Electricity and heat producers are the largest sources of CO2 emissions in India.\nWhich of the statements given above is/are correct?\nA. I and III only\nB. II only\nC. II and III only\nD. I, II and III",
+      "back": "II and III only. Supplied secondary key (not official): C. Statement 1 is incorrect: Overall, India is the third-largest emitter of carbon at 3.2 billion tonnes annually (2024), led by the U.S. (4.9 billion tonnes) and China (12 billion tonnes). In per-person terms, it is 2.2 tonnes of carbon dioxide per year, the second-lowest among the 20 largest economies globally. Statement 2 is correct: India is the second-largest emitter of CO2 from fuel combustion in the…",
+      "explanation": "Supplied secondary key (not official): C. Statement 1 is incorrect: Overall, India is the third-largest emitter of carbon at 3.2 billion tonnes annually (2024), led by the U.S. (4.9 billion tonnes) and China (12 billion tonnes). In per-person terms, it is 2.2 tonnes of carbon dioxide per year, the second-lowest among the 20 largest economies globally. Statement 2 is correct: India is the second-largest emitter of CO2 from fuel combustion in the Asia-Pacific region, after China. Statement 3 is correct: The electricity and heat production sector is the largest source of CO2 emissions in India, accounting for around 53% of total energy-related CO2 emissions.",
+      "recall_module_id": "ENV-M020",
+      "module_title": "Greenhouse Effect, GHGs, Global Warming Potential & Radiative Forcing",
+      "related_question_ids": [
+        "upsc-pre-1743"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2025, Set A, Q38 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M020 · Concept Revision",
+      "verification_status": "secondary_key_aligned",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M012-UPSC-2025-039",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T06",
+      "microtopic_id": "ENV-M012",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2025 · Set A Q39: Explain the reasoning for the correct choice.\nConsider the following pairs :\nPlant | Description\nI. Cassava : Woody shrub\nII. Ginger : Herb with pseudostem\nIII. Malabar spinach : Herbaceous climber\nIV. Mint : Annual shrub\nV. Papaya : Woody shrub\nHow many of the above pairs are correctly matched?\nA. Only two\nB. Only three\nC. Only four\nD. All the five",
+      "back": "Only three. Supplied secondary key (not official): B. Cassava is a Woody shrub: It is a woody shrub with tuberous roots belonging to the spurge family (Euphorbiaceae). Native to South America, it is widely cultivated as an annual crop in many tropical and subtropical regions worldwide. The crop was introduced from Brazil into India by the Portuguese during the 17th century. Ginger is an herb with a pseudostem: It is a herbaceous plant in which what appears to be a stem is…",
+      "explanation": "Supplied secondary key (not official): B. Cassava is a Woody shrub: It is a woody shrub with tuberous roots belonging to the spurge family (Euphorbiaceae). Native to South America, it is widely cultivated as an annual crop in many tropical and subtropical regions worldwide. The crop was introduced from Brazil into India by the Portuguese during the 17th century. Ginger is an herb with a pseudostem: It is a herbaceous plant in which what appears to be a stem is actually a pseudostem, formed by rolled leaf bases. It is believed to be native to southern China, Southeast Asia, and India. Malabar spinach is a herbaceous climber: It is a fast-growing, soft-stemmed vine, a herbaceous climber. It is native to the Indian Subcontinent, Southeast Asia and New Guinea. Mint is not an annual shrub: It is a perennial herb, not a shrub. It spreads through runners and has soft, non-woody stems. Papaya is not a woody shrub: It is a herbaceous plant, despite its tree-like appearance. It has a soft, hollow stem and is not woody. It is native to Central America and is grown in tropical and warmer subtropical areas worldwide. It was introduced to India by the Portuguese.",
+      "recall_module_id": "ENV-M012",
+      "module_title": "National Parks, Wildlife Sanctuaries & Conservation/Community Reserves",
+      "related_question_ids": [
+        "upsc-pre-1853",
+        "upsc-cse-2020-gs1-a-q095"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2025, Set A, Q39 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M012 · Concept Revision",
+      "verification_status": "secondary_key_aligned",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M003-UPSC-2025-040",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T02",
+      "microtopic_id": "ENV-M003",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2025 · Set A Q40: Explain the reasoning for the correct choice.\nWith reference to the planet Earth, consider the following statements: \nI. Rain forests produce more oxygen than that produced by oceans. \nII. Marine phytoplankton and photosynthetic bacteria produce about 50% of world's oxygen. \nIII. Well-oxygenated surface water contains several folds higher oxygen than that in atmospheric air.\nWhich of the statements given above is/are correct?\nA. I and II\nB. II only\nC. I and III\nD. None of the above statements is correct",
+      "back": "II only. Supplied secondary key (not official): B. Statement 1 is incorrect: The amount of oxygen produced in the Ocean is much greater (50-70%) than the oxygen produced by rainforests on land (estimated at 30%). Statement 2 is correct: Approximately half of all the oxygen on Earth comes from phytoplankton in the ocean. Larger kelp and seaweed are also producers of oxygen in the ocean. This brings the total ocean oxygen production up to 50-80%. The smallest photosynthetic…",
+      "explanation": "Supplied secondary key (not official): B. Statement 1 is incorrect: The amount of oxygen produced in the Ocean is much greater (50-70%) than the oxygen produced by rainforests on land (estimated at 30%). Statement 2 is correct: Approximately half of all the oxygen on Earth comes from phytoplankton in the ocean. Larger kelp and seaweed are also producers of oxygen in the ocean. This brings the total ocean oxygen production up to 50-80%. The smallest photosynthetic organism, Prochlorococcus, produces 20% of the world's oxygen all alone. Statement 3 is incorrect: This is scientifically inaccurate. Even well-oxygenated water holds far less oxygen than air. Dissolved oxygen in water is typically 8 – 14 mg/L, whereas atmospheric air contains ~210,000 mg/L of oxygen (21% of 1,000,000 mg/L).",
+      "recall_module_id": "ENV-M003",
+      "module_title": "Food Chains, Food Webs, Energy Flow & Ecological Pyramids",
+      "related_question_ids": [
+        "upsc-pre-1680"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2025, Set A, Q40 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M003 · Concept Revision",
+      "verification_status": "secondary_key_aligned",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M018-UPSC-2025-044",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T08",
+      "microtopic_id": "ENV-M018",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2025 · Set A Q44: Explain the reasoning for the correct choice.\nConsider the following: \nI. Cigarette butts \nII. Eyeglass lenses \nIII. Car tyres\nHow many of them contain plastic?\nA. Only one\nB. Only two\nC. All the three\nD. None",
+      "back": "All the three. Supplied secondary key (not official): C. The filter of a cigarette is primarily made of cellulose acetate, a type of plastic. Cigarette butts are the most abundant form of plastic waste worldwide, with about 4.5 trillion individual butts polluting our environment. Eyeglass lenses contain plastic: Most modern eyeglass lenses are made from plastic, not glass. Common materials include polycarbonate and CR-39 plastic. These are lightweight, impact-resistant,…",
+      "explanation": "Supplied secondary key (not official): C. The filter of a cigarette is primarily made of cellulose acetate, a type of plastic. Cigarette butts are the most abundant form of plastic waste worldwide, with about 4.5 trillion individual butts polluting our environment. Eyeglass lenses contain plastic: Most modern eyeglass lenses are made from plastic, not glass. Common materials include polycarbonate and CR-39 plastic. These are lightweight, impact-resistant, and cheaper than glass. Car tyres contain plastic: They are not pure rubber; they contain synthetic polymers (plastics). They are made from a blend of natural and synthetic rubber (such as styrene-butadiene rubber, a synthetic polymer). They also contain nylon and polyester fibres, which are also plastic-based materials.",
+      "recall_module_id": "ENV-M018",
+      "module_title": "Solid Waste, Plastic Pollution, E-Waste, Hazardous & Noise Pollution",
+      "related_question_ids": [
+        "upsc-pre-1732"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2025, Set A, Q44 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M018 · Concept Revision",
+      "verification_status": "secondary_key_aligned",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M001-UPSC-2025-050",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T01",
+      "microtopic_id": "ENV-M001",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2025 · Set A Q50: Explain the reasoning for the correct choice.\nConsider the following statements: \nStatement I: Activated carbon is a good and an attractive tool to remove pollutants from effluent streams and to remediate contaminants from various industries. \nStatement II: Activated carbon exhibits a large surface area and a strong potential for adsorbing heavy metals. \nStatement III: Activated carbon can be easily synthesised from environmental wastes with high carbon content.\nWhich one of the following is correct in respect of the above statements?\nA. Both Statement II and Statement III are correct and both of them explain Statement I\nB. Both Statement II and Statement III are correct but only one of them explains Statement I\nC. Only one of the Statements II and III is correct and that explains Statement I\nD. Neither",
+      "back": "Both Statement II and Statement III are correct and both of them explain Statement I. Supplied secondary key (not official): A. Statement II nor Statement III is correct Statements I and II are correct: Activated carbon, also known as activated charcoal, active carbon, or active coal, is a highly purified form of carbon renowned for its exceptionally large surface area and intricate network of microscopic pores. These unique properties make it a powerful material for…",
+      "explanation": "Supplied secondary key (not official): A. Statement II nor Statement III is correct Statements I and II are correct: Activated carbon, also known as activated charcoal, active carbon, or active coal, is a highly purified form of carbon renowned for its exceptionally large surface area and intricate network of microscopic pores. These unique properties make it a powerful material for purifying liquids and gases in countless industrial and environmental applications. It can capture a wide array of contaminants, including volatile organic compounds (VOCs) and water-based pollutants. Statement III is correct: Activated carbon, derived from carbon-rich materials like environmental wastes with high carbon content, wood, coconut shells, and coal. Statement II explains why activated carbon is effective (high surface area and adsorption). Statements II and III together explain why activated carbon is considered an attractive tool for pollution control and environmental...",
+      "recall_module_id": "ENV-M001",
+      "module_title": "Environment, Habitat, Niche & Ecosystem Components",
+      "related_question_ids": [
+        "upsc-pre-1721"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2025, Set A, Q50 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M001 · Concept Revision",
+      "verification_status": "secondary_key_aligned",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M001-UPSC-2025-064",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T01",
+      "microtopic_id": "ENV-M001",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2025 · Set A Q64: Explain the reasoning for the correct choice.\nThe World Bank warned that India could become one of the first places where wet-bulb temperatures routinely exceed 35°C.\nWhich of the following statements best reflect(s) the implication of the above-said report? \nI. Peninsular India will most likely suffer from flooding, tropical cyclones and droughts. \nII. The survival of animals including humans will be affected as shedding of their body heat through perspiration becomes difficult.\nSelect the correct answer using the code given below:\nA. I only\nB. II only\nC. Both I and II\nD. Neither I nor II",
+      "back": "Both I and II. Supplied secondary key (not official): C. Statement 1 is correct: A wet-bulb temperature of 35°C is considered the upper limit of human tolerance, beyond which the body cannot cool itself effectively through perspiration. Between 30°C and 35°C, hyperthermia can occur, affecting organs such as the brain and heart. The statement highlights that climate change, including rising wet-bulb temperatures, is increasing climatic risks in Peninsular India. Its…",
+      "explanation": "Supplied secondary key (not official): C. Statement 1 is correct: A wet-bulb temperature of 35°C is considered the upper limit of human tolerance, beyond which the body cannot cool itself effectively through perspiration. Between 30°C and 35°C, hyperthermia can occur, affecting organs such as the brain and heart. The statement highlights that climate change, including rising wet-bulb temperatures, is increasing climatic risks in Peninsular India. Its tropical location makes it prone to stronger monsoon variability, leading to both extreme rainfall events (floods and cyclones) and rainfall deficits (droughts). Thus, the World Bank's warning on heat and humidity also reflects broader risks of intensified hydrometeorological extremes in the region. Statement 2 is correct: At wet-bulb temperatures of 35°C or higher, the air is so hot and humid that sweat can no longer evaporate effectively. Evaporation of sweat is the primary...",
+      "recall_module_id": "ENV-M001",
+      "module_title": "Environment, Habitat, Niche & Ecosystem Components",
+      "related_question_ids": [
+        "upsc-pre-1742"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2025, Set A, Q64 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M001 · Concept Revision",
+      "verification_status": "secondary_key_aligned",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M016-UPSC-2025-085",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T08",
+      "microtopic_id": "ENV-M016",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2025 · Set A Q85: Explain the reasoning for the correct choice.\nArtificial way of causing rainfall to reduce air pollution makes use of\nA. Silver iodide and potassium iodide\nB. Silver nitrate and potassium iodide\nC. Silver iodide and potassium nitrate\nD. Silver nitrate and potassium chloride",
+      "back": "Silver iodide and potassium iodide. Supplied secondary key (not official): A. Cloud seeding is a weather modification technology that artificially stimulates rainfall by spraying chemical substances into the air that serve as cloud condensation nuclei. Cloud condensation nuclei are small particles upon which water vapour condenses to form clouds. The chemical substances used are silver iodide, potassium iodide, dry ice (solid carbon dioxide) or liquid propane. It works…",
+      "explanation": "Supplied secondary key (not official): A. Cloud seeding is a weather modification technology that artificially stimulates rainfall by spraying chemical substances into the air that serve as cloud condensation nuclei. Cloud condensation nuclei are small particles upon which water vapour condenses to form clouds. The chemical substances used are silver iodide, potassium iodide, dry ice (solid carbon dioxide) or liquid propane. It works only when there are enough pre-existing clouds in the atmosphere.",
+      "recall_module_id": "ENV-M016",
+      "module_title": "Air Pollution, Criteria Pollutants, Smog, Acid Rain & AQI",
+      "related_question_ids": [
+        "upsc-pre-1703"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2025, Set A, Q85 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M016 · Concept Revision",
+      "verification_status": "secondary_key_aligned",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M013-UPSC-2026-022",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T06",
+      "microtopic_id": "ENV-M013",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2026 · Set D Q22: Explain the reasoning for the correct choice.\nWith reference to Madhav National Park, which of the following statements is/are correct?\n1. It was declared a Tiger Reserve in India in 2025.\n2. Sakhya Sagar, which is designated as a Ramsar Site, is situated within this National Park.\n3. Its area is shared between Madhya Pradesh and Rajasthan.\nSelect the answer using the code given below:\nA. 1 only\nB. 1 and 2\nC. 2 and 3\nD. 3 only",
+      "back": "Estimated answer (not official): 1 and 2. Statement 1 is correct: Madhav National Park, located in Shivpuri district of Madhya Pradesh, was formally declared India's 58th Tiger Reserve in March 2025. Statement 2 is correct: Sakhya Sagar, a man-made lake within the park, was designated a Ramsar Site in 2022. Statement 3 is incorrect: The park lies entirely within Madhya Pradesh and does not share its area with Rajasthan.",
+      "explanation": "Existing bank rationale; not independently key-verified. Statement 1 is correct: Madhav National Park, located in Shivpuri district of Madhya Pradesh, was formally declared India's 58th Tiger Reserve in March 2025. Statement 2 is correct: Sakhya Sagar, a man-made lake within the park, was designated a Ramsar Site in 2022. Statement 3 is incorrect: The park lies entirely within Madhya Pradesh and does not share its area with Rajasthan.",
+      "recall_module_id": "ENV-M013",
+      "module_title": "Biosphere Reserves (MAB), Tiger Reserves & Elephant Reserves",
+      "related_question_ids": [
+        "upsc-pre-1822"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2026, Set D, Q22 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M013 · Concept Revision",
+      "verification_status": "editorial_review_required",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M028-UPSC-2026-026",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T12",
+      "microtopic_id": "ENV-M028",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2026 · Set D Q26: Explain the reasoning for the correct choice.\nConsider the following statements about Rhynchostylis retusa (Foxtail orchid):\n1. It is an epiphytic orchid.\n2. The species is endemic to North-east India.\n3. It is the State flower of Arunachal Pradesh and Assam.\nWhich of the statements given above is/are correct?\nA. 1 only\nB. 1 and 3\nC. 2 and 3\nD. 3 only",
+      "back": "Estimated answer (not official): 1 and 3. Statement 1 is correct: Rhynchostylis retusa is an epiphytic orchid, meaning it grows on trees rather than in soil. Statement 2 is incorrect: The species is not endemic to North-east India. It is found across Odisha and Andhra Pradesh and extends to China, Indochina, Malaysia, Indonesia, and the Philippines. Statement 3 is correct: It is the state flower of both Arunachal Pradesh and Assam, where it is known as Kopou Phool and is integral to Bi",
+      "explanation": "Existing bank rationale; not independently key-verified. Statement 1 is correct: Rhynchostylis retusa is an epiphytic orchid, meaning it grows on trees rather than in soil. Statement 2 is incorrect: The species is not endemic to North-east India. It is found across Odisha and Andhra Pradesh and extends to China, Indochina, Malaysia, Indonesia, and the Philippines. Statement 3 is correct: It is the state flower of both Arunachal Pradesh and Assam, where it is known as Kopou Phool and is integral to Bihu traditions.",
+      "recall_module_id": "ENV-M028",
+      "module_title": "Endemic & Flagship Fauna/Flora of Assam & Northeast India",
+      "related_question_ids": [
+        "upsc-pre-1851"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2026, Set D, Q26 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M028 · Concept Revision",
+      "verification_status": "editorial_review_required",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M001-UPSC-2026-030",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T01",
+      "microtopic_id": "ENV-M001",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2026 · Set D Q30: Explain the reasoning for the correct choice.\nWhich one of the following is the first Plan Vivo certified Reducing Emissions from\nDeforestation and Forest Degradation (REDD+) project in India?\nA. Uttarakhand REDD+ project\nB. ICFRE-ICIMOD Transboundary REDD+ project in North-Eastern Himalayas\nC. Khasi Hills Community REDD+ project\nD. Sikkim Mamley Kamrang Community REDD+ project",
+      "back": "Estimated answer (not official): Khasi Hills Community REDD+ project. The Khasi Hills Community REDD+ Project, located in the East Khasi Hills district of Meghalaya, is India's first Plan Vivocertified REDD+ project, registered under the Plan Vivo standard in 2011.",
+      "explanation": "Existing bank rationale; not independently key-verified. The Khasi Hills Community REDD+ Project, located in the East Khasi Hills district of Meghalaya, is India's first Plan Vivocertified REDD+ project, registered under the Plan Vivo standard in 2011.",
+      "recall_module_id": "ENV-M001",
+      "module_title": "Environment, Habitat, Niche & Ecosystem Components",
+      "related_question_ids": [
+        "upsc-pre-1794"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2026, Set D, Q30 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M001 · Concept Revision",
+      "verification_status": "editorial_review_required",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M022-UPSC-2026-031",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T09",
+      "microtopic_id": "ENV-M022",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2026 · Set D Q31: Explain the reasoning for the correct choice.\nConsider the following statements with reference to India's response to climate change:\nI. India's Long-Term Low Emission Development Strategy (LT-LEDS) is a crucial tool for achieving\nnet-zero emissions by 2070.\nII. India's 4th Biennial Update Report (BUR-4) submitted in December, 2024 recorded around 8%\ndecrease in Greenhouse gas emissions in 2020 over 2019.\nIII. Climate-resilient development necessarily depends on quick and short-term achievement of\nemission reduction targets.\nWhich of the following relationships among the above statements is/are correct?\n1. Statement I is empirically supported by statement II.\n2. Statement III contradicts the approach implicit in statement I.\n3. Statement I and statement III together establish the premise of long-term sustainability.\nSelect the answer using the code given below:\nA. 1 only\nB. 1 and 2\nC. 2 and 3\nD. 3 only",
+      "back": "Estimated answer (not official): 1 and 2. Relationship 1 is correct: BUR-4 records a 7.93% decrease in GHG emissions in 2020, providing empirical evidence consistent with India's long-term emission reduction trajectory under LT-LEDS. India's Long-Term Low Emission Development Strategy (LT-LEDS) is the country's official long-term roadmap for achieving net-zero emissions by 2070. It was submitted to the United Nations Framework Convention on Climate Change (UNFCCC) during COP27, held in",
+      "explanation": "Existing bank rationale; not independently key-verified. Relationship 1 is correct: BUR-4 records a 7.93% decrease in GHG emissions in 2020, providing empirical evidence consistent with India's long-term emission reduction trajectory under LT-LEDS. India's Long-Term Low Emission Development Strategy (LT-LEDS) is the country's official long-term roadmap for achieving net-zero emissions by 2070. It was submitted to the United Nations Framework Convention on Climate Change (UNFCCC) during COP27, held in Sharm el-Sheikh in November 2022. Relationship 2 is correct: Statement I implies a long-term, gradual approach to net-zero by 2070. Statement III argues for quick, short-term targets. These two approaches directly contradict each other. Relationship 3 is incorrect: Since Statements I and III contradict each other, they cannot together establish any shared premise, including long-term sustainability.",
+      "recall_module_id": "ENV-M022",
+      "module_title": "Climate Change Impacts, IPCC Reports & Mitigation (Carbon Markets/Renewables)",
+      "related_question_ids": [
+        "upsc-pre-1755"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2026, Set D, Q31 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M022 · Concept Revision",
+      "verification_status": "editorial_review_required",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M027-UPSC-2026-032",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T12",
+      "microtopic_id": "ENV-M027",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2026 · Set D Q32: Explain the reasoning for the correct choice.\nWith respect to the Western Hoolock Gibbons, which of the following statements is/are\ncorrect?\n1. A Sanctuary in North-east India is home to this ape species listed as Endangered in the International\nUnion for Conservation of Nature (IUCN) Red List.\n2. They have specialized brachiation and can easily swing between trees.\n3. They possess a strong and heavy build like gorillas, yet are remarkably agile tree climbers.\nSelect the answer using the code given below:\nA. 1 only\nB. 1 and 2\nC. 2 and 3\nD. 3 only",
+      "back": "Estimated answer (not official): 1 and 2. Statement 1 is correct: Western Hoolock Gibbon is India's only ape species and is found in North-east India, especially in Hollongapar Gibbon Wildlife Sanctuary, Assam. It is listed as Endangered on the IUCN Red List. Statement 2 is correct: Hoolock gibbons are highly arboreal and are adapted for brachiation, meaning they move by swinging from branch to branch using their long arms. This helps them travel efficiently through the forest canopy. ",
+      "explanation": "Existing bank rationale; not independently key-verified. Statement 1 is correct: Western Hoolock Gibbon is India's only ape species and is found in North-east India, especially in Hollongapar Gibbon Wildlife Sanctuary, Assam. It is listed as Endangered on the IUCN Red List. Statement 2 is correct: Hoolock gibbons are highly arboreal and are adapted for brachiation, meaning they move by swinging from branch to branch using their long arms. This helps them travel efficiently through the forest canopy. Statement 3 is incorrect: They do not have a strong, heavy gorilla-like build. Gibbons are relatively small, light-bodied apes with long arms, specially adapted for fast canopy movement and swinging between trees.",
+      "recall_module_id": "ENV-M027",
+      "module_title": "Assam's National Parks, Wildlife Sanctuaries, Tiger & Elephant Reserves",
+      "related_question_ids": [
+        "upsc-pre-1849"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2026, Set D, Q32 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M027 · Concept Revision",
+      "verification_status": "editorial_review_required",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M015-UPSC-2026-033",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T07",
+      "microtopic_id": "ENV-M015",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2026 · Set D Q33: Explain the reasoning for the correct choice.\nWhich of the following best explain(s) the rationale for protecting mangrove ecosystems in the\ncontext of climate resilience?\n1. Mangroves reduce tidal energy and store freshwater, making them ideal sites for paddy cultivation\nin saline estuarine belts.\n2. Their salt-sensitive roots filter seawater, making mangroves key to converting coastal land into\nfreshwater aquaculture zones.\n3. By withstanding tidal surges and offering biomass resources, mangroves function both as natural\nbio-shields and livelihood bases for rural communities.\nSelect the answer using the code given below:\nA. 1 only\nB. 1 and 2\nC. 2 and 3\nD. 3 only",
+      "back": "Estimated answer (not official): 3 only. Statement 1 is incorrect: Mangroves do reduce tidal and wave energy, but they do not store freshwater in a way that makes them ideal for paddy cultivation. Statement 2 is incorrect: Mangroves are salt-tolerant, not salt-sensitive. Their roots can exclude or manage salt to survive in saline conditions, but they do not convert coastal land into freshwater aquaculture zones. Statement 3 is correct: Mangroves act as natural bio-shields by reducing t",
+      "explanation": "Existing bank rationale; not independently key-verified. Statement 1 is incorrect: Mangroves do reduce tidal and wave energy, but they do not store freshwater in a way that makes them ideal for paddy cultivation. Statement 2 is incorrect: Mangroves are salt-tolerant, not salt-sensitive. Their roots can exclude or manage salt to survive in saline conditions, but they do not convert coastal land into freshwater aquaculture zones. Statement 3 is correct: Mangroves act as natural bio-shields by reducing the impact of tidal surges, cyclones, waves and coastal erosion. They also support rural livelihoods through fisheries, fuelwood, honey, fodder and other biomass-based resources.",
+      "recall_module_id": "ENV-M015",
+      "module_title": "Estuaries, Mangroves & Coral Reef Ecosystems",
+      "related_question_ids": [
+        "upsc-pre-1627"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2026, Set D, Q33 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M015 · Concept Revision",
+      "verification_status": "editorial_review_required",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M001-UPSC-2026-037",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T01",
+      "microtopic_id": "ENV-M001",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2026 · Set D Q37: Explain the reasoning for the correct choice.\nWhich of the following statements with regard to the arrival of Amur Falcons at Doyang Lake in\nNagaland each year from Mongolia is/are correct?\n1. It showcases how sustained local conservation efforts can contribute to the arrival and protection\ninternational migratory birds.\n2. It reflects the global success of advanced tracking technologies that guide migratory birds back to\ntheir stopover sites.\n3. It confirms that Amur Falcons have adapted to permanent residency in India due to favourable\nhabitat changes.\nSelect the answer using the code given below:\nA. 1 only\nB. 1 and 2\nC. 2 and 3\nD. 3 only",
+      "back": "Estimated answer (not official): 1 only. Statement 1 is correct: The arrival of Amur Falcons at Doyang Lake in Nagaland reflects the success of sustained local conservation efforts. Earlier, large-scale hunting of Amur Falcons was reported in Nagaland, but community participation, awareness campaigns, and protection measures helped turn the area into a major safe stopover site for these migratory birds. Statement 2 is incorrect: Tracking technologies help scientists study and monitor t",
+      "explanation": "Existing bank rationale; not independently key-verified. Statement 1 is correct: The arrival of Amur Falcons at Doyang Lake in Nagaland reflects the success of sustained local conservation efforts. Earlier, large-scale hunting of Amur Falcons was reported in Nagaland, but community participation, awareness campaigns, and protection measures helped turn the area into a major safe stopover site for these migratory birds. Statement 2 is incorrect: Tracking technologies help scientists study and monitor the migration route of Amur Falcons, but they do not \"guide\" the birds back to their stopover sites. Migratory birds navigate naturally using biological and environmental cues. Statement 3 is incorrect: Amur Falcons are migratory birds, not permanent residents of India. They use parts of India, including Nagaland, as a stopover during migration, mainly before continuing towards Africa.",
+      "recall_module_id": "ENV-M001",
+      "module_title": "Environment, Habitat, Niche & Ecosystem Components",
+      "related_question_ids": [
+        "upsc-pre-1850"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2026, Set D, Q37 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M001 · Concept Revision",
+      "verification_status": "editorial_review_required",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M024-UPSC-2026-042",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T10",
+      "microtopic_id": "ENV-M024",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2026 · Set D Q42: Explain the reasoning for the correct choice.\nWhich of the following statements in relation to NIRANTAR (National Institute for Research and\nApplication of Natural Resources to Transform, Adapt and Build Resilience), a platform of institutions\nunder the Ministry of Environment, Forest and Climate Change, is/are correct?\n1. Ecosystem Survey and Analysis is a vertical under this platform, the lead institute of which is\nBotanical Survey of India, Kolkata.\n2. Research and Management of Ecosystem Service is a vertical under this platform, the lead institute\nof which is Central Zoo Authority, New Delhi.\n3. Capacity Development Support is a vertical under this platform, the lead institute of which is Indian\nInstitute of Forest Management, Bhopal.\nSelect the answer using the code given below:\nA. 1, 2 and 3\nB. 1 and 3 only\nC. 2 only\nD. 3 only",
+      "back": "Estimated answer (not official): 1 and 3 only. Statement 1 is correct: Ecosystem Survey and Analysis is Vertical I under the NIRANTAR platform. The lead institute overseeing this vertical is the Botanical Survey of India (BSI), Kolkata. Statement 2 is incorrect: The designated lead institute for Research and Management of Ecosystem Service is the Indian Council of Forestry Research and Education (ICFRE), Dehradun. Statement 3 is correct: Capacity Development Support is Vertical III of ",
+      "explanation": "Existing bank rationale; not independently key-verified. Statement 1 is correct: Ecosystem Survey and Analysis is Vertical I under the NIRANTAR platform. The lead institute overseeing this vertical is the Botanical Survey of India (BSI), Kolkata. Statement 2 is incorrect: The designated lead institute for Research and Management of Ecosystem Service is the Indian Council of Forestry Research and Education (ICFRE), Dehradun. Statement 3 is correct: Capacity Development Support is Vertical III of the platform. The Indian Institute of Forest Management (IIFM), Bhopal, serves as the designated lead institute for this vertical.",
+      "recall_module_id": "ENV-M024",
+      "module_title": "Environmental Institutions, Governance & EIA (NGT, CPCB, NBA, CAMPA, FRA)",
+      "related_question_ids": [
+        "upsc-pre-1648"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2026, Set D, Q42 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M024 · Concept Revision",
+      "verification_status": "editorial_review_required",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M001-UPSC-2026-057",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T01",
+      "microtopic_id": "ENV-M001",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2026 · Set D Q57: Explain the reasoning for the correct choice.\nA bond whose proceeds are used only to finance or refinance a combination of both\nenvironmental and social projects is called:\nA. Green Bond\nB. Social Bond\nC. Sustainability Bond\nD. Sovereign Bond",
+      "back": "Estimated answer (not official): Sustainability Bond. A Sustainability Bond is a bond whose proceeds are used to finance or refinance a combination of green/environmental and social projects. • Green Bond: only environmental projects • Social Bond: only social projects • Sovereign Bond: issued by a government, not necessarily linked to green/social use.",
+      "explanation": "Existing bank rationale; not independently key-verified. A Sustainability Bond is a bond whose proceeds are used to finance or refinance a combination of green/environmental and social projects. • Green Bond: only environmental projects • Social Bond: only social projects • Sovereign Bond: issued by a government, not necessarily linked to green/social use.",
+      "recall_module_id": "ENV-M001",
+      "module_title": "Environment, Habitat, Niche & Ecosystem Components",
+      "related_question_ids": [
+        "upsc-pre-1756"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2026, Set D, Q57 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M001 · Concept Revision",
+      "verification_status": "editorial_review_required",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    },
+    {
+      "card_id": "FC-ENV-M022-UPSC-2026-070",
+      "subject": "Environment",
+      "subject_code": "ENV",
+      "parent_topic_id": "ENV-T09",
+      "microtopic_id": "ENV-M022",
+      "child_concept_id": null,
+      "card_category": "application",
+      "front": "UPSC CSE 2026 · Set D Q70: Explain the reasoning for the correct choice.\nWhich of the following statements with regard to Green Hydrogen is/are correct?\n1. It is decarbonized hydrogen obtained from natural gas reforming combined with carbon capture\nand storage (CCS).\n2. It is produced using electrolysis of water with electricity generated by renewable energy.\n3. National Green Hydrogen Mission of India aims for abatement of nearly 50 MMT of annual\ngreenhouse gas emissions by 2030.\nSelect the answer using the code given below:\nA. 1 only\nB. 2 and 3 only\nC. 2 only\nD. 1, 2 and 3",
+      "back": "Estimated answer (not official): 2 and 3 only. Statement 1 is incorrect: Hydrogen produced by natural gas reforming, combined with Carbon Capture and Storage (CCS), is known as Blue Hydrogen, not Green Hydrogen. Green Hydrogen is produced without fossil fuels. Statement 2 is correct: Green Hydrogen is produced by electrolysing water with electricity generated from renewable energy sources such as solar and wind power. Statement 3 is correct: The National Green Hydrogen Mission aims to ",
+      "explanation": "Existing bank rationale; not independently key-verified. Statement 1 is incorrect: Hydrogen produced by natural gas reforming, combined with Carbon Capture and Storage (CCS), is known as Blue Hydrogen, not Green Hydrogen. Green Hydrogen is produced without fossil fuels. Statement 2 is correct: Green Hydrogen is produced by electrolysing water with electricity generated from renewable energy sources such as solar and wind power. Statement 3 is correct: The National Green Hydrogen Mission aims to significantly reduce carbon emissions and targets the abatement of nearly 50 million metric tonnes (MMT) of annual greenhouse gas emissions by 2030.",
+      "recall_module_id": "ENV-M022",
+      "module_title": "Climate Change Impacts, IPCC Reports & Mitigation (Carbon Markets/Renewables)",
+      "related_question_ids": [
+        "upsc-pre-1664"
+      ],
+      "difficulty": "medium",
+      "source_reference": "UPSC CSE GS-I 2026, Set D, Q70 · supplied source / existing academic rationale",
+      "further_reading": "ENV-M022 · Concept Revision",
+      "verification_status": "editorial_review_required",
+      "content_version": "1.0.0",
+      "exam_eligibility": [
+        "UPSC"
+      ]
+    }
+  ],
+  "total_cards": 35,
+  "total_modules_covered": 19,
+  "category_breakdown": {
+    "core_concept": 12,
+    "application": 23
+  }
+}

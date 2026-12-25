@@ -1,0 +1,15 @@
+# Academic mapping and source audit
+
+## Coverage
+- 90/90 namespaced diagnostic question records (35 APSC, 55 ADRE) have manually authored subject, parent topic, microtopic, related concepts, reading, active-recall exercise, practice and proficiency-check fields and source references to the supplied PDFs.
+- 59/90 records link to existing subject recall modules by actual module IDs and file names (some modules are broader than the precise tested concept).
+- 17/90 records currently link to targeted, answer-status-filtered practice: 109 distinct records (96 main-bank PYQs, 13 separately labelled curated Assam History MCQs). Main-bank practice requires existing official_verified/verified/academic_verified plus structural_scan_pass, A–D answers and complete options. Curated Assam History requires verified audit status and PDF key agreement. Diagnostic CCE source IDs and identical normalised stems excluded; this is local eligibility filtering, not a new independent official answer-key audit. 73 records currently offer specific external/textbook practice instead. Quant, reasoning, English and many current-affairs topics have no matched verified internal bank; no fictional modules or PYQs added.
+- All recall module IDs and practice IDs validated; broader topic mappings need educator sampling before release.
+
+## PDF checks
+Text extracted from the two supplied PDFs. All 90 answer letters match, all 90 sets of four option strings appear in the question portion of the respective PDF after normalisation, 89/90 question stems are contiguous text matches. APSC Q35 spans a page footer; manually checked both portions and options. Reading recommendations were authored from question content/recall context and existing module titles. PDF agreement is not proof that the supplied current-affairs statements or original official keys are factually correct. Review 2026 dated claims against original releases before a commercial launch. Recall wording was not exhaustively character-compared.
+- APSC Q6, 2024 Q96 Joymoti: diagnostic B (ii and iv only), main bank C (ii only). PDF agrees with diagnostic; original official key not independently verified. Retain prescribed score scheme, visibly flag for academic review and omit from weakness priority. Exclude corresponding original bank question from practice.
+- Other correct-option text discrepancies between PDF diagnostic and main bank: Q5 (2023 Q8), Q8 (2024 Q45), Q16 (2025 Q13), Q22 (2024 Q51), Q26 (2024 Q78), Q28 (2024 Q72), Q33 (2024 Q87), primarily OCR/formatting or truncation. Diagnostic wording retained, corresponding main-bank items excluded from new drills.
+- APSC Q32: review original year/source attribution against mission chronology; no independent official-source confirmation made.
+- ADRE PDF header says 60 minutes and 55 marks; individual weights total 57. Existing website 40 minutes and 57 points retained. APSC remains 35/70, 45 minutes, +2/−0.5.
+- Source references indicate supplied PDF question/recall and relevant existing modules or suggested source titles; no fabricated exact page references.

@@ -1,0 +1,460 @@
+{
+  "paperId": "apsc-paper-i-part-ii-general-knowledge-aao-aegcl",
+  "authority": "APSC",
+  "exam": "Assistant Accounts Officer – AEGCL",
+  "year": 2025,
+  "paper": "General Knowledge (Paper I Part II)",
+  "series": null,
+  "session": null,
+  "durationSec": 3600,
+  "totalQuestions": 50,
+  "maximumMarks": 50,
+  "positiveMarks": 1.0,
+  "negativeMarks": null,
+  "source": "Paper-I_Part-II_General_Knowledge_AAO_AEGCL(1).pdf",
+  "sourceSha256": "51c9e696561babeb23c151d44a61a037af22831daf901f62b799d3322afda9ad",
+  "status": "review_pending",
+  "answerKeyStatus": "not_independently_verified",
+  "matchedCount": 35,
+  "candidateCount": 39,
+  "mode": "apsc_mode",
+  "questions": [
+    {
+      "position": 2,
+      "questionId": "pre-aao-aegcl-25-q2",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.882,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 3,
+      "questionId": "pre-aao-aegcl-25-q3",
+      "sourcePage": 2,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.72,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 4,
+      "questionId": "pre-aao-aegcl-25-q4",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 6,
+      "questionId": "pre-aao-aegcl-25-q6",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 8,
+      "questionId": "pre-aao-aegcl-25-q8",
+      "sourcePage": 3,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "strong_ocr_candidate",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionMinSimilarity": 0.968
+    },
+    {
+      "position": 9,
+      "questionId": "pre-aao-aegcl-25-q9",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 11,
+      "questionId": "pre-aao-aegcl-25-q11",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.92,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 13,
+      "questionId": "pre-aao-aegcl-25-q13",
+      "sourcePage": 5,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 14,
+      "questionId": "pre-aao-aegcl-25-q14",
+      "sourcePage": 5,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 15,
+      "questionId": "pre-aao-aegcl-25-q15",
+      "sourcePage": 5,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 17,
+      "questionId": "pre-aao-aegcl-25-q17",
+      "sourcePage": 6,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.769,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 19,
+      "questionId": "pre-aao-aegcl-25-q19",
+      "sourcePage": 6,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 21,
+      "questionId": "pre-aao-aegcl-25-q21",
+      "sourcePage": 7,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 22,
+      "questionId": "pre-aao-aegcl-25-q22",
+      "sourcePage": 7,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "strong_ocr_candidate",
+      "globalStemScore": 0.983,
+      "fullStemSimilarity": 0.976,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0
+    },
+    {
+      "position": 23,
+      "questionId": "pre-aao-aegcl-25-q23",
+      "sourcePage": 7,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 24,
+      "questionId": "pre-aao-aegcl-25-q24",
+      "sourcePage": 8,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 25,
+      "questionId": "pre-aao-aegcl-25-q25",
+      "sourcePage": 8,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "position": 26,
+      "questionId": "pre-aao-aegcl-25-q26",
+      "sourcePage": 9,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "position": 27,
+      "questionId": "pre-aao-aegcl-25-q27",
+      "sourcePage": 9,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 28,
+      "questionId": "pre-aao-aegcl-25-q28",
+      "sourcePage": 9,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 29,
+      "questionId": "pre-aao-aegcl-25-q29",
+      "sourcePage": 9,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 30,
+      "questionId": "pre-aao-aegcl-25-q30",
+      "sourcePage": 10,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "position": 31,
+      "questionId": "pre-aao-aegcl-25-q31",
+      "sourcePage": 10,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 32,
+      "questionId": "pre-aao-aegcl-25-q32",
+      "sourcePage": 10,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "position": 33,
+      "questionId": "pre-aao-aegcl-25-q33",
+      "sourcePage": 10,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "position": 34,
+      "questionId": "pre-aao-aegcl-25-q34",
+      "sourcePage": 11,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 35,
+      "questionId": "pre-aao-aegcl-25-q35",
+      "sourcePage": 11,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 36,
+      "questionId": "pre-aao-aegcl-25-q36",
+      "sourcePage": 11,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.88,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 37,
+      "questionId": "pre-aao-aegcl-25-q37",
+      "sourcePage": 11,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.88,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 40,
+      "questionId": "pre-aao-aegcl-25-q40",
+      "sourcePage": 12,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.739,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 41,
+      "questionId": "pre-aao-aegcl-25-q41",
+      "sourcePage": 12,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.76,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 43,
+      "questionId": "pre-aao-aegcl-25-q43",
+      "sourcePage": 13,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "position": 44,
+      "questionId": "pre-aao-aegcl-25-q44",
+      "sourcePage": 13,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 45,
+      "questionId": "pre-aao-aegcl-25-q45",
+      "sourcePage": 13,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 46,
+      "questionId": "pre-aao-aegcl-25-q46",
+      "sourcePage": 13,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 47,
+      "questionId": "pre-aao-aegcl-25-q47",
+      "sourcePage": 14,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "position": 48,
+      "questionId": "pre-aao-aegcl-25-q48",
+      "sourcePage": 14,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 49,
+      "questionId": "pre-aao-aegcl-25-q49",
+      "sourcePage": 14,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 50,
+      "questionId": "pre-aao-aegcl-25-q50",
+      "sourcePage": 14,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    }
+  ],
+  "notes": "Draft only. Existing question numbers and OCR stem evidence are candidate positions, not certified original sequence or option order. Source-specific answer keys, marking, metadata and missing positions require review.",
+  "metadataVerification": "provisional_from_filename_and_cover_OCR"
+}

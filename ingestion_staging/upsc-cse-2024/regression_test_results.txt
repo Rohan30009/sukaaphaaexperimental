@@ -1,0 +1,279 @@
+TAP version 13
+# Subtest: every subject progress key survives export, clear, restore
+ok 1 - every subject progress key survives export, clear, restore
+  ---
+  duration_ms: 4.322974
+  type: 'test'
+  ...
+# Subtest: every recall progress key named in the code is allowlisted
+ok 2 - every recall progress key named in the code is allowlisted
+  ---
+  duration_ms: 9.751104
+  type: 'test'
+  ...
+# Subtest: a backup made before the fix restores and leaves newer progress alone
+ok 3 - a backup made before the fix restores and leaves newer progress alone
+  ---
+  duration_ms: 1.154776
+  type: 'test'
+  ...
+# PASS apsc all correct score
+# PASS apsc all wrong score
+# PASS apsc no attempts
+# PASS apsc correct = maintenance
+# PASS apsc all wrong = misconception
+# PASS apsc guessing = fragile
+# PASS apsc slow correct = speed gap
+# PASS apsc distinct plans
+# PASS apsc plan IDs unique; 9 assignments
+# PASS apsc missing practice fallback
+# PASS apsc render all profiles without exception
+# PASS apsc attempt-specific checklist
+# PASS apsc question render hides difficulty annotations
+# PASS adre all correct score
+# PASS adre all wrong score
+# PASS adre no attempts
+# PASS adre correct = maintenance
+# PASS adre all wrong = misconception
+# PASS adre guessing = fragile
+# PASS adre slow correct = speed gap
+# PASS adre distinct plans
+# PASS adre plan IDs unique; 9 assignments
+# PASS adre missing practice fallback
+# PASS adre render all profiles without exception
+# PASS adre attempt-specific checklist
+# PASS adre question render hides difficulty annotations
+# PASS all 90 mappings and resource links
+# PASS practice records present in original and verified; diagnostic excluded
+# 28 checks passed (node VM; no real browser)
+# Subtest: tests/diagnostic.test.cjs
+ok 2 - tests/diagnostic.test.cjs
+  ---
+  duration_ms: 634.819793
+  type: 'test'
+  ...
+# Subtest: question ID from screenshot loads, saves and reviews without legacy global
+ok 5 - question ID from screenshot loads, saves and reviews without legacy global
+  ---
+  duration_ms: 46.400796
+  type: 'test'
+  ...
+# Subtest: module-only picker offers every mapped concept and saves with deduplication
+ok 6 - module-only picker offers every mapped concept and saves with deduplication
+  ---
+  duration_ms: 18.593195
+  type: 'test'
+  ...
+# Subtest: concurrent data loading, excluded X answer and rendered entry points
+ok 7 - concurrent data loading, excluded X answer and rendered entry points
+  ---
+  duration_ms: 25.189583
+  type: 'test'
+  ...
+# Subtest: revised academic cards have unique, specific fronts; no raw trap dicts; mappings remain complete
+ok 8 - revised academic cards have unique, specific fronts; no raw trap dicts; mappings remain complete
+  ---
+  duration_ms: 38.949311
+  type: 'test'
+  ...
+# Subtest: two-sided reviewer hides answer and ratings until flipped, and refreshes saved legacy text without losing schedule
+ok 9 - two-sided reviewer hides answer and ratings until flipped, and refreshes saved legacy text without losing schedule
+  ---
+  duration_ms: 26.435151
+  type: 'test'
+  ...
+# Subtest: History data cover all 50 modules with unique cards, complete safe PYQ mappings and same-subject links
+ok 10 - History data cover all 50 modules with unique cards, complete safe PYQ mappings and same-subject links
+  ---
+  duration_ms: 48.140155
+  type: 'test'
+  ...
+# Subtest: History question opens two-sided cards with a safe original PYQ, preserves Polity, updates one deck
+ok 11 - History question opens two-sided cards with a safe original PYQ, preserves Polity, updates one deck
+  ---
+  duration_ms: 66.430782
+  type: 'test'
+  ...
+# Subtest: Economics bank covers all 72 modules; question mappings, category statistics and safe original cards resolve
+ok 12 - Economics bank covers all 72 modules; question mappings, category statistics and safe original cards resolve
+  ---
+  duration_ms: 50.195813
+  type: 'test'
+  ...
+# Subtest: Economics picker, three-subject lazy load, shared deck, schedule and original exclusion
+ok 13 - Economics picker, three-subject lazy load, shared deck, schedule and original exclusion
+  ---
+  duration_ms: 57.80839
+  type: 'test'
+  ...
+# Subtest: Geography bank covers all 38 modules; unique prompts, same-subject links and safe original cards
+ok 14 - Geography bank covers all 38 modules; unique prompts, same-subject links and safe original cards
+  ---
+  duration_ms: 54.536967
+  type: 'test'
+  ...
+# Subtest: Four-subject independent loading and mixed deck, Geography original options, recall picker, scheduling and safety
+ok 15 - Four-subject independent loading and mixed deck, Geography original options, recall picker, scheduling and safety
+  ---
+  duration_ms: 92.077165
+  type: 'test'
+  ...
+# Subtest: reference-checked new question cohort uses existing module links, original cards and shared scheduler
+ok 16 - reference-checked new question cohort uses existing module links, original cards and shared scheduler
+  ---
+  duration_ms: 88.933802
+  type: 'test'
+  ...
+# Subtest: repository round trip, scope, existing progress and incomplete backup
+ok 17 - repository round trip, scope, existing progress and incomplete backup
+  ---
+  duration_ms: 5.393511
+  type: 'test'
+  ...
+# Subtest: recycle complete subject groups; stable subsets and across browser refresh
+ok 18 - recycle complete subject groups; stable subsets and across browser refresh
+  ---
+  duration_ms: 279.378376
+  type: 'test'
+  ...
+# Subtest: essential loader defers full recalls; deduplicates and validates
+ok 19 - essential loader defers full recalls; deduplicates and validates
+  ---
+  duration_ms: 176.463543
+  type: 'test'
+  ...
+# Subtest: explicitly provisional, dropped or unverified items are excluded from new scored pools
+ok 20 - explicitly provisional, dropped or unverified items are excluded from new scored pools
+  ---
+  duration_ms: 5.045953
+  type: 'test'
+  ...
+# Subtest: ordered feature scripts register the QB recycle handler and initialize in classic script context
+ok 21 - ordered feature scripts register the QB recycle handler and initialize in classic script context
+  ---
+  duration_ms: 545.827569
+  type: 'test'
+  ...
+# Subtest: existing mock marking values unchanged
+ok 22 - existing mock marking values unchanged
+  ---
+  duration_ms: 1.648109
+  type: 'test'
+  ...
+# Subtest: catalogue references valid unique IDs without copying question text
+ok 23 - catalogue references valid unique IDs without copying question text
+  ---
+  duration_ms: 204.129402
+  type: 'test'
+  ...
+# Subtest: full Series A pilot resolves every source position without changing canonical bank order
+ok 24 - full Series A pilot resolves every source position without changing canonical bank order
+  ---
+  duration_ms: 5.868552
+  type: 'test'
+  ...
+# Subtest: option permutation retains canonical answer and canonical telemetry letter; rejects malformed mappings
+ok 25 - option permutation retains canonical answer and canonical telemetry letter; rejects malformed mappings
+  ---
+  duration_ms: 6.558625
+  type: 'test'
+  ...
+# Subtest: 2022 Series D pilot resolves all 100 positions, with one unresolved answer quarantined
+ok 26 - 2022 Series D pilot resolves all 100 positions, with one unresolved answer quarantined
+  ---
+  duration_ms: 3.831973
+  type: 'test'
+  ...
+# Subtest: new Allied papers are review gated and added cohort is eligible for shared practice
+ok 27 - new Allied papers are review gated and added cohort is eligible for shared practice
+  ---
+  duration_ms: 17.358379
+  type: 'test'
+  ...
+# Subtest: official provisional evidence is series-specific, review gated, and conflicts cannot be scored
+ok 28 - official provisional evidence is series-specific, review gated, and conflicts cannot be scored
+  ---
+  duration_ms: 71.476346
+  type: 'test'
+  ...
+# Subtest: Home Guards and Soil Conservation Ranger include all 200 positions and protect disputed answers
+ok 29 - Home Guards and Soil Conservation Ranger include all 200 positions and protect disputed answers
+  ---
+  duration_ms: 756.657207
+  type: 'test'
+  ...
+# Subtest: five CCE demo papers resolve all 500 positions and show answer provenance
+ok 30 - five CCE demo papers resolve all 500 positions and show answer provenance
+  ---
+  duration_ms: 19.279576
+  type: 'test'
+  ...
+# Subtest: UPSC CSE 2025 A and 2026 D full-length pilots reuse canonical IDs, preserve source order, and gate key conflicts
+ok 31 - UPSC CSE 2025 A and 2026 D full-length pilots reuse canonical IDs, preserve source order, and gate key conflicts
+  ---
+  duration_ms: 1297.408064
+  type: 'test'
+  ...
+# Subtest: UPSC CSE 2024 Series A preserves 100 original positions and official drops
+ok 32 - UPSC CSE 2024 Series A preserves 100 original positions and official drops
+  ---
+  duration_ms: 10.416526
+  type: 'test'
+  ...
+# Subtest: UPSC CSE 2024 pilot resolves and quarantines official drops, conflicts and new editorial records
+ok 33 - UPSC CSE 2024 pilot resolves and quarantines official drops, conflicts and new editorial records
+  ---
+  duration_ms: 12.327964
+  type: 'test'
+  ...
+# Subtest: recall index holds every registry subject with the same module IDs as its full bank
+ok 34 - recall index holds every registry subject with the same module IDs as its full bank
+  ---
+  duration_ms: 37.862965
+  type: 'test'
+  ...
+# Subtest: seeds every subject
+ok 35 - seeds every subject
+  ---
+  duration_ms: 3592.562945
+  type: 'test'
+  ...
+# Subtest: fails on a data file it does not know about
+ok 36 - fails on a data file it does not know about
+  ---
+  duration_ms: 1874.037475
+  type: 'test'
+  ...
+# Subtest: fails and names a broken reference
+ok 37 - fails and names a broken reference
+  ---
+  duration_ms: 1568.61075
+  type: 'test'
+  ...
+# Subtest: Paar is pinned to English→Assamese; sentence boundaries and token limits
+ok 38 - Paar is pinned to English→Assamese; sentence boundaries and token limits
+  ---
+  duration_ms: 15.388776
+  type: 'test'
+  ...
+# Subtest: Numerals, percentages and dates are guarded and formulas retain English
+ok 39 - Numerals, percentages and dates are guarded and formulas retain English
+  ---
+  duration_ms: 0.478315
+  type: 'test'
+  ...
+# Subtest: Both entry pages load shared UI; no model is requested until translation
+ok 40 - Both entry pages load shared UI; no model is requested until translation
+  ---
+  duration_ms: 3.953724
+  type: 'test'
+  ...
+1..40
+# tests 40
+# suites 0
+# pass 40
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8181.909575

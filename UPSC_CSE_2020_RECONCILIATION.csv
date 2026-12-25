@@ -1,0 +1,276 @@
+position,status,canonicalId,candidateId,confidence,runnerUp,sourceAnswer,canonicalAnswer,answerConflict,sourcePage,stemExcerpt,notes
+1,confirmed_existing,upsc-pre-320,upsc-pre-320,0.9583,0.5651,B,B,False,1,"Consider the following statements:
+    1. Aadhaar metadata cannot be stored for more than three months.
+    2.  State cannot enter into any contract with privat",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+2,confirmed_existing,upsc-pre-147,upsc-pre-147,0.9487,0.5974,B,B,False,1,Rajya Sabha has equal powers with Lok Sabha in,Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+3,confirmed_existing,upsc-pre-319,upsc-pre-319,0.978,0.5475,D,D,False,2,"With reference to the funds under Members of Parliament Local Area Development
+Scheme (MPLADS), which of the following statements are correct?
+    1. MPLADS fun",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+4,confirmed_existing,upsc-pre-35,upsc-pre-35,0.9554,0.6175,D,D,False,2,"Which one of the following categories of ‘Fundamental Rights incorporates against
+untouchability as a form of discrimination?",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+5,confirmed_existing,upsc-pre-58,upsc-pre-58,0.9492,0.5732,B,B,False,3,"In India, separation of judiciary from the executive is enjoined by",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+6,confirmed_existing,upsc-pre-597,upsc-pre-597,1.0,0.4821,D,D,False,3,"Along with the Budget, the Finance Minister also places other documents before the
+Parliament which include ‘The Macro Economic Framework Statement’. The afores",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+7,confirmed_existing,upsc-pre-9,upsc-pre-9,1.0,0.7826,D,D,False,3,A constitutional government by definition is a,Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+8,confirmed_existing,upsc-pre-354,upsc-pre-354,0.9848,0.6473,D,D,False,4,"Other than the Fundamental Rights, which of the following parts of the Constitution of
+India reflect/reflects the principles and provisions of the Universal Dec",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+9,new_editorial_review,upsc-cse-2020-gs1-a-q009,upsc-pre-506,0.5308,0.5265,A,A,False,4,"In India, Legal Services Authorities provide free legal services to which of the following
+type of citizens?
+    1.  Person with an annual income of less than R",New source-transcribed question; editorial review pending; secondary key; optionOrder identity provisional pending independent full-booklet verification
+10,confirmed_existing,upsc-pre-2420,upsc-pre-2420,0.9713,0.5877,C,C,False,5,"Consider the following pairs:
+    International agreement /set-up         Subject
+    1.  Alma-Ata Declaration  —     Healthcare of the people
+    2. Hague Conv",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+11,confirmed_existing,upsc-pre-103,upsc-pre-103,1.0,0.78,B,B,False,6,A Parliamentary System of Government is one in which,Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+12,confirmed_existing,upsc-pre-57,upsc-pre-57,0.9692,0.7246,A,A,False,6,Which part of the Constitution of India declares the ideal of Welfare State?,Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+13,confirmed_existing,upsc-pre-196,upsc-pre-196,0.9627,0.6201,B,D,True,6,"Consider the following statements:
+    1. The  Constitution  of  India  defines  its  ‘basic  structure’  in terms  of  federalism,
+       secularism, fundament",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+14,confirmed_existing,upsc-pre-10,upsc-pre-10,1.0,0.4956,A,A,False,7,One common agreement between Gandhism and Marxism is,Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+15,confirmed_existing,upsc-pre-321,upsc-pre-321,1.0,0.9425,D,D,False,7,"In the context of India, which one of the following is the characteristic appropriate for
+bureaucracy?",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+16,confirmed_existing,upsc-pre-21,upsc-pre-21,1.0,0.7356,D,D,False,8,The Preamble to the Constitution of India is,Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+17,confirmed_existing,upsc-pre-2352,upsc-pre-2352,1.0,0.5556,D,D,False,8,“Gold Tranche” (Reserve Tranche) refers to,Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+18,confirmed_existing,upsc-pre-56,upsc-pre-56,0.9796,0.6341,D,D,False,9,"With reference to the provisions contained in Part IV of the Constitution of India, which
+of the following statements is/are correct?
+    1. They shall be enfor",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+19,reviewed_existing,upsc-pre-355,upsc-pre-355,0.9318,0.5477,D,D,False,9,"Consider the following statements:
+    1.  According to the Constitution of India, a person who is eligible to vote can be made a
+       minister in a State for",Reviewed source stem and canonical candidate; source option ordering requires final booklet audit; optionOrder identity provisional pending independent full-booklet verification
+20,confirmed_existing,upsc-pre-148,upsc-pre-148,0.961,0.5963,C,C,False,10,"Consider the following statements:
+    1. The President of India can summon a session of the Parliament at such place as
+       he/she thinks fit.
+    2. The Co",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+21,reviewed_existing,upsc-pre-1067,upsc-pre-1067,0.8987,0.6467,B,B,False,10,"With reference to the history of India, consider the following pairs:
+     (1)  Anurag      -  In-charge  of  treasury
+                          of the State
+  ",Reviewed source stem and canonical candidate; source option ordering requires final booklet audit; optionOrder identity provisional pending independent full-booklet verification
+22,confirmed_existing,upsc-pre-1133,upsc-pre-1133,0.9893,0.6587,B,B,False,11,"With reference to the religious history of India, consider the following statements:
+    (1) Sthaviravadins belong to Mahayana Buddhism.
+    (2) Lokottaravadin ",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+23,reviewed_existing,upsc-pre-810,upsc-pre-810,0.8581,0.6,A,A,False,11,"Which of the following statements correctly explains the impact of Industrial Revolution
+
+
+                                    11
+  UPSC CSE PRE 2020 GS (PAPER ",Reviewed source stem and canonical candidate; source option ordering requires final booklet audit; optionOrder identity provisional pending independent full-booklet verification
+24,confirmed_existing,upsc-pre-701,upsc-pre-701,0.9814,0.5489,C,C,False,12,"Consider the following events in the history of India:
+    (1) Rise of Pratiharas under King Bhoja
+    (2) Establishment of Pallava power under Mahendravarman –",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+25,confirmed_existing,upsc-pre-775,upsc-pre-775,0.9854,0.6102,C,C,False,12,"Which of the following phrases defines the nature of the 'Hundi' generally referred to in
+    the sources of the post-Harsha period?",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+26,confirmed_existing,upsc-pre-995,upsc-pre-995,0.997,0.588,D,A,True,13,"With reference to the book ""Desher Katha” written by Sakharam Ganesh Deuskar during
+    the freedom struggle, consider the following statements:
+    (1) It warn",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+27,confirmed_existing,upsc-pre-937,upsc-pre-937,1.0,0.5372,B,X,True,14,"The Gandhi-Irwin Pact included which of the following?
+    (1) Invitation to Congress to participate in the Round Table Conference
+    (2) Withdrawal of Ordinan",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+28,confirmed_existing,upsc-pre-996,upsc-pre-996,1.0,0.4841,A,A,False,14,"The Vital-Vidhvansak, the first monthly journal to have the untouchable people as its
+    target audience was published by",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+29,confirmed_existing,upsc-pre-681,upsc-pre-681,1.0,0.7068,A,A,False,15,"With reference to the history of India, the terms ''kulyavapa"" and ""dronavapa"" denote",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+30,confirmed_existing,upsc-pre-669,upsc-pre-669,1.0,0.4896,A,A,False,15,"Who among the following rulers advised his subjects through this inscription?
+   ''Whosoever praises his religious sect or blames other sects out of excessive d",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+31,confirmed_existing,upsc-pre-1134,upsc-pre-1134,1.0,0.6974,C,C,False,16,"With reference to the cultural history of India, which one of the following is the correct
+    description of the term 'paramitas'?",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+32,confirmed_existing,upsc-pre-997,upsc-pre-997,0.9744,0.6006,B,B,False,16,"In the context of Indian history, the Rakhmabai case of 1884 revolved around
+    (1) women's right to gain education
+    (2) age of consent
+    (3) restitution ",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+33,confirmed_existing,upsc-pre-811,upsc-pre-811,0.9857,0.56,B,B,False,17,Indigo cultivation in India declined by the beginning of the 20th century because of,Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+34,confirmed_existing,upsc-pre-1053,upsc-pre-1053,1.0,0.5072,D,D,False,18,Wellesley established the Fort William College at Calcutta because,Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+35,confirmed_existing,upsc-pre-823,upsc-pre-823,1.0,0.6404,D,D,False,18,"With reference to the history of India, ""Ulgulan"" or the Great Tumult is the description of
+   which of the following events?",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+36,confirmed_existing,upsc-pre-1205,upsc-pre-1205,0.9439,0.6232,C,C,False,18,"With reference  to the  scholars/litterateurs  of ancient  India, consider the  following
+   statements:
+    (1) Panini is associated with Pushyamitra Shunga.
+ ",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+37,confirmed_existing,upsc-pre-2104,upsc-pre-2104,0.9825,0.5297,D,D,False,19,"In the context  of recent advances  in human reproductive technology, ""Pronuclear
+    Transfer"" is used for",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+38,confirmed_existing,upsc-pre-2171,upsc-pre-2171,0.9833,0.5547,D,B,True,20,"With the present state of development, Artificial Intelligence can effectively do which of
+    the following?
+    (1) Bring down electricity consumption in indu",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+39,confirmed_existing,upsc-pre-2148,upsc-pre-2148,0.969,0.6046,C,C,False,21,"With reference to Visible Light Communication (VLC) technology, which of the following
+   statements are correct?
+    (1) VLC uses electromagnetic spectrum wave",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+40,confirmed_existing,upsc-pre-2214,upsc-pre-2214,0.9871,0.5745,D,D,False,21,"With reference to ""Blockchain Technology"" consider the following statements:
+    (1) It is a public ledger that everyone can inspect, but which no single user c",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+41,confirmed_existing,upsc-pre-2176,upsc-pre-2176,0.9899,0.6046,D,C,True,22,"With reference to carbon nanotubes, consider the following statements:
+    (1) They can be used as carriers of drugs and antigens in the human body.
+    (2) The",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+42,confirmed_existing,upsc-pre-2215,upsc-pre-2215,0.9879,0.5339,D,D,False,23,"Consider the following activities:
+    (1) Spraying pesticides on a crop field
+    (2) Inspecting the craters of active volcanoes
+    (3) Collecting breath samp",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+43,reviewed_existing,upsc-pre-2228,upsc-pre-2228,0.8808,0.4348,D,D,False,23,"""The experiment will employ a trio of spacecraft flying in formation in the shape of an
+    equilateral  triangle  that has sides one  million kilometres long, ",Reviewed source stem and canonical candidate; source option ordering requires final booklet audit; optionOrder identity provisional pending independent full-booklet verification
+44,confirmed_existing,upsc-pre-2105,upsc-pre-2105,1.0,0.6021,D,D,False,24,"Consider the following statements:
+    (1) Genetic changes can be introduced in the cells that produce eggs or sperms of a
+       prospective parent.
+    (2) A ",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+45,confirmed_existing,upsc-pre-2103,upsc-pre-2103,0.9873,0.5387,B,B,False,25,"What is the importance of using Pneumococcal Conjugate Vaccines in India?
+    (1) These vaccines are effective against pneumonia as well as meningitis and sepsi",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+46,confirmed_existing,upsc-pre-2149,upsc-pre-2149,1.0,0.5895,A,A,False,26,"In India, the term ""Public Key Infrastructure"" is used in the context of",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+47,reviewed_existing,upsc-pre-1981,upsc-pre-1981,0.9323,0.5828,C,C,False,26,"Which of the following statements are correct regarding the general difference between
+    plant and animal cells?
+    (1) Plant cells have cellulose cell walls",Reviewed source stem and canonical candidate; source option ordering requires final booklet audit; optionOrder identity provisional pending independent full-booklet verification
+48,confirmed_existing,upsc-pre-1708,upsc-pre-1708,0.9816,0.6064,D,A,True,27,"Which of the following are the reasons/factors for exposure to benzene pollution?
+    (1) Automobile exhaust
+    (2) Tobacco smoke
+    (3) Wood burning
+    (4) ",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+49,confirmed_existing,upsc-pre-469,upsc-pre-469,0.984,0.5614,A,A,False,28,"If another global financial crisis happens in the near future, which of the following
+actions/policies are most likely to give some immunity to India?
+    (1) N",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+50,confirmed_existing,upsc-pre-569,upsc-pre-569,1.0,0.4526,D,D,False,28,"If you withdraw Rs. 1,00,000 in cash from your Demand Deposit Account at your bank,
+the immediate effect on aggregate money supply in the economy will be",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+51,confirmed_existing,upsc-pre-465,upsc-pre-465,1.0,0.6774,B,B,False,29,"With reference to Foreign Direct Investment in India, which one of the following is
+considered its major characteristic?",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+52,new_editorial_review,upsc-cse-2020-gs1-a-q052,pre-2022-q35,0.5904,0.5835,D,D,False,29,"With reference to the international trade of India at present, which of the following
+statements is/are correct?
+    1.  India’s merchandise exports are less th",New source-transcribed question; editorial review pending; secondary key; optionOrder identity provisional pending independent full-booklet verification
+53,new_editorial_review,upsc-cse-2020-gs1-a-q053,capf-2022-q94,0.6957,0.6176,A,A,False,31,"The term ‘West Texas Intermediate’ sometimes found in news, refers to a grade of",New source-transcribed question; editorial review pending; secondary key; optionOrder identity provisional pending independent full-booklet verification
+54,confirmed_existing,upsc-pre-568,upsc-pre-568,1.0,0.6308,D,D,False,31,"In the context of the Indian economy, non-financial debt includes which of the following?
+    1. Housing loans owed by households.
+    2. Amounts outstanding on",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+55,confirmed_existing,upsc-pre-2430,upsc-pre-2430,0.964,0.4968,B,B,False,31,"In India, why are some nuclear reactors kept “IAEA Safeguards” while others are not?",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+56,confirmed_existing,upsc-pre-2419,upsc-pre-2419,1.0,0.6248,C,C,False,32,"With reference to Trade-Related Investment Measures (TRIMS), which of the following
+statements is/are correct?
+    1.  Quantitative restrictions on imports by f",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+57,confirmed_existing,upsc-pre-571,upsc-pre-571,0.9805,0.5811,B,B,False,32,"If the RBI decides to adopt an expansionist monetary policy, which of the following would
+it not do?
+    1. Cut and optimize the Statutory Liquidity Ratio
+    2",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+58,reviewed_existing,upsc-pre-388,upsc-pre-388,0.9247,0.5875,B,B,False,33,"With reference to the Indian economy after the 1991 economic liberalization, consider
+the following statements:
+    1. Worker productivity (Rupee per worker at ",Reviewed source stem and canonical candidate; source option ordering requires final booklet audit; optionOrder identity provisional pending independent full-booklet verification
+59,confirmed_existing,upsc-pre-570,upsc-pre-570,1.0,0.5668,B,B,False,34,"Consider the following statements:
+    1.  In terms  of short-term  credit  delivery  to the  agriculture  sector,  District Central
+   Cooperative  Banks  (DCC",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+60,confirmed_existing,upsc-pre-2147,upsc-pre-2147,0.9956,0.5051,B,B,False,35,"In India, under cyber insurance for individuals, which of the following benefits are
+generally covered, in addition to payment for the loss of funds and other b",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+61,confirmed_existing,upsc-pre-2296,upsc-pre-2296,0.9504,0.531,C,C,False,35,"In India, which of the following can be considered as public investment in agriculture?
+    1. Fixing Minimum Support Price for agricultural produce of all crop",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+62,confirmed_existing,upsc-pre-567,upsc-pre-567,0.9971,0.5268,A,A,False,36,"What is the importance of the term “Interest Coverage Ratio” of a firm in India?
+    1. It helps in understanding the present risk of a firm that a bank is goin",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+63,reviewed_existing,upsc-pre-566,upsc-pre-566,0.9159,0.5831,D,D,False,36,"Which of the following factors/policies were affecting the price of rice in India in the
+recent past?
+    1. Minimum Support Price
+    2. Government’s trading
+
+",Reviewed source stem and canonical candidate; source option ordering requires final booklet audit; optionOrder identity provisional pending independent full-booklet verification
+64,confirmed_existing,upsc-pre-2429,upsc-pre-2429,1.0,0.6403,B,B,False,37,"Consider the following statements:
+    1. The value of Indo-Sri Lanka trade has consistently increased in the last decade.
+    2. “Textile and textile articles”",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+65,confirmed_existing,upsc-pre-2351,upsc-pre-2351,1.0,0.6667,A,A,False,38,In which one of the following groups are all the four countries members of G20?,Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+66,confirmed_existing,upsc-pre-2308,upsc-pre-2308,0.9972,0.525,B,B,False,38,"Under the Kisan Credit Card scheme, short-term credit support is given to farmers for
+which of the following purposes?
+    1. Working capital for maintenance of",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+67,confirmed_existing,upsc-pre-396,upsc-pre-396,0.9921,0.5958,A,A,False,39,"Consider the following statements:
+    1. The weightage of food in Consumer Price Index (CPI) is higher than that Wholesale
+    Price Index (WPI).
+    2. The WP",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+68,confirmed_existing,upsc-pre-1528,upsc-pre-1528,0.9695,0.6934,C,C,False,40,"Consider the following pairs:
+   River                Flows into
+    1. Mekong           Andaman Sea
+    2. Thames                  Irish Sea
+    3. Volga      ",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+69,confirmed_existing,upsc-pre-2297,upsc-pre-2297,0.9982,0.5982,D,D,False,40,"Consider the following statements:
+    1. In the case of all cereals, pulses and oil-seeds, the procurement at Minimum Support
+    Price (MSP) is unlimited in a",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+70,confirmed_existing,upsc-pre-507,upsc-pre-507,1.0,0.5726,C,C,False,40,"With reference to the Indian economy, consider the following statements:
+    1. ‘Commercial Paper’ is a short-term unsecured promissory note.
+    2. ‘Certificat",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+71,confirmed_existing,upsc-pre-1135,upsc-pre-1135,0.9975,0.6667,B,B,False,41,"With reference to the cultural history of India, consider the following pairs:
+    1. Parivrajaka — Renunciant and Wanderer
+    2. Shramana — Priest with a high",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+72,confirmed_existing,upsc-pre-1876,upsc-pre-1876,1.0,0.6098,A,A,False,41,"With reference to Indian elephants, consider the following statements:
+    1. The leader of an elephant group is a female.
+    2. The maximum gestation period c",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+73,confirmed_existing,upsc-pre-1824,upsc-pre-1824,0.9924,0.6552,C,C,False,42,"Which of the following Protected Areas are located in Cauvery basin?
+    1. Nagarhole National Park
+    2. Papikonda National Park
+    3. Sathyamangalam Tiger R",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+74,confirmed_existing,upsc-pre-1877,upsc-pre-1877,1.0,0.5405,A,A,False,42,"With reference to India’s biodiversity, Ceylon frogmouth, Coppersmith barbet, Gray-
+chinned minivet and White-throated redstart are",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+75,reviewed_existing,upsc-pre-1878,upsc-pre-1878,0.7256,0.5177,A,A,False,42,"Which one of the following protected areas is the of the (Barasingha) that thrives well on
+hard ground well-known  for conservation of a sub-species Indian swam",Reviewed source stem and canonical candidate; source option ordering requires final booklet audit; optionOrder identity provisional pending independent full-booklet verification
+76,confirmed_existing,upsc-pre-2223,upsc-pre-2223,1.0,0.6389,D,D,False,43,"Steel slag can be the material for which of the following?
+    1. Construction of base road
+    2. Improvement of agricultural soil
+    3. Production of cement
+",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+77,confirmed_existing,upsc-pre-1879,upsc-pre-1879,0.981,0.6571,A,A,False,43,"Which of the following are the most likely places to find the musk deer in its natural
+habitat?
+    1. Askot Wildlife Sanctuary
+    2. Gangotri National Park
+  ",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+78,confirmed_existing,upsc-pre-1696,upsc-pre-1696,0.9843,0.5811,A,A,False,44,"In rural road construction, the use of which of the following is preferred for ensuring
+environmental sustainability or to reduce carbon footprint?
+    1. Coppe",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+79,confirmed_existing,upsc-pre-1709,upsc-pre-1709,0.9556,0.6341,D,D,False,44,"Consider the following statements:
+    1. Coal ash contains arsenic, lead and mercury.
+    2. Coal-fired power plants release sulphur dioxide and oxides of nitr",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+80,confirmed_existing,upsc-pre-2241,upsc-pre-2241,0.9489,0.5229,D,D,False,45,"What is the use of biochar in farming?
+    1. ‘Biochar can be used as a part of the growing medium in vertical farming.
+    2. When biochar is a part of the gro",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+81,confirmed_existing,upsc-pre-1772,upsc-pre-1772,1.0,0.7094,A,A,False,45,"If a particular plant species is placed under Schedule VI of The Wildlife Protection Act,
+1972, what is the implication?",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+82,confirmed_existing,upsc-pre-680,upsc-pre-680,0.9851,0.6082,A,A,False,46,"With reference to the period of Gupta dynasty in ancient India, the towns Ghantasala,
+Kadura and Chaul were well known as",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+83,confirmed_existing,upsc-pre-2257,upsc-pre-2257,0.9931,0.6013,D,D,False,46,"What is/are the advantage/advantages of zero tillage in agriculture?
+    1. Sowing of wheat is possible without burning the residue of previous crop.
+    2. Wit",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+84,confirmed_existing,upsc-pre-1672,upsc-pre-1672,1.0,0.5941,A,A,False,47,"According to India’s National Policy on Biofuels, which of the following can be used as
+raw materials for the production of biofuels?
+    1. Cassava
+    2. Dama",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+85,confirmed_existing,upsc-pre-1745,upsc-pre-1745,1.0,0.6919,A,A,False,47,"Which one of the following statements best describes the term ‘Social Cost of Carbon’?
+It is a measure, in monetary value, of the",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+86,confirmed_existing,upsc-pre-2273,upsc-pre-2273,0.9984,0.6095,A,A,False,47,"With reference to pulse production in India, consider the following statements:
+    1. Black gram can be cultivated as both kharif and rabi crop.
+    2. Green-g",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+87,confirmed_existing,upsc-pre-2274,upsc-pre-2274,0.996,0.4608,A,A,False,48,"“The crop is subtropical in nature. A hard frost is injurious to it. It requires at least 210
+frost-free days and 50 to 100 centimeters of rainfall for its grow",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+88,confirmed_existing,upsc-pre-1671,upsc-pre-1671,1.0,0.623,D,D,False,49,"With reference to solar water pumps, consider the following statements:
+    1.  Solar power can be used for running surface pumps and not for submersible Pumps.",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+89,confirmed_existing,upsc-pre-2272,upsc-pre-2272,0.9991,0.5308,C,C,False,49,"With reference to the current trends in the cultivation of sugarcane in India, consider the
+following statements:
+    1. A substantial saving in seed material i",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+90,reviewed_existing,upsc-pre-2258,upsc-pre-2258,0.8696,0.6381,D,A,True,50,"In the context of India, which of the following is/are considered to be of practice(s) of
+eco-friendly agriculture?
+    1. Crop diversification
+    2. Legume in",Reviewed source stem and canonical candidate; source option ordering requires final booklet audit; optionOrder identity provisional pending independent full-booklet verification
+91,confirmed_existing,upsc-pre-2242,upsc-pre-2242,0.9415,0.578,C,C,False,50,"What are the advantages of fertigation in agriculture?
+    1. Controlling the alkalinity of irrigation water is possible.
+
+
+                                    ",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+92,confirmed_existing,upsc-pre-1395,upsc-pre-1395,1.0,0.6091,D,D,False,51,"Consider the following minerals:
+    1. Bentonite
+    2. Chromite
+    3. Kyanite
+    4. Sillimanite
+    In India, which of the above is/are officially designate",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+93,new_editorial_review,upsc-cse-2020-gs1-a-q093,upsc-pre-2421,0.5897,0.5847,B,B,False,52,"With reference to Ocean Mean Temperature (OMT), which of the following statements
+is/are correct?
+    1. OMT is measured up to a depth of 26°C isotherm which is",New source-transcribed question; editorial review pending; secondary key; optionOrder identity provisional pending independent full-booklet verification
+94,confirmed_existing,upsc-pre-2240,upsc-pre-2240,0.9911,0.5901,B,B,False,52,"With reference to chemical fertilizers in India, consider the following statements:
+    1. At present, the retail price of chemical fertilizers is market-driven",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+95,new_editorial_review,upsc-cse-2020-gs1-a-q095,upsc-pre-971,0.6784,0.6754,C,C,False,53,"With reference to India’s Desert National Park, which of the following statements are
+correct?
+    1. It is spread over two districts.
+    2. There is no human ",New source-transcribed question; editorial review pending; secondary key; optionOrder identity provisional pending independent full-booklet verification
+96,confirmed_existing,upsc-pre-1584,upsc-pre-1584,1.0,0.5357,D,D,False,54,Siachen Glacier is situated to the,Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+97,confirmed_existing,upsc-pre-1262,upsc-pre-1262,0.9976,0.6761,A,A,False,54,"With reference  to the  history  of  India,
+consider the following pairs :
+   Famous Place         Present State
+    1, Bhilsa       Madhya Pradesh
+    2. Dwara",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+98,confirmed_existing,upsc-pre-1773,upsc-pre-1773,1.0,0.6338,B,B,False,55,"Consider the following statements :
+    1. 36% of India’s districts are classified as “overexploited” or “critical” by the Central
+   Ground Water Authority (CG",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+99,confirmed_existing,upsc-pre-1314,upsc-pre-1314,0.9738,0.6324,C,C,False,55,"Consider the following statements:
+    1. Jet streams occur in the Northern Hemisphere only.
+    2. Only some cyclones develop an eye.
+    3. The temperature in",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification
+100,confirmed_existing,upsc-pre-1825,upsc-pre-1825,1.0,0.6165,C,C,False,56,"Among the following Tiger Reserves, which one has the largest area under “Critical
+Tiger Habitat”?",Secondary Vajiram & Ravi key; options and booklet ordering not independently certified; optionOrder identity provisional pending independent full-booklet verification

@@ -1,0 +1,257 @@
+{
+  "paperId": "apsc-insp-stat-gk-04-2023",
+  "authority": "APSC",
+  "exam": "Inspector of Statistics",
+  "year": 2023,
+  "paper": "General Studies / General Knowledge",
+  "series": "D",
+  "session": null,
+  "durationSec": 7200,
+  "totalQuestions": 100,
+  "maximumMarks": 100,
+  "positiveMarks": 1.0,
+  "negativeMarks": null,
+  "source": "Insp_Stat_GK_04_2023.pdf",
+  "sourceSha256": "33f1370d1e5feb4a8c8583937d16eadd9f740385018c11c5e707a8c22ee0d8db",
+  "status": "review_pending",
+  "answerKeyStatus": "not_independently_verified",
+  "matchedCount": 20,
+  "candidateCount": 29,
+  "mode": "apsc_mode",
+  "questions": [
+    {
+      "position": 1,
+      "questionId": "pre-insp-stat-23-q1",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.952,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 2,
+      "questionId": "pre-insp-stat-23-q2",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.955,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 3,
+      "questionId": "pre-insp-stat-23-q3",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 4,
+      "questionId": "pre-insp-stat-23-q4",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.889,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 5,
+      "questionId": "pre-insp-stat-23-q5",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 6,
+      "questionId": "pre-insp-stat-23-q6",
+      "sourcePage": 2,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.84,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 7,
+      "questionId": "pre-insp-stat-23-q7",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.84,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 8,
+      "questionId": "pre-insp-stat-23-q8",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.955,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 9,
+      "questionId": "pre-insp-stat-23-q9",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 10,
+      "questionId": "pre-insp-stat-23-q10",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.72,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 11,
+      "questionId": "pre-insp-stat-23-q11",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 12,
+      "questionId": "pre-insp-stat-23-q12",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 13,
+      "questionId": "pre-insp-stat-23-q13",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 14,
+      "questionId": "pre-insp-stat-23-q14",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 77,
+      "questionId": "pre-insp-stat-23-q77",
+      "sourcePage": 13,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.84,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 78,
+      "questionId": "pre-insp-stat-23-q78",
+      "sourcePage": 13,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 81,
+      "questionId": "pre-insp-stat-23-q81",
+      "sourcePage": 14,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 82,
+      "questionId": "pre-insp-stat-23-q82",
+      "sourcePage": 14,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.75,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 83,
+      "questionId": "pre-insp-stat-23-q83",
+      "sourcePage": 14,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 84,
+      "questionId": "pre-insp-stat-23-q84",
+      "sourcePage": 14,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 85,
+      "questionId": "pre-insp-stat-23-q85",
+      "sourcePage": 15,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.786,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 87,
+      "questionId": "pre-insp-stat-23-q87",
+      "sourcePage": 15,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 88,
+      "questionId": "pre-insp-stat-23-q88",
+      "sourcePage": 15,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 90,
+      "questionId": "pre-insp-stat-23-q90",
+      "sourcePage": 16,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.818,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 92,
+      "questionId": "pre-insp-stat-23-q92",
+      "sourcePage": 16,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 94,
+      "questionId": "pre-insp-stat-23-q94",
+      "sourcePage": 17,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 95,
+      "questionId": "pre-insp-stat-23-q95",
+      "sourcePage": 17,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.72,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 96,
+      "questionId": "pre-insp-stat-23-q96",
+      "sourcePage": 17,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 98,
+      "questionId": "pre-insp-stat-23-q98",
+      "sourcePage": 18,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.8,
+      "optionOrderStatus": "needs_review"
+    }
+  ],
+  "notes": "Draft only. Existing question numbers and OCR stem evidence are candidate positions, not certified original sequence or option order. Source-specific answer keys, marking, metadata and missing positions require review.",
+  "metadataVerification": "provisional_from_filename_and_cover_OCR"
+}

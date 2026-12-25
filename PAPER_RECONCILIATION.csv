@@ -1,0 +1,1221 @@
+year,position,candidate_question_id,match_status,source_pdf_page,stem_ocr_similarity,source_number_observed,option_order_candidate,review_note
+1998,1,pre-cce-1998-q1,candidate,2,1.0,True,,Option order and full question require source review
+1998,2,pre-cce-1998-q2,needs_review,2,0.529,False,,Option order and full question require source review
+1998,3,pre-cce-1998-q3,needs_review,3,0.727,False,,Option order and full question require source review
+1998,4,pre-cce-1998-q4,needs_review,2,0.75,True,,Option order and full question require source review
+1998,5,pre-cce-1998-q5,needs_review,3,0.769,False,,Option order and full question require source review
+1998,6,pre-cce-1998-q6,needs_review,2,0.581,False,,Option order and full question require source review
+1998,7,pre-cce-1998-q7,needs_review,2,0.375,True,,Option order and full question require source review
+1998,8,pre-cce-1998-q8,needs_review,2,0.941,False,,Option order and full question require source review
+1998,9,pre-cce-1998-q9,needs_review,2,0.417,False,,Option order and full question require source review
+1998,10,pre-cce-1998-q10,needs_review,2,0.778,True,,Option order and full question require source review
+1998,11,pre-cce-1998-q11,needs_review,2,0.269,False,,Option order and full question require source review
+1998,12,pre-cce-1998-q12,needs_review,2,0.412,True,,Option order and full question require source review
+1998,13,pre-cce-1998-q13,needs_review,2,0.467,False,ABCD,Option order and full question require source review
+1998,14,pre-cce-1998-q14,candidate,2,1.0,True,,Option order and full question require source review
+1998,15,pre-cce-1998-q15,needs_review,2,0.533,False,,Option order and full question require source review
+1998,16,pre-cce-1998-q16,needs_review,2,0.75,True,ABCD,Option order and full question require source review
+1998,17,pre-cce-1998-q17,needs_review,2,0.552,False,,Option order and full question require source review
+1998,18,pre-cce-1998-q18,needs_review,2,0.417,True,,Option order and full question require source review
+1998,19,pre-cce-1998-q19,needs_review,2,0.426,False,,Option order and full question require source review
+1998,20,pre-cce-1998-q20,needs_review,2,0.6,True,,Option order and full question require source review
+1998,21,pre-cce-1998-q21,needs_review,2,0.625,False,,Option order and full question require source review
+1998,22,pre-cce-1998-q22,needs_review,2,0.531,True,,Option order and full question require source review
+1998,23,pre-cce-1998-q23,candidate,2,1.0,True,,Option order and full question require source review
+1998,24,pre-cce-1998-q24,needs_review,2,0.9,False,,Option order and full question require source review
+1998,25,pre-cce-1998-q25,candidate,2,1.0,True,,Option order and full question require source review
+1998,26,pre-cce-1998-q26,needs_review,2,0.6,True,,Option order and full question require source review
+1998,27,pre-cce-1998-q27,needs_review,2,0.516,False,,Option order and full question require source review
+1998,28,pre-cce-1998-q28,candidate,2,1.0,True,ABCD,Option order and full question require source review
+1998,29,pre-cce-1998-q29,needs_review,2,0.552,False,,Option order and full question require source review
+1998,30,pre-cce-1998-q30,candidate,3,0.833,True,,Option order and full question require source review
+1998,31,pre-cce-1998-q31,candidate,3,1.0,True,ABCD,Option order and full question require source review
+1998,32,pre-cce-1998-q32,candidate,3,1.0,True,ABCD,Option order and full question require source review
+1998,33,pre-cce-1998-q33,candidate,3,1.0,True,,Option order and full question require source review
+1998,34,pre-cce-1998-q34,candidate,3,1.0,True,ABCD,Option order and full question require source review
+1998,35,pre-cce-1998-q35,candidate,3,1.0,True,ABCD,Option order and full question require source review
+1998,36,pre-cce-1998-q36,candidate,3,1.0,True,,Option order and full question require source review
+1998,37,pre-cce-1998-q37,candidate,3,1.0,True,,Option order and full question require source review
+1998,38,pre-cce-1998-q38,candidate,3,1.0,True,,Option order and full question require source review
+1998,39,pre-cce-1998-q39,candidate,3,1.0,True,,Option order and full question require source review
+1998,40,pre-cce-1998-q40,candidate,3,1.0,True,ABCD,Option order and full question require source review
+1998,41,pre-cce-1998-q41,candidate,3,0.917,True,,Option order and full question require source review
+1998,42,pre-cce-1998-q42,candidate,3,1.0,True,ABCD,Option order and full question require source review
+1998,43,pre-cce-1998-q43,candidate,3,0.889,True,ABCD,Option order and full question require source review
+1998,44,pre-cce-1998-q44,candidate,3,0.897,True,,Option order and full question require source review
+1998,45,pre-cce-1998-q45,needs_review,3,0.857,False,ABCD,Option order and full question require source review
+1998,46,pre-cce-1998-q46,candidate,3,0.941,True,ABCD,Option order and full question require source review
+1998,47,pre-cce-1998-q47,candidate,3,1.0,True,ABCD,Option order and full question require source review
+1998,48,pre-cce-1998-q48,candidate,3,1.0,True,,Option order and full question require source review
+1998,49,pre-cce-1998-q49,candidate,3,0.833,True,,Option order and full question require source review
+1998,50,pre-cce-1998-q50,candidate,3,1.0,True,ABCD,Option order and full question require source review
+1998,51,pre-cce-1998-q51,candidate,3,1.0,True,,Option order and full question require source review
+1998,52,pre-cce-1998-q52,candidate,3,1.0,True,,Option order and full question require source review
+1998,53,pre-cce-1998-q53,candidate,3,1.0,True,,Option order and full question require source review
+1998,54,pre-cce-1998-q54,candidate,3,1.0,True,,Option order and full question require source review
+1998,55,pre-cce-1998-q55,candidate,3,0.933,True,,Option order and full question require source review
+1998,56,pre-cce-1998-q56,candidate,3,1.0,True,ABCD,Option order and full question require source review
+1998,57,pre-cce-1998-q57,needs_review,3,0.818,True,ABCD,Option order and full question require source review
+1998,58,pre-cce-1998-q58,needs_review,3,0.833,False,,Option order and full question require source review
+1998,59,pre-cce-1998-q59,candidate,3,1.0,True,,Option order and full question require source review
+1998,60,pre-cce-1998-q60,needs_review,3,0.909,False,ABCD,Option order and full question require source review
+1998,61,pre-cce-1998-q61,candidate,3,0.87,True,,Option order and full question require source review
+1998,62,pre-cce-1998-q62,candidate,3,0.889,True,,Option order and full question require source review
+1998,63,pre-cce-1998-q63,candidate,3,1.0,True,ABCD,Option order and full question require source review
+1998,64,pre-cce-1998-q64,needs_review,3,1.0,False,,Option order and full question require source review
+1998,65,pre-cce-1998-q65,candidate,4,1.0,True,ABCD,Option order and full question require source review
+1998,66,pre-cce-1998-q66,needs_review,4,0.75,True,,Option order and full question require source review
+1998,67,pre-cce-1998-q67,needs_review,4,0.88,False,ABCD,Option order and full question require source review
+1998,68,pre-cce-1998-q68,candidate,4,0.909,True,ABCD,Option order and full question require source review
+1998,69,pre-cce-1998-q69,candidate,4,1.0,True,,Option order and full question require source review
+1998,70,pre-cce-1998-q70,candidate,4,1.0,True,,Option order and full question require source review
+1998,71,pre-cce-1998-q71,needs_review,4,0.808,True,,Option order and full question require source review
+1998,72,pre-cce-1998-q72,candidate,4,1.0,True,,Option order and full question require source review
+1998,73,pre-cce-1998-q73,candidate,4,1.0,True,ABCD,Option order and full question require source review
+1998,74,pre-cce-1998-q74,candidate,4,1.0,True,ABCD,Option order and full question require source review
+1998,75,pre-cce-1998-q75,needs_review,4,0.609,True,,Option order and full question require source review
+1998,76,pre-cce-1998-q76,needs_review,4,0.778,True,,Option order and full question require source review
+1998,77,pre-cce-1998-q77,needs_review,4,0.8,True,ABCD,Option order and full question require source review
+1998,78,pre-cce-1998-q78,candidate,4,1.0,True,,Option order and full question require source review
+1998,79,pre-cce-1998-q79,needs_review,4,0.818,True,,Option order and full question require source review
+1998,80,pre-cce-1998-q80,needs_review,4,0.367,False,,Option order and full question require source review
+1998,81,pre-cce-1998-q81,needs_review,4,0.824,True,,Option order and full question require source review
+1998,82,pre-cce-1998-q82,needs_review,4,0.857,False,,Option order and full question require source review
+1998,83,pre-cce-1998-q83,needs_review,4,0.815,True,,Option order and full question require source review
+1998,84,pre-cce-1998-q84,needs_review,4,1.0,False,ABCD,Option order and full question require source review
+1998,85,pre-cce-1998-q85,candidate,4,1.0,True,,Option order and full question require source review
+1998,86,pre-cce-1998-q86,candidate,4,1.0,True,ABCD,Option order and full question require source review
+1998,87,pre-cce-1998-q87,candidate,4,1.0,True,,Option order and full question require source review
+1998,88,pre-cce-1998-q88,candidate,4,1.0,True,,Option order and full question require source review
+1998,89,pre-cce-1998-q89,candidate,4,1.0,True,,Option order and full question require source review
+1998,90,pre-cce-1998-q90,needs_review,5,0.824,False,,Option order and full question require source review
+1998,91,pre-cce-1998-q91,needs_review,5,0.846,False,,Option order and full question require source review
+1998,92,pre-cce-1998-q92,needs_review,5,0.977,False,,Option order and full question require source review
+1998,93,pre-cce-1998-q93,needs_review,5,1.0,False,,Option order and full question require source review
+1998,94,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+1998,95,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+1998,96,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+1998,97,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+1998,98,pre-cce-1998-q98,needs_review,5,0.727,True,ABCD,Option order and full question require source review
+1998,99,pre-cce-1998-q99,candidate,5,1.0,True,,Option order and full question require source review
+1998,100,pre-cce-1998-q100,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2001,1,pre-cce-2001-q1,needs_review,2,1.0,False,ABCD,Option order and full question require source review
+2001,2,pre-cce-2001-q2,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2001,3,pre-cce-2001-q3,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2001,4,pre-cce-2001-q4,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2001,5,pre-cce-2001-q5,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2001,6,pre-cce-2001-q6,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2001,7,pre-cce-2001-q7,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2001,8,pre-cce-2001-q8,needs_review,2,1.0,False,,Option order and full question require source review
+2001,9,pre-cce-2001-q9,candidate,2,0.889,True,ABCD,Option order and full question require source review
+2001,10,pre-cce-2001-q10,candidate,2,0.923,True,ABCD,Option order and full question require source review
+2001,11,pre-cce-2001-q11,needs_review,2,1.0,False,CABD,Option order and full question require source review
+2001,12,pre-cce-2001-q12,candidate,2,0.9,True,ABCD,Option order and full question require source review
+2001,13,pre-cce-2001-q13,candidate,2,1.0,True,,Option order and full question require source review
+2001,14,pre-cce-2001-q14,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2001,15,pre-cce-2001-q15,needs_review,2,1.0,False,,Option order and full question require source review
+2001,16,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2001,17,pre-cce-2001-q17,candidate,2,0.857,True,,Option order and full question require source review
+2001,18,pre-cce-2001-q18,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2001,19,pre-cce-2001-q19,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2001,20,pre-cce-2001-q20,candidate,2,1.0,True,,Option order and full question require source review
+2001,21,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2001,22,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2001,23,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2001,24,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2001,25,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2001,26,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2001,27,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2001,28,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2001,29,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2001,30,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2001,31,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2001,32,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2001,33,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2001,34,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2001,35,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2001,36,pre-cce-2001-q36,candidate,3,1.0,True,,Option order and full question require source review
+2001,37,pre-cce-2001-q37,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2001,38,pre-cce-2001-q38,candidate,3,0.923,True,,Option order and full question require source review
+2001,39,pre-cce-2001-q39,candidate,3,1.0,True,,Option order and full question require source review
+2001,40,pre-cce-2001-q40,candidate,3,1.0,True,,Option order and full question require source review
+2001,41,pre-cce-2001-q41,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2001,42,pre-cce-2001-q42,candidate,3,1.0,True,,Option order and full question require source review
+2001,43,pre-cce-2001-q43,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2001,44,pre-cce-2001-q44,needs_review,3,0.714,True,ABCD,Option order and full question require source review
+2001,45,pre-cce-2001-q45,candidate,3,1.0,True,,Option order and full question require source review
+2001,46,pre-cce-2001-q46,candidate,3,0.882,True,,Option order and full question require source review
+2001,47,pre-cce-2001-q47,needs_review,3,0.75,True,ABCD,Option order and full question require source review
+2001,48,pre-cce-2001-q48,needs_review,3,0.667,True,CABD,Option order and full question require source review
+2001,49,pre-cce-2001-q49,needs_review,3,0.9,False,,Option order and full question require source review
+2001,50,pre-cce-2001-q50,candidate,3,1.0,True,,Option order and full question require source review
+2001,51,pre-cce-2001-q51,candidate,3,0.941,True,ABCD,Option order and full question require source review
+2001,52,pre-cce-2001-q52,candidate,3,0.875,True,,Option order and full question require source review
+2001,53,pre-cce-2001-q53,candidate,3,0.909,True,ABCD,Option order and full question require source review
+2001,54,pre-cce-2001-q54,needs_review,3,0.722,False,,Option order and full question require source review
+2001,55,pre-cce-2001-q55,candidate,3,0.842,True,,Option order and full question require source review
+2001,56,pre-cce-2001-q56,candidate,3,1.0,True,,Option order and full question require source review
+2001,57,pre-cce-2001-q57,candidate,3,0.929,True,ABCD,Option order and full question require source review
+2001,58,pre-cce-2001-q58,candidate,3,1.0,True,,Option order and full question require source review
+2001,59,pre-cce-2001-q59,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2001,60,pre-cce-2001-q60,needs_review,3,1.0,False,ABCD,Option order and full question require source review
+2001,61,pre-cce-2001-q61,candidate,3,1.0,True,,Option order and full question require source review
+2001,62,pre-cce-2001-q62,candidate,3,1.0,True,,Option order and full question require source review
+2001,63,pre-cce-2001-q63,candidate,3,1.0,True,,Option order and full question require source review
+2001,64,pre-cce-2001-q64,needs_review,3,1.0,False,ABCD,Option order and full question require source review
+2001,65,pre-cce-2001-q65,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2001,66,pre-cce-2001-q66,needs_review,3,0.909,False,,Option order and full question require source review
+2001,67,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2001,68,pre-cce-2001-q68,needs_review,4,0.538,True,,Option order and full question require source review
+2001,69,pre-cce-2001-q69,needs_review,4,0.5,False,,Option order and full question require source review
+2001,70,pre-cce-2001-q70,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2001,71,pre-cce-2001-q71,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2001,72,pre-cce-2001-q72,candidate,4,1.0,True,,Option order and full question require source review
+2001,73,pre-cce-2001-q73,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2001,74,pre-cce-2001-q74,candidate,4,1.0,True,,Option order and full question require source review
+2001,75,pre-cce-2001-q75,candidate,4,1.0,True,,Option order and full question require source review
+2001,76,pre-cce-2001-q76,needs_review,4,0.615,True,,Option order and full question require source review
+2001,77,pre-cce-2001-q77,needs_review,4,0.571,False,,Option order and full question require source review
+2001,78,pre-cce-2001-q78,needs_review,4,0.643,True,,Option order and full question require source review
+2001,79,pre-cce-2001-q79,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2001,80,pre-cce-2001-q80,candidate,4,1.0,True,,Option order and full question require source review
+2001,81,pre-cce-2001-q81,needs_review,4,0.88,False,ABCD,Option order and full question require source review
+2001,82,pre-cce-2001-q82,needs_review,4,1.0,False,,Option order and full question require source review
+2001,83,pre-cce-2001-q83,needs_review,4,0.412,False,,Option order and full question require source review
+2001,84,pre-cce-2001-q84,needs_review,2,0.64,False,,Option order and full question require source review
+2001,85,pre-cce-2001-q85,needs_review,4,0.75,True,,Option order and full question require source review
+2001,86,pre-cce-2001-q86,needs_review,4,0.8,True,,Option order and full question require source review
+2001,87,pre-cce-2001-q87,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2001,88,pre-cce-2001-q88,needs_review,4,0.8,True,ABCD,Option order and full question require source review
+2001,89,pre-cce-2001-q89,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2001,90,pre-cce-2001-q90,candidate,4,1.0,True,,Option order and full question require source review
+2001,91,pre-cce-2001-q91,candidate,4,1.0,True,ACBD,Option order and full question require source review
+2001,92,pre-cce-2001-q92,candidate,4,1.0,True,,Option order and full question require source review
+2001,93,pre-cce-2001-q93,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2001,94,pre-cce-2001-q94,needs_review,4,0.667,True,,Option order and full question require source review
+2001,95,pre-cce-2001-q95,needs_review,4,0.769,True,ABCD,Option order and full question require source review
+2001,96,pre-cce-2001-q96,needs_review,4,0.727,True,,Option order and full question require source review
+2001,97,pre-cce-2001-q97,candidate,4,1.0,True,,Option order and full question require source review
+2001,98,pre-cce-2001-q98,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2001,99,pre-cce-2001-q99,needs_review,4,1.0,False,ABCD,Option order and full question require source review
+2001,100,pre-cce-2001-q100,candidate,4,1.0,True,ACBD,Option order and full question require source review
+2001,101,pre-cce-2001-q101,candidate,4,0.933,True,,Option order and full question require source review
+2001,102,pre-cce-2001-q102,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2001,103,pre-cce-2001-q103,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2001,104,pre-cce-2001-q104,candidate,5,1.0,True,,Option order and full question require source review
+2001,105,pre-cce-2001-q105,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2001,106,pre-cce-2001-q106,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2001,107,pre-cce-2001-q107,needs_review,5,0.75,True,ABCD,Option order and full question require source review
+2001,108,pre-cce-2001-q108,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2001,109,pre-cce-2001-q109,candidate,5,1.0,True,,Option order and full question require source review
+2001,110,pre-cce-2001-q110,candidate,5,1.0,True,,Option order and full question require source review
+2001,111,pre-cce-2001-q111,candidate,5,0.923,True,ABCD,Option order and full question require source review
+2001,112,pre-cce-2001-q112,candidate,5,0.88,True,,Option order and full question require source review
+2001,113,pre-cce-2001-q113,needs_review,5,1.0,False,ABCD,Option order and full question require source review
+2001,114,pre-cce-2001-q114,candidate,5,0.933,True,,Option order and full question require source review
+2001,115,pre-cce-2001-q115,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2001,116,pre-cce-2001-q116,candidate,5,0.929,True,,Option order and full question require source review
+2001,117,pre-cce-2001-q117,candidate,5,1.0,True,,Option order and full question require source review
+2001,118,pre-cce-2001-q118,candidate,5,1.0,True,,Option order and full question require source review
+2001,119,pre-cce-2001-q119,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2001,120,pre-cce-2001-q120,candidate,5,0.875,True,ABCD,Option order and full question require source review
+2006,1,pre-cce-2006-q1,needs_review,2,0.636,True,ABCD,Option order and full question require source review
+2006,2,pre-cce-2006-q2,candidate,2,1.0,True,,Option order and full question require source review
+2006,3,pre-cce-2006-q3,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2006,4,pre-cce-2006-q4,candidate,2,0.9,True,ABCD,Option order and full question require source review
+2006,5,pre-cce-2006-q5,candidate,2,0.941,True,,Option order and full question require source review
+2006,6,pre-cce-2006-q6,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2006,7,pre-cce-2006-q7,candidate,2,1.0,True,,Option order and full question require source review
+2006,8,pre-cce-2006-q8,needs_review,2,1.0,False,ABCD,Option order and full question require source review
+2006,9,pre-cce-2006-q9,needs_review,4,1.0,False,,Option order and full question require source review
+2006,10,pre-cce-2006-q10,candidate,2,0.909,True,ABCD,Option order and full question require source review
+2006,11,pre-cce-2006-q11,needs_review,2,0.96,False,ABCD,Option order and full question require source review
+2006,12,pre-cce-2006-q12,candidate,2,1.0,True,,Option order and full question require source review
+2006,13,pre-cce-2006-q13,candidate,2,1.0,True,,Option order and full question require source review
+2006,14,pre-cce-2006-q14,candidate,2,1.0,True,,Option order and full question require source review
+2006,15,pre-cce-2006-q15,needs_review,2,0.857,False,,Option order and full question require source review
+2006,16,pre-cce-2006-q16,candidate,2,0.96,True,,Option order and full question require source review
+2006,17,pre-cce-2006-q17,candidate,2,1.0,True,,Option order and full question require source review
+2006,18,pre-cce-2006-q18,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2006,19,pre-cce-2006-q19,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2006,20,pre-cce-2006-q20,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2006,21,pre-cce-2006-q21,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2006,22,pre-cce-2006-q22,candidate,2,0.842,True,,Option order and full question require source review
+2006,23,pre-cce-2006-q23,candidate,2,1.0,True,,Option order and full question require source review
+2006,24,pre-cce-2006-q24,needs_review,2,0.769,True,ABCD,Option order and full question require source review
+2006,25,pre-cce-2006-q25,candidate,2,0.947,True,ABCD,Option order and full question require source review
+2006,26,pre-cce-2006-q26,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2006,27,pre-cce-2006-q27,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2006,28,pre-cce-2006-q28,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2006,29,pre-cce-2006-q29,candidate,2,1.0,True,,Option order and full question require source review
+2006,30,pre-cce-2006-q30,needs_review,2,0.818,True,,Option order and full question require source review
+2006,31,pre-cce-2006-q31,needs_review,3,0.7,False,,Option order and full question require source review
+2006,32,pre-cce-2006-q32,needs_review,3,0.947,False,ABCD,Option order and full question require source review
+2006,33,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2006,34,pre-cce-2006-q34,candidate,3,0.889,True,ABCD,Option order and full question require source review
+2006,35,pre-cce-2006-q35,needs_review,3,1.0,False,,Option order and full question require source review
+2006,36,pre-cce-2006-q36,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2006,37,pre-cce-2006-q37,candidate,3,1.0,True,,Option order and full question require source review
+2006,38,pre-cce-2006-q38,needs_review,3,0.889,False,,Option order and full question require source review
+2006,39,pre-cce-2006-q39,needs_review,3,0.743,False,,Option order and full question require source review
+2006,40,pre-cce-2006-q40,needs_review,3,0.957,False,,Option order and full question require source review
+2006,41,pre-cce-2006-q41,needs_review,3,1.0,False,,Option order and full question require source review
+2006,42,pre-cce-2006-q42,needs_review,3,1.0,False,,Option order and full question require source review
+2006,43,pre-cce-2006-q43,needs_review,3,1.0,False,ABCD,Option order and full question require source review
+2006,44,pre-cce-2006-q44,needs_review,3,0.919,False,,Option order and full question require source review
+2006,45,pre-cce-2006-q45,needs_review,3,1.0,False,ABCD,Option order and full question require source review
+2006,46,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2006,47,pre-cce-2006-q47,needs_review,3,0.462,False,,Option order and full question require source review
+2006,48,pre-cce-2006-q48,needs_review,3,0.714,False,,Option order and full question require source review
+2006,49,pre-cce-2006-q49,candidate,3,1.0,True,,Option order and full question require source review
+2006,50,pre-cce-2006-q50,candidate,3,0.88,True,,Option order and full question require source review
+2006,51,pre-cce-2006-q51,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2006,52,pre-cce-2006-q52,candidate,3,1.0,True,,Option order and full question require source review
+2006,53,pre-cce-2006-q53,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2006,54,pre-cce-2006-q54,needs_review,3,0.476,False,,Option order and full question require source review
+2006,55,pre-cce-2006-q55,needs_review,3,0.909,False,,Option order and full question require source review
+2006,56,pre-cce-2006-q56,needs_review,3,1.0,False,,Option order and full question require source review
+2006,57,pre-cce-2006-q57,needs_review,3,0.923,False,ABCD,Option order and full question require source review
+2006,58,pre-cce-2006-q58,needs_review,3,1.0,False,,Option order and full question require source review
+2006,59,pre-cce-2006-q59,needs_review,3,1.0,False,ABCD,Option order and full question require source review
+2006,60,pre-cce-2006-q60,needs_review,3,0.867,False,BACD,Option order and full question require source review
+2006,61,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2006,62,pre-cce-2006-q62,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2006,63,pre-cce-2006-q63,needs_review,4,0.857,False,,Option order and full question require source review
+2006,64,pre-cce-2006-q64,candidate,4,0.923,True,CABD,Option order and full question require source review
+2006,65,pre-cce-2006-q65,candidate,4,1.0,True,,Option order and full question require source review
+2006,66,pre-cce-2006-q66,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2006,67,pre-cce-2006-q67,candidate,4,1.0,True,,Option order and full question require source review
+2006,68,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2006,69,pre-cce-2006-q69,needs_review,4,1.0,False,ABCD,Option order and full question require source review
+2006,70,pre-cce-2006-q70,needs_review,4,1.0,False,ABCD,Option order and full question require source review
+2006,71,pre-cce-2006-q71,needs_review,4,1.0,False,,Option order and full question require source review
+2006,72,pre-cce-2006-q72,needs_review,4,1.0,False,BDAC,Option order and full question require source review
+2006,73,pre-cce-2006-q73,needs_review,4,1.0,False,,Option order and full question require source review
+2006,74,pre-cce-2006-q74,needs_review,4,1.0,False,ABCD,Option order and full question require source review
+2006,75,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2006,76,pre-cce-2006-q76,needs_review,2,0.6,False,,Option order and full question require source review
+2006,77,pre-cce-2006-q77,candidate,4,0.933,True,ABCD,Option order and full question require source review
+2006,78,pre-cce-2006-q78,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2006,79,pre-cce-2006-q79,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2006,80,pre-cce-2006-q80,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2006,81,pre-cce-2006-q81,candidate,4,1.0,True,,Option order and full question require source review
+2006,82,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2006,83,pre-cce-2006-q83,needs_review,4,0.929,False,,Option order and full question require source review
+2006,84,pre-cce-2006-q84,needs_review,4,0.917,False,ABCD,Option order and full question require source review
+2006,85,pre-cce-2006-q85,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2006,86,pre-cce-2006-q86,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2006,87,pre-cce-2006-q87,candidate,4,0.933,True,ABCD,Option order and full question require source review
+2006,88,pre-cce-2006-q88,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2006,89,pre-cce-2006-q89,candidate,4,0.909,True,ABCD,Option order and full question require source review
+2006,90,pre-cce-2006-q90,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2006,91,pre-cce-2006-q91,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2006,92,pre-cce-2006-q92,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2006,93,pre-cce-2006-q93,candidate,5,0.909,True,ABCD,Option order and full question require source review
+2006,94,pre-cce-2006-q94,candidate,5,0.842,True,,Option order and full question require source review
+2006,95,pre-cce-2006-q95,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2006,96,pre-cce-2006-q96,needs_review,5,1.0,False,ABCD,Option order and full question require source review
+2006,97,pre-cce-2006-q97,needs_review,5,1.0,False,ABCD,Option order and full question require source review
+2006,98,pre-cce-2006-q98,needs_review,5,1.0,False,ABCD,Option order and full question require source review
+2006,99,pre-cce-2006-q99,needs_review,5,1.0,False,ABCD,Option order and full question require source review
+2006,100,pre-cce-2006-q100,candidate,5,1.0,True,,Option order and full question require source review
+2011,1,pre-cce-2011-q1,needs_review,2,0.833,False,ABCD,Option order and full question require source review
+2011,2,pre-cce-2011-q2,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2011,3,pre-cce-2011-q3,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2011,4,pre-cce-2011-q4,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2011,5,pre-cce-2011-q5,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2011,6,pre-cce-2011-q6,candidate,2,0.938,True,ABCD,Option order and full question require source review
+2011,7,pre-cce-2011-q7,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2011,8,pre-cce-2011-q8,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2011,9,pre-cce-2011-q9,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2011,10,pre-cce-2011-q10,candidate,2,0.952,True,,Option order and full question require source review
+2011,11,pre-cce-2011-q11,needs_review,2,0.818,True,ABCD,Option order and full question require source review
+2011,12,pre-cce-2011-q12,candidate,2,1.0,True,,Option order and full question require source review
+2011,13,pre-cce-2011-q13,candidate,2,1.0,True,,Option order and full question require source review
+2011,14,pre-cce-2011-q14,needs_review,2,0.857,False,,Option order and full question require source review
+2011,15,pre-cce-2011-q15,candidate,2,1.0,True,,Option order and full question require source review
+2011,16,pre-cce-2011-q16,candidate,2,1.0,True,,Option order and full question require source review
+2011,17,pre-cce-2011-q17,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2011,18,pre-cce-2011-q18,needs_review,2,0.387,False,,Option order and full question require source review
+2011,19,pre-cce-2011-q19,candidate,2,0.875,True,,Option order and full question require source review
+2011,20,pre-cce-2011-q20,needs_review,2,0.714,True,,Option order and full question require source review
+2011,21,pre-cce-2011-q21,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2011,22,pre-cce-2011-q22,candidate,2,0.933,True,ABCD,Option order and full question require source review
+2011,23,pre-cce-2011-q23,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2011,24,pre-cce-2011-q24,candidate,2,0.938,True,,Option order and full question require source review
+2011,25,pre-cce-2011-q25,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2011,26,pre-cce-2011-q26,needs_review,2,0.6,True,,Option order and full question require source review
+2011,27,pre-cce-2011-q27,needs_review,2,0.727,True,,Option order and full question require source review
+2011,28,pre-cce-2011-q28,needs_review,2,0.75,False,,Option order and full question require source review
+2011,29,pre-cce-2011-q29,needs_review,2,0.75,True,,Option order and full question require source review
+2011,30,pre-cce-2011-q30,candidate,2,0.867,True,,Option order and full question require source review
+2011,31,pre-cce-2011-q31,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2011,32,pre-cce-2011-q32,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2011,33,pre-cce-2011-q33,candidate,2,1.0,True,,Option order and full question require source review
+2011,34,pre-cce-2011-q34,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2011,35,pre-cce-2011-q35,needs_review,3,0.941,False,ABCD,Option order and full question require source review
+2011,36,pre-cce-2011-q36,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2011,37,pre-cce-2011-q37,needs_review,3,0.882,False,,Option order and full question require source review
+2011,38,pre-cce-2011-q38,candidate,3,0.923,True,,Option order and full question require source review
+2011,39,pre-cce-2011-q39,candidate,3,1.0,True,,Option order and full question require source review
+2011,40,pre-cce-2011-q40,candidate,3,0.914,True,ABCD,Option order and full question require source review
+2011,41,pre-cce-2011-q41,candidate,3,0.909,True,ABCD,Option order and full question require source review
+2011,42,pre-cce-2011-q42,candidate,3,1.0,True,ACBD,Option order and full question require source review
+2011,43,pre-cce-2011-q43,candidate,3,1.0,True,,Option order and full question require source review
+2011,44,pre-cce-2011-q44,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2011,45,pre-cce-2011-q45,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2011,46,pre-cce-2011-q46,candidate,3,1.0,True,,Option order and full question require source review
+2011,47,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2011,48,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2011,49,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2011,50,pre-cce-2011-q50,needs_review,4,0.444,False,,Option order and full question require source review
+2011,51,pre-cce-2011-q51,needs_review,3,0.889,False,ABCD,Option order and full question require source review
+2011,52,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2011,53,pre-cce-2011-q53,needs_review,2,0.556,False,,Option order and full question require source review
+2011,54,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2011,55,pre-cce-2011-q55,needs_review,3,0.889,False,,Option order and full question require source review
+2011,56,pre-cce-2011-q56,needs_review,3,0.5,False,,Option order and full question require source review
+2011,57,pre-cce-2011-q57,needs_review,5,0.545,False,,Option order and full question require source review
+2011,58,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2011,59,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2011,60,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2011,61,pre-cce-2011-q61,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2011,62,pre-cce-2011-q62,needs_review,4,1.0,False,ABCD,Option order and full question require source review
+2011,63,pre-cce-2011-q63,needs_review,4,0.857,False,ABCD,Option order and full question require source review
+2011,64,pre-cce-2011-q64,candidate,4,0.909,True,ABCD,Option order and full question require source review
+2011,65,pre-cce-2011-q65,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2011,66,pre-cce-2011-q66,candidate,4,1.0,True,ACBD,Option order and full question require source review
+2011,67,pre-cce-2011-q67,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2011,68,pre-cce-2011-q68,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2011,69,pre-cce-2011-q69,needs_review,4,0.833,False,DABC,Option order and full question require source review
+2011,70,pre-cce-2011-q70,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2011,71,pre-cce-2011-q71,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2011,72,pre-cce-2011-q72,candidate,4,1.0,True,ACBD,Option order and full question require source review
+2011,73,pre-cce-2011-q73,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2011,74,pre-cce-2011-q74,needs_review,4,0.625,True,ABCD,Option order and full question require source review
+2011,75,pre-cce-2011-q75,candidate,4,1.0,True,ACBD,Option order and full question require source review
+2011,76,pre-cce-2011-q76,candidate,4,1.0,True,,Option order and full question require source review
+2011,77,pre-cce-2011-q77,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2011,78,pre-cce-2011-q78,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2011,79,pre-cce-2011-q79,needs_review,4,0.564,False,ABCD,Option order and full question require source review
+2011,80,pre-cce-2011-q80,candidate,4,1.0,True,,Option order and full question require source review
+2011,81,pre-cce-2011-q81,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2011,82,pre-cce-2011-q82,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2011,83,pre-cce-2011-q83,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2011,84,pre-cce-2011-q84,needs_review,4,1.0,False,,Option order and full question require source review
+2011,85,pre-cce-2011-q85,candidate,4,1.0,True,,Option order and full question require source review
+2011,86,pre-cce-2011-q86,needs_review,4,0.889,False,,Option order and full question require source review
+2011,87,pre-cce-2011-q87,candidate,4,1.0,True,,Option order and full question require source review
+2011,88,pre-cce-2011-q88,candidate,5,1.0,True,,Option order and full question require source review
+2011,89,pre-cce-2011-q89,candidate,5,0.88,True,,Option order and full question require source review
+2011,90,pre-cce-2011-q90,needs_review,5,0.75,True,,Option order and full question require source review
+2011,91,pre-cce-2011-q91,needs_review,5,0.769,True,ABCD,Option order and full question require source review
+2011,92,pre-cce-2011-q92,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2011,93,pre-cce-2011-q93,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2011,94,pre-cce-2011-q94,candidate,5,1.0,True,,Option order and full question require source review
+2011,95,pre-cce-2011-q95,candidate,5,1.0,True,,Option order and full question require source review
+2011,96,pre-cce-2011-q96,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2011,97,pre-cce-2011-q97,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2011,98,pre-cce-2011-q98,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2011,99,pre-cce-2011-q99,candidate,5,1.0,True,,Option order and full question require source review
+2011,100,pre-cce-2011-q100,candidate,5,1.0,True,,Option order and full question require source review
+2013,1,pre-cce-2013-q1,needs_review,3,0.606,False,,Option order and full question require source review
+2013,2,pre-cce-2013-q2,needs_review,3,0.857,False,,Option order and full question require source review
+2013,3,pre-cce-2013-q3,needs_review,3,0.941,False,ABCD,Option order and full question require source review
+2013,4,pre-cce-2013-q4,needs_review,3,1.0,False,,Option order and full question require source review
+2013,5,pre-cce-2013-q5,needs_review,3,1.0,False,,Option order and full question require source review
+2013,6,pre-cce-2013-q6,needs_review,3,0.929,False,,Option order and full question require source review
+2013,7,pre-cce-2013-q7,needs_review,3,1.0,False,,Option order and full question require source review
+2013,8,pre-cce-2013-q8,needs_review,3,0.667,False,,Option order and full question require source review
+2013,9,pre-cce-2013-q9,candidate,3,1.0,True,,Option order and full question require source review
+2013,10,pre-cce-2013-q10,candidate,3,0.938,True,ABCD,Option order and full question require source review
+2013,11,pre-cce-2013-q11,candidate,3,1.0,True,,Option order and full question require source review
+2013,12,pre-cce-2013-q12,candidate,3,0.878,True,ABCD,Option order and full question require source review
+2013,13,pre-cce-2013-q13,candidate,3,0.88,True,,Option order and full question require source review
+2013,14,pre-cce-2013-q14,candidate,3,0.889,True,,Option order and full question require source review
+2013,15,pre-cce-2013-q15,needs_review,3,1.0,False,ABCD,Option order and full question require source review
+2013,16,pre-cce-2013-q16,candidate,3,0.846,True,,Option order and full question require source review
+2013,17,pre-cce-2013-q17,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2013,18,pre-cce-2013-q18,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2013,19,pre-cce-2013-q19,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2013,20,pre-cce-2013-q20,candidate,3,1.0,True,,Option order and full question require source review
+2013,21,pre-cce-2013-q21,candidate,3,0.966,True,ABCD,Option order and full question require source review
+2013,22,pre-cce-2013-q22,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2013,23,pre-cce-2013-q23,needs_review,3,0.533,False,,Option order and full question require source review
+2013,24,pre-cce-2013-q24,candidate,3,1.0,True,,Option order and full question require source review
+2013,25,pre-cce-2013-q25,candidate,3,0.971,True,,Option order and full question require source review
+2013,26,pre-cce-2013-q26,candidate,3,1.0,True,,Option order and full question require source review
+2013,27,pre-cce-2013-q27,needs_review,3,0.78,False,,Option order and full question require source review
+2013,28,pre-cce-2013-q28,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2013,29,pre-cce-2013-q29,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2013,30,pre-cce-2013-q30,candidate,4,0.917,True,ABCD,Option order and full question require source review
+2013,31,pre-cce-2013-q31,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2013,32,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2013,33,pre-cce-2013-q33,candidate,4,1.0,True,,Option order and full question require source review
+2013,34,pre-cce-2013-q34,needs_review,4,0.75,True,ABCD,Option order and full question require source review
+2013,35,pre-cce-2013-q35,needs_review,4,0.92,False,,Option order and full question require source review
+2013,36,pre-cce-2013-q36,candidate,4,0.941,True,,Option order and full question require source review
+2013,37,pre-cce-2013-q37,needs_review,4,0.417,True,,Option order and full question require source review
+2013,38,pre-cce-2013-q38,needs_review,4,0.96,False,,Option order and full question require source review
+2013,39,pre-cce-2013-q39,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2013,40,pre-cce-2013-q40,needs_review,4,0.4,False,ABCD,Option order and full question require source review
+2013,41,pre-cce-2013-q41,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2013,42,pre-cce-2013-q42,candidate,4,1.0,True,,Option order and full question require source review
+2013,43,pre-cce-2013-q43,needs_review,4,0.769,True,,Option order and full question require source review
+2013,44,pre-cce-2013-q44,candidate,4,0.923,True,ABCD,Option order and full question require source review
+2013,45,pre-cce-2013-q45,needs_review,4,0.69,False,,Option order and full question require source review
+2013,46,pre-cce-2013-q46,needs_review,4,0.769,True,ABCD,Option order and full question require source review
+2013,47,pre-cce-2013-q47,candidate,4,0.88,True,ABCD,Option order and full question require source review
+2013,48,pre-cce-2013-q48,candidate,4,1.0,True,,Option order and full question require source review
+2013,49,pre-cce-2013-q49,candidate,4,1.0,True,,Option order and full question require source review
+2013,50,pre-cce-2013-q50,candidate,4,0.941,True,,Option order and full question require source review
+2013,51,pre-cce-2013-q51,candidate,4,1.0,True,,Option order and full question require source review
+2013,52,pre-cce-2013-q52,candidate,4,0.889,True,,Option order and full question require source review
+2013,53,pre-cce-2013-q53,needs_review,4,0.667,False,ABCD,Option order and full question require source review
+2013,54,pre-cce-2013-q54,candidate,4,0.96,True,ABCD,Option order and full question require source review
+2013,55,pre-cce-2013-q55,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2013,56,pre-cce-2013-q56,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2013,57,pre-cce-2013-q57,candidate,4,0.923,True,,Option order and full question require source review
+2013,58,pre-cce-2013-q58,candidate,4,1.0,True,,Option order and full question require source review
+2013,59,pre-cce-2013-q59,candidate,4,0.938,True,ABCD,Option order and full question require source review
+2013,60,pre-cce-2013-q60,needs_review,4,0.485,False,ABCD,Option order and full question require source review
+2013,61,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2013,62,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2013,63,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2013,64,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2013,65,pre-cce-2013-q65,needs_review,5,0.533,False,,Option order and full question require source review
+2013,66,pre-cce-2013-q66,needs_review,5,0.769,False,,Option order and full question require source review
+2013,67,pre-cce-2013-q67,candidate,5,0.833,True,,Option order and full question require source review
+2013,68,pre-cce-2013-q68,candidate,5,0.87,True,ABCD,Option order and full question require source review
+2013,69,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2013,70,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2013,71,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2013,72,pre-cce-2013-q72,needs_review,5,0.833,False,,Option order and full question require source review
+2013,73,pre-cce-2013-q73,needs_review,5,0.791,False,,Option order and full question require source review
+2013,74,pre-cce-2013-q74,needs_review,5,0.824,True,,Option order and full question require source review
+2013,75,pre-cce-2013-q75,needs_review,5,0.667,True,,Option order and full question require source review
+2013,76,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2013,77,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2013,78,pre-cce-2013-q78,needs_review,5,0.963,False,,Option order and full question require source review
+2013,79,pre-cce-2013-q79,candidate,5,0.941,True,,Option order and full question require source review
+2013,80,pre-cce-2013-q80,needs_review,2,0.8,False,,Option order and full question require source review
+2013,81,pre-cce-2013-q81,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2013,82,pre-cce-2013-q82,candidate,5,0.87,True,,Option order and full question require source review
+2013,83,pre-cce-2013-q83,needs_review,5,1.0,False,,Option order and full question require source review
+2013,84,pre-cce-2013-q84,needs_review,5,0.688,False,,Option order and full question require source review
+2013,85,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2013,86,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2013,87,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2013,88,pre-cce-2013-q88,candidate,5,1.0,True,,Option order and full question require source review
+2013,89,pre-cce-2013-q89,candidate,5,1.0,True,,Option order and full question require source review
+2013,90,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2013,91,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2013,92,pre-cce-2013-q92,needs_review,2,0.8,False,,Option order and full question require source review
+2013,93,pre-cce-2013-q93,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2013,94,pre-cce-2013-q94,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2013,95,pre-cce-2013-q95,candidate,2,0.875,True,ABCD,Option order and full question require source review
+2013,96,pre-cce-2013-q96,candidate,2,0.938,True,ABCD,Option order and full question require source review
+2013,97,pre-cce-2013-q97,needs_review,2,0.552,False,,Option order and full question require source review
+2013,98,pre-cce-2013-q98,needs_review,2,0.6,False,,Option order and full question require source review
+2013,99,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2013,100,pre-cce-2013-q100,candidate,2,1.0,True,,Option order and full question require source review
+2014,1,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2014,2,pre-cce-2014-q2,needs_review,2,1.0,False,,Option order and full question require source review
+2014,3,pre-cce-2014-q3,needs_review,2,1.0,False,,Option order and full question require source review
+2014,4,pre-cce-2014-q4,needs_review,2,0.889,False,ABCD,Option order and full question require source review
+2014,5,pre-cce-2014-q5,needs_review,2,1.0,False,ABCD,Option order and full question require source review
+2014,6,pre-cce-2014-q6,needs_review,2,0.9,False,ABCD,Option order and full question require source review
+2014,7,pre-cce-2014-q7,needs_review,2,0.857,False,ABCD,Option order and full question require source review
+2014,8,pre-cce-2014-q8,needs_review,2,1.0,False,ABCD,Option order and full question require source review
+2014,9,pre-cce-2014-q9,needs_review,2,1.0,False,,Option order and full question require source review
+2014,10,pre-cce-2014-q10,needs_review,2,1.0,False,,Option order and full question require source review
+2014,11,pre-cce-2014-q11,needs_review,2,0.8,False,ABCD,Option order and full question require source review
+2014,12,pre-cce-2014-q12,needs_review,2,0.615,False,,Option order and full question require source review
+2014,13,pre-cce-2014-q13,needs_review,2,1.0,False,ABCD,Option order and full question require source review
+2014,14,pre-cce-2014-q14,candidate,2,0.867,True,ABCD,Option order and full question require source review
+2014,15,pre-cce-2014-q15,candidate,2,0.903,True,,Option order and full question require source review
+2014,16,pre-cce-2014-q16,needs_review,2,0.6,True,ABCD,Option order and full question require source review
+2014,17,pre-cce-2014-q17,candidate,2,0.889,True,ABCD,Option order and full question require source review
+2014,18,pre-cce-2014-q18,candidate,2,0.875,True,,Option order and full question require source review
+2014,19,pre-cce-2014-q19,candidate,2,1.0,True,,Option order and full question require source review
+2014,20,pre-cce-2014-q20,candidate,2,0.875,True,,Option order and full question require source review
+2014,21,pre-cce-2014-q21,candidate,2,0.833,True,,Option order and full question require source review
+2014,22,pre-cce-2014-q22,needs_review,2,0.75,True,,Option order and full question require source review
+2014,23,pre-cce-2014-q23,candidate,2,1.0,True,,Option order and full question require source review
+2014,24,pre-cce-2014-q24,needs_review,2,0.727,True,,Option order and full question require source review
+2014,25,pre-cce-2014-q25,candidate,2,0.889,True,,Option order and full question require source review
+2014,26,pre-cce-2014-q26,needs_review,2,0.35,False,,Option order and full question require source review
+2014,27,pre-cce-2014-q27,candidate,2,1.0,True,,Option order and full question require source review
+2014,28,pre-cce-2014-q28,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2014,29,pre-cce-2014-q29,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2014,30,pre-cce-2014-q30,candidate,2,0.87,True,,Option order and full question require source review
+2014,31,pre-cce-2014-q31,candidate,2,0.857,True,ABCD,Option order and full question require source review
+2014,32,pre-cce-2014-q32,candidate,2,0.941,True,ABCD,Option order and full question require source review
+2014,33,pre-cce-2014-q33,candidate,2,0.923,True,,Option order and full question require source review
+2014,34,pre-cce-2014-q34,candidate,3,0.933,True,ABCD,Option order and full question require source review
+2014,35,pre-cce-2014-q35,candidate,3,1.0,True,,Option order and full question require source review
+2014,36,pre-cce-2014-q36,candidate,3,0.957,True,ABCD,Option order and full question require source review
+2014,37,pre-cce-2014-q37,candidate,3,0.944,True,ABCD,Option order and full question require source review
+2014,38,pre-cce-2014-q38,candidate,3,0.917,True,,Option order and full question require source review
+2014,39,pre-cce-2014-q39,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2014,40,pre-cce-2014-q40,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2014,41,pre-cce-2014-q41,needs_review,3,1.0,False,ABCD,Option order and full question require source review
+2014,42,pre-cce-2014-q42,candidate,3,0.857,True,,Option order and full question require source review
+2014,43,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2014,44,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2014,45,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2014,46,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2014,47,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2014,48,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2014,49,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2014,50,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2014,51,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2014,52,pre-cce-2014-q52,needs_review,3,0.941,False,,Option order and full question require source review
+2014,53,pre-cce-2014-q53,candidate,3,1.0,True,,Option order and full question require source review
+2014,54,pre-cce-2014-q54,needs_review,3,0.857,False,,Option order and full question require source review
+2014,55,pre-cce-2014-q55,candidate,3,0.941,True,,Option order and full question require source review
+2014,56,pre-cce-2014-q56,needs_review,5,0.8,False,,Option order and full question require source review
+2014,57,pre-cce-2014-q57,needs_review,3,1.0,False,ABCD,Option order and full question require source review
+2014,58,pre-cce-2014-q58,needs_review,3,0.625,True,ABCD,Option order and full question require source review
+2014,59,pre-cce-2014-q59,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2014,60,pre-cce-2014-q60,candidate,4,0.941,True,,Option order and full question require source review
+2014,61,pre-cce-2014-q61,needs_review,4,0.95,False,,Option order and full question require source review
+2014,62,pre-cce-2014-q62,needs_review,4,0.971,False,ABCD,Option order and full question require source review
+2014,63,pre-cce-2014-q63,needs_review,4,0.846,False,ABCD,Option order and full question require source review
+2014,64,pre-cce-2014-q64,needs_review,4,0.966,False,ABCD,Option order and full question require source review
+2014,65,pre-cce-2014-q65,needs_review,4,0.571,False,,Option order and full question require source review
+2014,66,pre-cce-2014-q66,needs_review,4,0.8,False,,Option order and full question require source review
+2014,67,pre-cce-2014-q67,needs_review,4,0.6,False,,Option order and full question require source review
+2014,68,pre-cce-2014-q68,needs_review,4,0.75,False,,Option order and full question require source review
+2014,69,pre-cce-2014-q69,needs_review,4,0.591,False,,Option order and full question require source review
+2014,70,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2014,71,pre-cce-2014-q71,needs_review,4,0.538,False,,Option order and full question require source review
+2014,72,pre-cce-2014-q72,needs_review,4,0.526,False,DABC,Option order and full question require source review
+2014,73,pre-cce-2014-q73,needs_review,4,0.489,False,,Option order and full question require source review
+2014,74,pre-cce-2014-q74,needs_review,4,0.72,True,ABCD,Option order and full question require source review
+2014,75,pre-cce-2014-q75,needs_review,4,0.778,True,,Option order and full question require source review
+2014,76,pre-cce-2014-q76,needs_review,4,0.756,False,ABCD,Option order and full question require source review
+2014,77,pre-cce-2014-q77,needs_review,4,0.8,True,,Option order and full question require source review
+2014,78,pre-cce-2014-q78,candidate,4,0.875,True,,Option order and full question require source review
+2014,79,pre-cce-2014-q79,needs_review,4,0.75,True,,Option order and full question require source review
+2014,80,pre-cce-2014-q80,needs_review,4,0.553,False,,Option order and full question require source review
+2014,81,pre-cce-2014-q81,needs_review,4,0.818,True,,Option order and full question require source review
+2014,82,pre-cce-2014-q82,needs_review,4,0.703,False,,Option order and full question require source review
+2014,83,pre-cce-2014-q83,needs_review,4,0.545,True,ABCD,Option order and full question require source review
+2014,84,pre-cce-2014-q84,needs_review,5,1.0,False,ABCD,Option order and full question require source review
+2014,85,pre-cce-2014-q85,needs_review,5,0.939,False,ABCD,Option order and full question require source review
+2014,86,pre-cce-2014-q86,needs_review,5,1.0,False,ABCD,Option order and full question require source review
+2014,87,pre-cce-2014-q87,needs_review,5,1.0,False,ABCD,Option order and full question require source review
+2014,88,pre-cce-2014-q88,needs_review,5,1.0,False,ABCD,Option order and full question require source review
+2014,89,pre-cce-2014-q89,needs_review,5,0.857,False,ABCD,Option order and full question require source review
+2014,90,pre-cce-2014-q90,needs_review,5,1.0,False,ABCD,Option order and full question require source review
+2014,91,pre-cce-2014-q91,needs_review,5,0.933,False,ABCD,Option order and full question require source review
+2014,92,pre-cce-2014-q92,needs_review,5,1.0,False,ABCD,Option order and full question require source review
+2014,93,pre-cce-2014-q93,needs_review,5,0.903,False,ABCD,Option order and full question require source review
+2014,94,pre-cce-2014-q94,needs_review,5,0.833,False,ABCD,Option order and full question require source review
+2014,95,pre-cce-2014-q95,needs_review,5,1.0,False,ABCD,Option order and full question require source review
+2014,96,pre-cce-2014-q96,needs_review,5,1.0,False,ABCD,Option order and full question require source review
+2014,97,pre-cce-2014-q97,needs_review,5,1.0,False,ABCD,Option order and full question require source review
+2014,98,pre-cce-2014-q98,needs_review,5,0.889,False,ABCD,Option order and full question require source review
+2014,99,pre-cce-2014-q99,needs_review,5,1.0,False,ABCD,Option order and full question require source review
+2014,100,pre-cce-2014-q100,needs_review,5,0.737,True,,Option order and full question require source review
+2015,1,pre-cce-2015-q1,needs_review,2,0.786,True,,Option order and full question require source review
+2015,2,pre-cce-2015-q2,needs_review,2,0.6,True,,Option order and full question require source review
+2015,3,pre-cce-2015-q3,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2015,4,pre-cce-2015-q4,candidate,2,0.933,True,,Option order and full question require source review
+2015,5,pre-cce-2015-q5,needs_review,2,0.87,False,ABCD,Option order and full question require source review
+2015,6,pre-cce-2015-q6,candidate,2,1.0,True,,Option order and full question require source review
+2015,7,pre-cce-2015-q7,candidate,2,0.941,True,ABCD,Option order and full question require source review
+2015,8,pre-cce-2015-q8,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2015,9,pre-cce-2015-q9,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2015,10,pre-cce-2015-q10,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2015,11,pre-cce-2015-q11,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2015,12,pre-cce-2015-q12,candidate,3,1.0,True,,Option order and full question require source review
+2015,13,pre-cce-2015-q13,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2015,14,pre-cce-2015-q14,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2015,15,pre-cce-2015-q15,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2015,16,pre-cce-2015-q16,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2015,17,pre-cce-2015-q17,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2015,18,pre-cce-2015-q18,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2015,19,pre-cce-2015-q19,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2015,20,pre-cce-2015-q20,candidate,4,1.0,True,,Option order and full question require source review
+2015,21,pre-cce-2015-q21,candidate,5,0.977,True,ABCD,Option order and full question require source review
+2015,22,pre-cce-2015-q22,needs_review,5,0.615,False,,Option order and full question require source review
+2015,23,pre-cce-2015-q23,candidate,5,0.957,True,ABCD,Option order and full question require source review
+2015,24,pre-cce-2015-q24,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2015,25,pre-cce-2015-q25,candidate,5,1.0,True,,Option order and full question require source review
+2015,26,pre-cce-2015-q26,needs_review,17,0.667,False,,Option order and full question require source review
+2015,27,pre-cce-2015-q27,candidate,6,0.917,True,ABCD,Option order and full question require source review
+2015,28,pre-cce-2015-q28,candidate,6,1.0,True,ABCD,Option order and full question require source review
+2015,29,pre-cce-2015-q29,candidate,6,1.0,True,ABCD,Option order and full question require source review
+2015,30,pre-cce-2015-q30,candidate,6,1.0,True,ABCD,Option order and full question require source review
+2015,31,pre-cce-2015-q31,candidate,6,1.0,True,,Option order and full question require source review
+2015,32,pre-cce-2015-q32,candidate,6,1.0,True,,Option order and full question require source review
+2015,33,pre-cce-2015-q33,candidate,7,1.0,True,ABCD,Option order and full question require source review
+2015,34,pre-cce-2015-q34,candidate,7,1.0,True,ABCD,Option order and full question require source review
+2015,35,pre-cce-2015-q35,candidate,7,1.0,True,ABCD,Option order and full question require source review
+2015,36,pre-cce-2015-q36,candidate,7,1.0,True,ABCD,Option order and full question require source review
+2015,37,pre-cce-2015-q37,candidate,7,1.0,True,ABCD,Option order and full question require source review
+2015,38,pre-cce-2015-q38,candidate,7,1.0,True,,Option order and full question require source review
+2015,39,pre-cce-2015-q39,candidate,8,1.0,True,ABCD,Option order and full question require source review
+2015,40,pre-cce-2015-q40,candidate,8,1.0,True,ABCD,Option order and full question require source review
+2015,41,pre-cce-2015-q41,candidate,8,1.0,True,ABCD,Option order and full question require source review
+2015,42,pre-cce-2015-q42,candidate,8,1.0,True,ABCD,Option order and full question require source review
+2015,43,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2015,44,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2015,45,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2015,46,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2015,47,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2015,48,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2015,49,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2015,50,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2015,51,pre-cce-2015-q51,candidate,10,0.909,True,ABCD,Option order and full question require source review
+2015,52,pre-cce-2015-q52,candidate,10,1.0,True,ABCD,Option order and full question require source review
+2015,53,pre-cce-2015-q53,needs_review,10,0.739,True,,Option order and full question require source review
+2015,54,pre-cce-2015-q54,needs_review,10,0.903,False,ABCD,Option order and full question require source review
+2015,55,pre-cce-2015-q55,candidate,10,1.0,True,ABDC,Option order and full question require source review
+2015,56,pre-cce-2015-q56,needs_review,10,0.714,True,ABCD,Option order and full question require source review
+2015,57,pre-cce-2015-q57,candidate,11,1.0,True,ABCD,Option order and full question require source review
+2015,58,pre-cce-2015-q58,needs_review,11,0.741,False,ABCD,Option order and full question require source review
+2015,59,pre-cce-2015-q59,candidate,11,1.0,True,,Option order and full question require source review
+2015,60,pre-cce-2015-q60,candidate,11,1.0,True,ABCD,Option order and full question require source review
+2015,61,pre-cce-2015-q61,needs_review,11,0.821,False,ABCD,Option order and full question require source review
+2015,62,pre-cce-2015-q62,candidate,11,1.0,True,ABCD,Option order and full question require source review
+2015,63,pre-cce-2015-q63,needs_review,12,0.706,False,,Option order and full question require source review
+2015,64,pre-cce-2015-q64,needs_review,12,0.789,True,ABCD,Option order and full question require source review
+2015,65,pre-cce-2015-q65,needs_review,12,0.75,True,,Option order and full question require source review
+2015,66,pre-cce-2015-q66,needs_review,12,0.786,True,,Option order and full question require source review
+2015,67,pre-cce-2015-q67,candidate,12,0.96,True,ABCD,Option order and full question require source review
+2015,68,pre-cce-2015-q68,candidate,12,0.889,True,,Option order and full question require source review
+2015,69,pre-cce-2015-q69,candidate,13,0.966,True,ABCD,Option order and full question require source review
+2015,70,pre-cce-2015-q70,candidate,13,1.0,True,ABCD,Option order and full question require source review
+2015,71,pre-cce-2015-q71,candidate,13,0.98,False,ABCD,Option order and full question require source review
+2015,72,pre-cce-2015-q72,candidate,13,1.0,True,ABCD,Option order and full question require source review
+2015,73,pre-cce-2015-q73,candidate,13,1.0,True,,Option order and full question require source review
+2015,74,pre-cce-2015-q74,candidate,13,1.0,True,ABCD,Option order and full question require source review
+2015,75,pre-cce-2015-q75,candidate,14,1.0,True,ABCD,Option order and full question require source review
+2015,76,pre-cce-2015-q76,candidate,14,0.909,True,ABCD,Option order and full question require source review
+2015,77,pre-cce-2015-q77,candidate,14,1.0,True,ABCD,Option order and full question require source review
+2015,78,pre-cce-2015-q78,candidate,14,1.0,True,ABCD,Option order and full question require source review
+2015,79,pre-cce-2015-q79,candidate,14,1.0,True,ABCD,Option order and full question require source review
+2015,80,pre-cce-2015-q80,candidate,14,1.0,True,,Option order and full question require source review
+2015,81,pre-cce-2015-q81,candidate,14,1.0,True,ABCD,Option order and full question require source review
+2015,82,pre-cce-2015-q82,candidate,14,1.0,True,,Option order and full question require source review
+2015,83,pre-cce-2015-q83,candidate,15,1.0,True,ABCD,Option order and full question require source review
+2015,84,pre-cce-2015-q84,candidate,15,1.0,True,ABCD,Option order and full question require source review
+2015,85,pre-cce-2015-q85,candidate,15,1.0,True,,Option order and full question require source review
+2015,86,pre-cce-2015-q86,candidate,15,1.0,True,ABCD,Option order and full question require source review
+2015,87,pre-cce-2015-q87,candidate,15,1.0,True,ABCD,Option order and full question require source review
+2015,88,pre-cce-2015-q88,candidate,15,0.944,True,ABCD,Option order and full question require source review
+2015,89,pre-cce-2015-q89,candidate,16,1.0,True,ABCD,Option order and full question require source review
+2015,90,pre-cce-2015-q90,candidate,16,1.0,True,ABCD,Option order and full question require source review
+2015,91,pre-cce-2015-q91,candidate,16,1.0,True,ABCD,Option order and full question require source review
+2015,92,pre-cce-2015-q92,candidate,16,0.917,True,ABCD,Option order and full question require source review
+2015,93,pre-cce-2015-q93,candidate,16,1.0,True,ABCD,Option order and full question require source review
+2015,94,pre-cce-2015-q94,candidate,16,1.0,True,,Option order and full question require source review
+2015,95,pre-cce-2015-q95,candidate,17,1.0,True,,Option order and full question require source review
+2015,96,pre-cce-2015-q96,needs_review,17,0.769,True,,Option order and full question require source review
+2015,97,pre-cce-2015-q97,candidate,17,1.0,True,ABCD,Option order and full question require source review
+2015,98,pre-cce-2015-q98,candidate,17,0.929,True,ABCD,Option order and full question require source review
+2015,99,pre-cce-2015-q99,candidate,17,1.0,True,,Option order and full question require source review
+2015,100,pre-cce-2015-q100,candidate,17,1.0,True,ABCD,Option order and full question require source review
+2018,1,pre-cce-2018-q1,candidate,1,1.0,True,ABCD,Option order and full question require source review
+2018,2,pre-cce-2018-q2,candidate,1,1.0,True,ABCD,Option order and full question require source review
+2018,3,pre-cce-2018-q3,candidate,1,1.0,True,ABCD,Option order and full question require source review
+2018,4,pre-cce-2018-q4,candidate,1,1.0,True,ABCD,Option order and full question require source review
+2018,5,pre-cce-2018-q5,candidate,1,1.0,True,ABCD,Option order and full question require source review
+2018,6,pre-cce-2018-q6,candidate,1,1.0,True,ABCD,Option order and full question require source review
+2018,7,pre-cce-2018-q7,candidate,1,1.0,True,ABCD,Option order and full question require source review
+2018,8,pre-cce-2018-q8,candidate,2,1.0,True,,Option order and full question require source review
+2018,9,pre-cce-2018-q9,candidate,2,1.0,True,DABC,Option order and full question require source review
+2018,10,pre-cce-2018-q10,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2018,11,pre-cce-2018-q11,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2018,12,pre-cce-2018-q12,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2018,13,pre-cce-2018-q13,needs_review,7,0.412,False,,Option order and full question require source review
+2018,14,pre-cce-2018-q14,needs_review,3,0.8,True,ABCD,Option order and full question require source review
+2018,15,pre-cce-2018-q15,candidate,3,0.929,True,ABCD,Option order and full question require source review
+2018,16,pre-cce-2018-q16,needs_review,3,0.75,True,ABCD,Option order and full question require source review
+2018,17,pre-cce-2018-q17,candidate,3,1.0,True,,Option order and full question require source review
+2018,18,pre-cce-2018-q18,candidate,3,0.909,True,ABCD,Option order and full question require source review
+2018,19,pre-cce-2018-q19,candidate,3,0.923,True,,Option order and full question require source review
+2018,20,pre-cce-2018-q20,candidate,4,1.0,True,,Option order and full question require source review
+2018,21,pre-cce-2018-q21,candidate,4,0.84,False,ABCD,Option order and full question require source review
+2018,22,pre-cce-2018-q22,needs_review,4,0.733,True,,Option order and full question require source review
+2018,23,pre-cce-2018-q23,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2018,24,pre-cce-2018-q24,candidate,4,0.917,True,ABCD,Option order and full question require source review
+2018,25,pre-cce-2018-q25,needs_review,4,0.812,True,ABCD,Option order and full question require source review
+2018,26,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2018,27,pre-cce-2018-q27,candidate,5,0.909,True,,Option order and full question require source review
+2018,28,pre-cce-2018-q28,candidate,5,0.941,True,,Option order and full question require source review
+2018,29,pre-cce-2018-q29,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2018,30,pre-cce-2018-q30,candidate,5,0.957,True,ABCD,Option order and full question require source review
+2018,31,pre-cce-2018-q31,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2018,32,pre-cce-2018-q32,needs_review,8,0.333,False,,Option order and full question require source review
+2018,33,pre-cce-2018-q33,candidate,6,1.0,True,ABCD,Option order and full question require source review
+2018,34,pre-cce-2018-q34,candidate,6,0.92,True,,Option order and full question require source review
+2018,35,pre-cce-2018-q35,candidate,6,1.0,True,ABCD,Option order and full question require source review
+2018,36,pre-cce-2018-q36,needs_review,7,0.875,False,,Option order and full question require source review
+2018,37,pre-cce-2018-q37,needs_review,7,0.812,True,,Option order and full question require source review
+2018,38,pre-cce-2018-q38,candidate,7,1.0,True,,Option order and full question require source review
+2018,39,pre-cce-2018-q39,candidate,7,0.898,True,,Option order and full question require source review
+2018,40,pre-cce-2018-q40,candidate,7,1.0,True,ABCD,Option order and full question require source review
+2018,41,pre-cce-2018-q41,candidate,7,0.96,True,,Option order and full question require source review
+2018,42,pre-cce-2018-q42,candidate,8,1.0,True,ABCD,Option order and full question require source review
+2018,43,pre-cce-2018-q43,candidate,8,1.0,True,ABCD,Option order and full question require source review
+2018,44,pre-cce-2018-q44,candidate,8,1.0,True,ABCD,Option order and full question require source review
+2018,45,pre-cce-2018-q45,candidate,8,1.0,True,,Option order and full question require source review
+2018,46,pre-cce-2018-q46,needs_review,8,0.778,True,,Option order and full question require source review
+2018,47,pre-cce-2018-q47,candidate,8,1.0,True,ABCD,Option order and full question require source review
+2018,48,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2018,49,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2018,50,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2018,51,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2018,52,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2018,53,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2018,54,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2018,55,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2018,56,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2018,57,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2018,58,pre-cce-2018-q58,candidate,10,1.0,True,,Option order and full question require source review
+2018,59,pre-cce-2018-q59,candidate,10,1.0,True,ABCD,Option order and full question require source review
+2018,60,pre-cce-2018-q60,needs_review,14,0.857,False,,Option order and full question require source review
+2018,61,pre-cce-2018-q61,needs_review,10,0.343,False,ABCD,Option order and full question require source review
+2018,62,,missing_or_no_ocr_match,,,,,Review source and search whole bank
+2018,63,pre-cce-2018-q63,candidate,11,1.0,True,ABCD,Option order and full question require source review
+2018,64,pre-cce-2018-q64,candidate,11,1.0,True,ABCD,Option order and full question require source review
+2018,65,pre-cce-2018-q65,candidate,11,1.0,True,,Option order and full question require source review
+2018,66,pre-cce-2018-q66,candidate,11,0.947,True,ABCD,Option order and full question require source review
+2018,67,pre-cce-2018-q67,candidate,11,1.0,True,,Option order and full question require source review
+2018,68,pre-cce-2018-q68,candidate,11,1.0,True,,Option order and full question require source review
+2018,69,pre-cce-2018-q69,candidate,12,0.952,True,ABCD,Option order and full question require source review
+2018,70,pre-cce-2018-q70,candidate,12,1.0,True,ABCD,Option order and full question require source review
+2018,71,pre-cce-2018-q71,candidate,12,1.0,True,,Option order and full question require source review
+2018,72,pre-cce-2018-q72,candidate,12,1.0,True,ABCD,Option order and full question require source review
+2018,73,pre-cce-2018-q73,candidate,12,1.0,True,ABCD,Option order and full question require source review
+2018,74,pre-cce-2018-q74,candidate,12,1.0,True,ABCD,Option order and full question require source review
+2018,75,pre-cce-2018-q75,candidate,12,0.929,True,ABCD,Option order and full question require source review
+2018,76,pre-cce-2018-q76,candidate,13,0.857,True,ABCD,Option order and full question require source review
+2018,77,pre-cce-2018-q77,candidate,13,0.833,True,ABCD,Option order and full question require source review
+2018,78,pre-cce-2018-q78,candidate,13,0.889,True,ABCD,Option order and full question require source review
+2018,79,pre-cce-2018-q79,candidate,13,1.0,True,ABCD,Option order and full question require source review
+2018,80,pre-cce-2018-q80,candidate,13,1.0,True,ABCD,Option order and full question require source review
+2018,81,pre-cce-2018-q81,candidate,13,1.0,True,ABCD,Option order and full question require source review
+2018,82,pre-cce-2018-q82,candidate,14,1.0,True,ABCD,Option order and full question require source review
+2018,83,pre-cce-2018-q83,candidate,14,1.0,True,,Option order and full question require source review
+2018,84,pre-cce-2018-q84,candidate,14,1.0,True,,Option order and full question require source review
+2018,85,pre-cce-2018-q85,candidate,14,1.0,False,ABCD,Option order and full question require source review
+2018,86,pre-cce-2018-q86,candidate,14,1.0,True,ABCD,Option order and full question require source review
+2018,87,pre-cce-2018-q87,candidate,14,1.0,True,ABCD,Option order and full question require source review
+2018,88,pre-cce-2018-q88,candidate,14,1.0,True,ABCD,Option order and full question require source review
+2018,89,pre-cce-2018-q89,candidate,15,0.941,True,ABCD,Option order and full question require source review
+2018,90,pre-cce-2018-q90,candidate,15,1.0,True,,Option order and full question require source review
+2018,91,pre-cce-2018-q91,candidate,15,1.0,True,ABCD,Option order and full question require source review
+2018,92,pre-cce-2018-q92,candidate,15,1.0,True,ABCD,Option order and full question require source review
+2018,93,pre-cce-2018-q93,candidate,15,1.0,True,,Option order and full question require source review
+2018,94,pre-cce-2018-q94,candidate,15,1.0,True,,Option order and full question require source review
+2018,95,pre-cce-2018-q95,needs_review,16,0.615,True,ABCD,Option order and full question require source review
+2018,96,pre-cce-2018-q96,candidate,16,1.0,True,ABCD,Option order and full question require source review
+2018,97,pre-cce-2018-q97,candidate,16,1.0,True,ABCD,Option order and full question require source review
+2018,98,pre-cce-2018-q98,needs_review,16,0.667,True,ABCD,Option order and full question require source review
+2018,99,pre-cce-2018-q99,candidate,16,0.923,True,,Option order and full question require source review
+2018,100,pre-cce-2018-q100,needs_review,16,0.6,True,ABCD,Option order and full question require source review
+2022,1,pre-2022-q1,source_sequence_matched,2,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,2,pre-2022-q2,source_sequence_matched,2,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,3,pre-2022-q3,source_sequence_matched,2,0.84,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,4,pre-2022-q4,source_sequence_matched,2,0.958,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,5,pre-2022-q5,source_sequence_matched,3,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,6,pre-2022-q6,source_sequence_matched,3,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,7,pre-2022-q7,source_sequence_matched,3,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,8,pre-2022-q8,source_sequence_matched,3,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,9,pre-2022-q9,source_sequence_matched,3,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,10,pre-2022-q10,source_sequence_matched,4,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,11,pre-2022-q11,source_sequence_matched,4,0.98,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,12,pre-2022-q12,source_sequence_matched,4,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,13,pre-2022-q13,source_sequence_matched,4,0.958,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,14,pre-2022-q14,source_sequence_matched,5,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,15,pre-2022-q15,source_sequence_matched,5,1.0,False,ABCD,Unscored: unresolved key
+2022,16,pre-2022-q16,source_sequence_matched,5,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,17,pre-2022-q17,source_sequence_matched,5,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,18,pre-2022-q18,source_sequence_matched,5,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,19,pre-2022-q19,source_sequence_matched,6,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,20,pre-2022-q20,source_sequence_matched,6,0.96,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,21,pre-2022-q21,source_sequence_matched,6,0.96,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,22,pre-2022-q22,source_sequence_matched,6,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,23,pre-2022-q23,source_sequence_matched,7,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,24,pre-2022-q24,source_sequence_matched,7,0.898,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,25,pre-2022-q25,source_sequence_matched,7,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,26,pre-2022-q26,source_sequence_matched,7,0.96,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,27,pre-2022-q27,source_sequence_matched,7,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,28,pre-2022-q28,source_sequence_matched,8,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,29,pre-2022-q29,source_sequence_matched,8,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,30,pre-2022-q30,source_sequence_matched,8,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,31,pre-2022-q31,source_sequence_matched,8,0.917,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,32,pre-2022-q32,source_sequence_matched,8,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,33,pre-2022-q33,source_sequence_matched,9,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,34,pre-2022-q34,source_sequence_matched,9,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,35,pre-2022-q35,source_sequence_matched,9,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,36,pre-2022-q36,source_sequence_matched,9,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,37,pre-2022-q37,source_sequence_matched,9,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,38,pre-2022-q38,source_sequence_matched,10,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,39,pre-2022-q39,source_sequence_matched,10,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,40,pre-2022-q40,source_sequence_matched,10,0.941,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,41,pre-2022-q41,source_sequence_matched,10,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,42,pre-2022-q42,source_sequence_matched,11,0.941,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,43,pre-2022-q43,source_sequence_matched,11,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,44,pre-2022-q44,source_sequence_matched,11,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,45,pre-2022-q45,source_sequence_matched,11,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,46,pre-2022-q46,source_sequence_matched,12,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,47,pre-2022-q47,source_sequence_matched,12,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,48,pre-2022-q48,source_sequence_matched,12,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,49,pre-2022-q49,source_sequence_matched,12,0.898,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,50,pre-2022-q50,source_sequence_matched,12,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,51,pre-2022-q51,source_sequence_matched,12,0.971,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,52,pre-2022-q52,source_sequence_matched,13,0.96,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,53,pre-2022-q53,source_sequence_matched,13,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,54,pre-2022-q54,source_sequence_matched,13,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,55,pre-2022-q55,source_sequence_matched,13,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,56,pre-2022-q56,source_sequence_matched,13,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,57,pre-2022-q57,source_sequence_matched,13,0.96,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,58,pre-2022-q58,source_sequence_matched,14,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,59,pre-2022-q59,source_sequence_matched,14,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,60,pre-2022-q60,source_sequence_matched,14,0.98,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,61,pre-2022-q61,source_sequence_matched,14,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,62,pre-2022-q62,source_sequence_matched,14,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,63,pre-2022-q63,source_sequence_matched,14,0.833,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,64,pre-2022-q64,source_sequence_matched,15,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,65,pre-2022-q65,source_sequence_matched,15,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,66,pre-2022-q66,source_sequence_matched,15,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,67,pre-2022-q67,source_sequence_matched,15,0.875,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,68,pre-2022-q68,source_sequence_matched,15,0.875,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,69,pre-2022-q69,source_sequence_matched,16,0.98,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,70,pre-2022-q70,source_sequence_matched,16,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,71,pre-2022-q71,source_sequence_matched,16,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,72,pre-2022-q72,source_sequence_matched,16,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,73,pre-2022-q73,source_sequence_matched,16,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,74,pre-2022-q74,source_sequence_matched,17,0.96,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,75,pre-2022-q75,source_sequence_matched,17,0.977,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,76,pre-2022-q76,source_sequence_matched,17,0.96,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,77,pre-2022-q77,source_sequence_matched,17,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,78,pre-2022-q78,source_sequence_matched,18,0.96,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,79,pre-2022-q79,source_sequence_matched,18,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,80,pre-2022-q80,source_sequence_matched,18,0.923,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,81,pre-2022-q81,source_sequence_matched,18,0.902,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,82,pre-2022-q82,source_sequence_matched,19,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,83,pre-2022-q83,source_sequence_matched,19,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,84,pre-2022-q84,source_sequence_matched,19,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,85,pre-2022-q85,source_sequence_matched,19,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,86,pre-2022-q86,source_sequence_matched,19,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,87,pre-2022-q87,source_sequence_matched,20,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,88,pre-2022-q88,source_sequence_matched,20,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,89,pre-2022-q89,source_sequence_matched,20,0.939,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,90,pre-2022-q90,source_sequence_matched,20,0.98,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,91,pre-2022-q91,source_sequence_matched,21,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,92,pre-2022-q92,source_sequence_matched,21,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,93,pre-2022-q93,source_sequence_matched,21,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,94,pre-2022-q94,source_sequence_matched,21,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,95,pre-2022-q95,source_sequence_matched,21,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,96,pre-2022-q96,source_sequence_matched,21,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,97,pre-2022-q97,source_sequence_matched,22,0.96,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,98,pre-2022-q98,source_sequence_matched,22,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,99,pre-2022-q99,source_sequence_matched,22,0.917,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2022,100,pre-2022-q100,source_sequence_matched,22,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,1,pre-2023-q1,source_sequence_matched,2,0.96,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,2,pre-2023-q2,source_sequence_matched,2,0.98,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,3,pre-2023-q3,source_sequence_matched,2,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,4,pre-2023-q4,source_sequence_matched,2,0.917,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,5,pre-2023-q5,source_sequence_matched,3,0.958,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,6,pre-2023-q6,source_sequence_matched,3,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,7,pre-2023-q7,source_sequence_matched,3,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,8,pre-2023-q8,source_sequence_matched,3,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,9,pre-2023-q9,source_sequence_matched,4,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,10,pre-2023-q10,source_sequence_matched,4,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,11,pre-2023-q11,source_sequence_matched,4,0.941,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,12,pre-2023-q12,source_sequence_matched,4,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,13,pre-2023-q13,source_sequence_matched,5,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,14,pre-2023-q14,source_sequence_matched,5,0.96,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,15,pre-2023-q15,source_sequence_matched,5,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,16,pre-2023-q16,source_sequence_matched,6,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,17,pre-2023-q17,source_sequence_matched,6,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,18,pre-2023-q18,source_sequence_matched,6,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,19,pre-2023-q19,source_sequence_matched,6,0.833,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,20,pre-2023-q20,source_sequence_matched,7,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,21,pre-2023-q21,source_sequence_matched,7,0.923,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,22,pre-2023-q22,source_sequence_matched,8,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,23,pre-2023-q23,source_sequence_matched,8,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,24,pre-2023-q24,source_sequence_matched,8,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,25,pre-2023-q25,source_sequence_matched,8,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,26,pre-2023-q26,source_sequence_matched,9,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,27,pre-2023-q27,source_sequence_matched,9,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,28,pre-2023-q28,source_sequence_matched,9,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,29,pre-2023-q29,source_sequence_matched,9,0.96,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,30,pre-2023-q30,source_sequence_matched,10,0.974,True,ABCD,Unscored: unresolved key
+2023,31,pre-2023-q31,source_sequence_matched,10,0.98,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,32,pre-2023-q32,source_sequence_matched,10,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,33,pre-2023-q33,source_sequence_matched,10,0.98,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,34,pre-2023-q34,source_sequence_matched,11,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,35,pre-2023-q35,source_sequence_matched,11,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,36,pre-2023-q36,source_sequence_matched,11,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,37,pre-2023-q37,source_sequence_matched,11,0.92,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,38,pre-2023-q38,source_sequence_matched,12,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,39,pre-2023-q39,source_sequence_matched,12,0.96,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,40,pre-2023-q40,source_sequence_matched,12,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,41,pre-2023-q41,source_sequence_matched,12,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,42,pre-2023-q42,source_sequence_matched,13,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,43,pre-2023-q43,source_sequence_matched,13,0.98,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,44,pre-2023-q44,source_sequence_matched,13,0.833,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,45,pre-2023-q45,source_sequence_matched,13,0.98,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,46,pre-2023-q46,source_sequence_matched,14,0.875,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,47,pre-2023-q47,source_sequence_matched,14,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,48,pre-2023-q48,source_sequence_matched,14,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,49,pre-2023-q49,source_sequence_matched,14,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,50,pre-2023-q50,source_sequence_matched,15,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,51,pre-2023-q51,source_sequence_matched,15,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,52,pre-2023-q52,source_sequence_matched,15,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,53,pre-2023-q53,source_sequence_matched,15,0.98,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,54,pre-2023-q54,source_sequence_matched,16,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,55,pre-2023-q55,source_sequence_matched,16,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,56,pre-2023-q56,source_sequence_matched,16,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,57,pre-2023-q57,source_sequence_matched,16,0.958,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,58,pre-2023-q58,source_sequence_matched,17,0.571,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,59,pre-2023-q59,source_sequence_matched,17,0.625,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,60,pre-2023-q60,source_sequence_matched,17,0.769,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,61,pre-2023-q61,source_sequence_matched,17,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,62,pre-2023-q62,source_sequence_matched,17,0.875,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,63,pre-2023-q63,source_sequence_matched,18,0.96,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,64,pre-2023-q64,source_sequence_matched,18,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,65,pre-2023-q65,source_sequence_matched,18,0.96,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,66,pre-2023-q66,source_sequence_matched,18,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,67,pre-2023-q67,source_sequence_matched,19,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,68,pre-2023-q68,source_sequence_matched,19,0.96,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,69,pre-2023-q69,source_sequence_matched,19,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,70,pre-2023-q70,source_sequence_matched,19,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,71,pre-2023-q71,source_sequence_matched,19,0.96,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,72,pre-2023-q72,source_sequence_matched,20,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,73,pre-2023-q73,source_sequence_matched,20,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,74,pre-2023-q74,source_sequence_matched,20,0.833,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,75,pre-2023-q75,source_sequence_matched,21,0.96,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,76,pre-2023-q76,source_sequence_matched,21,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,77,pre-2023-q77,source_sequence_matched,21,0.98,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,78,pre-2023-q78,source_sequence_matched,22,0.708,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,79,pre-2023-q79,source_sequence_matched,22,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,80,pre-2023-q80,source_sequence_matched,22,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,81,pre-2023-q81,source_sequence_matched,22,0.92,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,82,pre-2023-q82,source_sequence_matched,23,0.612,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,83,pre-2023-q83,source_sequence_matched,23,0.68,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,84,pre-2023-q84,source_sequence_matched,23,0.627,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,85,pre-2023-q85,source_sequence_matched,24,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,86,pre-2023-q86,source_sequence_matched,24,0.98,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,87,pre-2023-q87,source_sequence_matched,24,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,88,pre-2023-q88,source_sequence_matched,25,0.939,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,89,pre-2023-q89,source_sequence_matched,25,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,90,pre-2023-q90,source_sequence_matched,25,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,91,pre-2023-q91,source_sequence_matched,26,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,92,pre-2023-q92,source_sequence_matched,26,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,93,pre-2023-q93,source_sequence_matched,26,0.98,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,94,pre-2023-q94,source_sequence_matched,27,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,95,pre-2023-q95,source_sequence_matched,27,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,96,pre-2023-q96,source_sequence_matched,27,0.96,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,97,pre-2023-q97,source_sequence_matched,28,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,98,pre-2023-q98,source_sequence_matched,28,0.98,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,99,pre-2023-q99,source_sequence_matched,28,1.0,True,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2023,100,pre-2023-q100,source_sequence_matched,28,1.0,False,ABCD,OCR comparison plus targeted visual review; existing key not independently certified
+2024,1,pre-2024-q1,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2024,2,pre-2024-q2,candidate,2,1.0,False,ABCD,Option order and full question require source review
+2024,3,pre-2024-q3,candidate,2,1.0,True,ABCD,Option order and full question require source review
+2024,4,pre-2024-q4,candidate,2,1.0,False,,Option order and full question require source review
+2024,5,pre-2024-q5,candidate,3,1.0,False,ABCD,Option order and full question require source review
+2024,6,pre-2024-q6,candidate,3,1.0,False,ABCD,Option order and full question require source review
+2024,7,pre-2024-q7,candidate,3,0.98,False,,Option order and full question require source review
+2024,8,pre-2024-q8,candidate,3,0.88,True,,Option order and full question require source review
+2024,9,pre-2024-q9,needs_review,4,0.8,True,ABCD,Option order and full question require source review
+2024,10,pre-2024-q10,candidate,4,1.0,False,ABCD,Option order and full question require source review
+2024,11,pre-2024-q11,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2024,12,pre-2024-q12,candidate,4,1.0,True,,Option order and full question require source review
+2024,13,pre-2024-q13,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2024,14,pre-2024-q14,candidate,5,1.0,False,,Option order and full question require source review
+2024,15,pre-2024-q15,candidate,5,1.0,False,,Option order and full question require source review
+2024,16,pre-2024-q16,candidate,5,0.96,True,ABCD,Option order and full question require source review
+2024,17,pre-2024-q17,candidate,5,1.0,False,,Option order and full question require source review
+2024,18,pre-2024-q18,candidate,5,0.96,False,,Option order and full question require source review
+2024,19,pre-2024-q19,candidate,6,1.0,True,ABCD,Option order and full question require source review
+2024,20,pre-2024-q20,candidate,6,1.0,False,,Option order and full question require source review
+2024,21,pre-2024-q21,candidate,6,1.0,True,ABCD,Option order and full question require source review
+2024,22,pre-2024-q22,candidate,6,1.0,False,,Option order and full question require source review
+2024,23,pre-2024-q23,candidate,7,1.0,True,ABDC,Option order and full question require source review
+2024,24,pre-2024-q24,candidate,7,1.0,False,,Option order and full question require source review
+2024,25,pre-2024-q25,candidate,7,1.0,True,,Option order and full question require source review
+2024,26,pre-2024-q26,candidate,7,1.0,False,,Option order and full question require source review
+2024,27,pre-2024-q27,needs_review,8,0.667,False,,Option order and full question require source review
+2024,28,pre-2024-q28,candidate,8,0.96,False,,Option order and full question require source review
+2024,29,pre-2024-q29,candidate,8,1.0,True,ABCD,Option order and full question require source review
+2024,30,pre-2024-q30,candidate,8,1.0,False,ABCD,Option order and full question require source review
+2024,31,pre-2024-q31,candidate,8,1.0,False,,Option order and full question require source review
+2024,32,pre-2024-q32,candidate,9,1.0,True,ABCD,Option order and full question require source review
+2024,33,pre-2024-q33,needs_review,9,0.667,True,,Option order and full question require source review
+2024,34,pre-2024-q34,candidate,9,1.0,True,,Option order and full question require source review
+2024,35,pre-2024-q35,candidate,9,1.0,False,,Option order and full question require source review
+2024,36,pre-2024-q36,candidate,10,1.0,True,ABCD,Option order and full question require source review
+2024,37,pre-2024-q37,candidate,10,1.0,False,ABCD,Option order and full question require source review
+2024,38,pre-2024-q38,candidate,10,1.0,False,ABCD,Option order and full question require source review
+2024,39,pre-2024-q39,candidate,10,0.84,True,ABCD,Option order and full question require source review
+2024,40,pre-2024-q40,candidate,10,0.914,False,,Option order and full question require source review
+2024,41,pre-2024-q41,candidate,11,1.0,True,ABCD,Option order and full question require source review
+2024,42,pre-2024-q42,candidate,11,1.0,False,,Option order and full question require source review
+2024,43,pre-2024-q43,candidate,11,1.0,True,ABCD,Option order and full question require source review
+2024,44,pre-2024-q44,candidate,11,1.0,False,ABCD,Option order and full question require source review
+2024,45,pre-2024-q45,candidate,11,1.0,False,,Option order and full question require source review
+2024,46,pre-2024-q46,candidate,12,0.96,True,,Option order and full question require source review
+2024,47,pre-2024-q47,candidate,12,1.0,True,ABCD,Option order and full question require source review
+2024,48,pre-2024-q48,candidate,12,0.96,True,,Option order and full question require source review
+2024,49,pre-2024-q49,candidate,12,1.0,False,,Option order and full question require source review
+2024,50,pre-2024-q50,candidate,13,1.0,True,,Option order and full question require source review
+2024,51,pre-2024-q51,candidate,13,1.0,True,,Option order and full question require source review
+2024,52,pre-2024-q52,candidate,13,1.0,False,ABCD,Option order and full question require source review
+2024,53,pre-2024-q53,candidate,14,0.96,True,ABCD,Option order and full question require source review
+2024,54,pre-2024-q54,candidate,14,1.0,False,DABC,Option order and full question require source review
+2024,55,pre-2024-q55,candidate,14,1.0,True,ABCD,Option order and full question require source review
+2024,56,pre-2024-q56,candidate,14,0.958,False,,Option order and full question require source review
+2024,57,pre-2024-q57,candidate,15,1.0,True,ABCD,Option order and full question require source review
+2024,58,pre-2024-q58,candidate,15,1.0,False,ABCD,Option order and full question require source review
+2024,59,pre-2024-q59,candidate,15,0.939,False,,Option order and full question require source review
+2024,60,pre-2024-q60,candidate,15,1.0,True,,Option order and full question require source review
+2024,61,pre-2024-q61,candidate,16,0.939,True,,Option order and full question require source review
+2024,62,pre-2024-q62,candidate,16,1.0,True,ABCD,Option order and full question require source review
+2024,63,pre-2024-q63,candidate,16,1.0,True,,Option order and full question require source review
+2024,64,pre-2024-q64,candidate,17,1.0,True,ABCD,Option order and full question require source review
+2024,65,pre-2024-q65,candidate,17,1.0,False,ABCD,Option order and full question require source review
+2024,66,pre-2024-q66,candidate,17,1.0,True,,Option order and full question require source review
+2024,67,pre-2024-q67,candidate,17,1.0,False,ABCD,Option order and full question require source review
+2024,68,pre-2024-q68,candidate,17,1.0,False,,Option order and full question require source review
+2024,69,pre-2024-q69,candidate,18,1.0,True,ABCD,Option order and full question require source review
+2024,70,pre-2024-q70,candidate,18,1.0,False,ABCD,Option order and full question require source review
+2024,71,pre-2024-q71,candidate,18,1.0,False,,Option order and full question require source review
+2024,72,pre-2024-q72,candidate,18,0.96,True,,Option order and full question require source review
+2024,73,pre-2024-q73,candidate,18,0.98,True,,Option order and full question require source review
+2024,74,pre-2024-q74,candidate,19,1.0,True,ABCD,Option order and full question require source review
+2024,75,pre-2024-q75,candidate,19,1.0,False,ABCD,Option order and full question require source review
+2024,76,pre-2024-q76,candidate,19,1.0,False,,Option order and full question require source review
+2024,77,pre-2024-q77,candidate,19,1.0,False,ACBD,Option order and full question require source review
+2024,78,pre-2024-q78,candidate,19,1.0,True,ABDC,Option order and full question require source review
+2024,79,pre-2024-q79,candidate,19,1.0,False,ABCD,Option order and full question require source review
+2024,80,pre-2024-q80,candidate,19,1.0,False,ACBD,Option order and full question require source review
+2024,81,pre-2024-q81,candidate,19,1.0,False,,Option order and full question require source review
+2024,82,pre-2024-q82,candidate,20,1.0,True,ABCD,Option order and full question require source review
+2024,83,pre-2024-q83,candidate,20,1.0,False,ACBD,Option order and full question require source review
+2024,84,pre-2024-q84,candidate,20,1.0,False,ABCD,Option order and full question require source review
+2024,85,pre-2024-q85,candidate,20,1.0,False,,Option order and full question require source review
+2024,86,pre-2024-q86,candidate,20,1.0,True,ABCD,Option order and full question require source review
+2024,87,pre-2024-q87,candidate,20,1.0,False,,Option order and full question require source review
+2024,88,pre-2024-q88,candidate,20,0.96,False,,Option order and full question require source review
+2024,89,pre-2024-q89,candidate,20,1.0,False,,Option order and full question require source review
+2024,90,pre-2024-q90,candidate,21,1.0,True,ABCD,Option order and full question require source review
+2024,91,pre-2024-q91,candidate,21,0.909,False,ABCD,Option order and full question require source review
+2024,92,pre-2024-q92,candidate,21,1.0,False,ABCD,Option order and full question require source review
+2024,93,pre-2024-q93,candidate,21,1.0,False,ABCD,Option order and full question require source review
+2024,94,pre-2024-q94,candidate,21,1.0,False,,Option order and full question require source review
+2024,95,pre-2024-q95,candidate,21,1.0,True,ACBD,Option order and full question require source review
+2024,96,pre-2024-q96,candidate,21,0.98,False,,Option order and full question require source review
+2024,97,pre-2024-q97,needs_review,22,0.667,True,,Option order and full question require source review
+2024,98,pre-2024-q98,candidate,22,0.939,False,,Option order and full question require source review
+2024,99,pre-2024-q99,candidate,22,1.0,True,,Option order and full question require source review
+2024,100,pre-2024-q100,candidate,22,1.0,False,,Option order and full question require source review
+2025,1,pre-2025-q1,candidate,2,0.923,True,ABCD,Option order and full question require source review
+2025,2,pre-2025-q2,needs_review,2,0.776,True,,Option order and full question require source review
+2025,3,pre-2025-q3,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2025,4,pre-2025-q4,candidate,3,1.0,True,ABCD,Option order and full question require source review
+2025,5,pre-2025-q5,candidate,3,0.898,True,ABCD,Option order and full question require source review
+2025,6,pre-2025-q6,candidate,4,1.0,True,ABCD,Option order and full question require source review
+2025,7,pre-2025-q7,candidate,4,0.84,True,,Option order and full question require source review
+2025,8,pre-2025-q8,candidate,5,1.0,True,ABCD,Option order and full question require source review
+2025,9,pre-2025-q9,needs_review,6,0.808,True,,Option order and full question require source review
+2025,10,pre-2025-q10,candidate,6,1.0,True,,Option order and full question require source review
+2025,11,pre-2025-q11,needs_review,7,0.792,True,,Option order and full question require source review
+2025,12,pre-2025-q12,needs_review,8,0.75,True,,Option order and full question require source review
+2025,13,pre-2025-q13,candidate,8,1.0,True,,Option order and full question require source review
+2025,14,pre-2025-q14,candidate,9,1.0,True,ABCD,Option order and full question require source review
+2025,15,pre-2025-q15,candidate,10,1.0,True,ABCD,Option order and full question require source review
+2025,16,pre-2025-q16,candidate,10,1.0,True,,Option order and full question require source review
+2025,17,pre-2025-q17,candidate,11,1.0,True,ABCD,Option order and full question require source review
+2025,18,pre-2025-q18,candidate,11,1.0,False,ABCD,Option order and full question require source review
+2025,19,pre-2025-q19,candidate,11,1.0,False,ABCD,Option order and full question require source review
+2025,20,pre-2025-q20,candidate,12,1.0,True,ABCD,Option order and full question require source review
+2025,21,pre-2025-q21,candidate,12,1.0,True,,Option order and full question require source review
+2025,22,pre-2025-q22,candidate,13,1.0,True,ABCD,Option order and full question require source review
+2025,23,pre-2025-q23,candidate,13,1.0,False,ABCD,Option order and full question require source review
+2025,24,pre-2025-q24,candidate,13,1.0,False,ABCD,Option order and full question require source review
+2025,25,pre-2025-q25,candidate,13,1.0,False,ABCD,Option order and full question require source review
+2025,26,pre-2025-q26,candidate,14,0.84,True,,Option order and full question require source review
+2025,27,pre-2025-q27,candidate,14,1.0,True,ABCD,Option order and full question require source review
+2025,28,pre-2025-q28,candidate,15,1.0,True,DABC,Option order and full question require source review
+2025,29,pre-2025-q29,candidate,15,1.0,True,ABCD,Option order and full question require source review
+2025,30,pre-2025-q30,needs_review,16,0.792,True,,Option order and full question require source review
+2025,31,pre-2025-q31,candidate,17,1.0,True,ABCD,Option order and full question require source review
+2025,32,pre-2025-q32,candidate,17,1.0,True,ABCD,Option order and full question require source review
+2025,33,pre-2025-q33,candidate,17,1.0,True,ABCD,Option order and full question require source review
+2025,34,pre-2025-q34,needs_review,18,0.72,True,,Option order and full question require source review
+2025,35,pre-2025-q35,candidate,18,1.0,True,ABCD,Option order and full question require source review
+2025,36,pre-2025-q36,candidate,19,1.0,True,,Option order and full question require source review
+2025,37,pre-2025-q37,candidate,19,1.0,True,ABCD,Option order and full question require source review
+2025,38,pre-2025-q38,candidate,19,1.0,True,ABCD,Option order and full question require source review
+2025,39,pre-2025-q39,candidate,20,1.0,True,,Option order and full question require source review
+2025,40,pre-2025-q40,candidate,20,1.0,True,,Option order and full question require source review
+2025,41,pre-2025-q41,candidate,21,1.0,True,ABCD,Option order and full question require source review
+2025,42,pre-2025-q42,candidate,21,1.0,True,ABCD,Option order and full question require source review
+2025,43,pre-2025-q43,candidate,21,1.0,True,ABCD,Option order and full question require source review
+2025,44,pre-2025-q44,needs_review,22,0.745,True,,Option order and full question require source review
+2025,45,pre-2025-q45,needs_review,22,0.75,True,,Option order and full question require source review
+2025,46,pre-2025-q46,candidate,23,1.0,True,ABCD,Option order and full question require source review
+2025,47,pre-2025-q47,candidate,24,1.0,True,ABCD,Option order and full question require source review
+2025,48,pre-2025-q48,candidate,24,1.0,True,ABCD,Option order and full question require source review
+2025,49,pre-2025-q49,candidate,25,1.0,True,ABCD,Option order and full question require source review
+2025,50,pre-2025-q50,candidate,25,1.0,True,ABCD,Option order and full question require source review
+2025,51,pre-2025-q51,candidate,26,1.0,True,ABCD,Option order and full question require source review
+2025,52,pre-2025-q52,candidate,26,1.0,True,,Option order and full question require source review
+2025,53,pre-2025-q53,candidate,27,1.0,True,ABCD,Option order and full question require source review
+2025,54,pre-2025-q54,candidate,27,1.0,True,,Option order and full question require source review
+2025,55,pre-2025-q55,needs_review,28,0.706,True,,Option order and full question require source review
+2025,56,pre-2025-q56,candidate,28,1.0,True,ABCD,Option order and full question require source review
+2025,57,pre-2025-q57,needs_review,29,0.792,True,ABCD,Option order and full question require source review
+2025,58,pre-2025-q58,candidate,30,1.0,True,,Option order and full question require source review
+2025,59,pre-2025-q59,candidate,30,1.0,True,ABCD,Option order and full question require source review
+2025,60,pre-2025-q60,needs_review,31,0.583,False,,Option order and full question require source review
+2025,61,pre-2025-q61,candidate,31,1.0,True,ABCD,Option order and full question require source review
+2025,62,pre-2025-q62,candidate,32,1.0,True,ABCD,Option order and full question require source review
+2025,63,pre-2025-q63,candidate,32,1.0,True,,Option order and full question require source review
+2025,64,pre-2025-q64,candidate,32,1.0,True,ABCD,Option order and full question require source review
+2025,65,pre-2025-q65,candidate,33,0.958,True,,Option order and full question require source review
+2025,66,pre-2025-q66,candidate,34,1.0,True,ABCD,Option order and full question require source review
+2025,67,pre-2025-q67,candidate,34,1.0,True,ABCD,Option order and full question require source review
+2025,68,pre-2025-q68,candidate,35,1.0,True,ABCD,Option order and full question require source review
+2025,69,pre-2025-q69,candidate,35,1.0,True,,Option order and full question require source review
+2025,70,pre-2025-q70,needs_review,36,0.75,True,,Option order and full question require source review
+2025,71,pre-2025-q71,candidate,37,1.0,False,ABCD,Option order and full question require source review
+2025,72,pre-2025-q72,candidate,37,1.0,False,ABCD,Option order and full question require source review
+2025,73,pre-2025-q73,candidate,38,1.0,True,ABCD,Option order and full question require source review
+2025,74,pre-2025-q74,candidate,38,1.0,True,ABCD,Option order and full question require source review
+2025,75,pre-2025-q75,candidate,39,0.923,True,ABCD,Option order and full question require source review
+2025,76,pre-2025-q76,candidate,39,1.0,True,ABCD,Option order and full question require source review
+2025,77,pre-2025-q77,candidate,40,1.0,True,,Option order and full question require source review
+2025,78,pre-2025-q78,candidate,40,1.0,True,ABCD,Option order and full question require source review
+2025,79,pre-2025-q79,candidate,40,1.0,True,,Option order and full question require source review
+2025,80,pre-2025-q80,candidate,41,1.0,True,ABCD,Option order and full question require source review
+2025,81,pre-2025-q81,candidate,41,1.0,False,ABCD,Option order and full question require source review
+2025,82,pre-2025-q82,candidate,41,1.0,False,ABCD,Option order and full question require source review
+2025,83,pre-2025-q83,candidate,42,1.0,True,ABCD,Option order and full question require source review
+2025,84,pre-2025-q84,candidate,42,1.0,True,ABCD,Option order and full question require source review
+2025,85,pre-2025-q85,candidate,42,1.0,True,,Option order and full question require source review
+2025,86,pre-2025-q86,needs_review,43,0.731,True,,Option order and full question require source review
+2025,87,pre-2025-q87,candidate,43,1.0,True,ABCD,Option order and full question require source review
+2025,88,pre-2025-q88,candidate,43,1.0,True,ABCD,Option order and full question require source review
+2025,89,pre-2025-q89,candidate,44,1.0,True,,Option order and full question require source review
+2025,90,pre-2025-q90,candidate,44,1.0,True,ABCD,Option order and full question require source review
+2025,91,pre-2025-q91,candidate,44,1.0,True,ABCD,Option order and full question require source review
+2025,92,pre-2025-q92,candidate,45,1.0,True,ABCD,Option order and full question require source review
+2025,93,pre-2025-q93,candidate,45,1.0,True,ABCD,Option order and full question require source review
+2025,94,pre-2025-q94,candidate,45,1.0,True,ABCD,Option order and full question require source review
+2025,95,pre-2025-q95,candidate,46,1.0,True,,Option order and full question require source review
+2025,96,pre-2025-q96,candidate,46,1.0,True,ABCD,Option order and full question require source review
+2025,97,pre-2025-q97,candidate,47,1.0,False,ABCD,Option order and full question require source review
+2025,98,pre-2025-q98,candidate,47,1.0,False,BDAC,Option order and full question require source review
+2025,99,pre-2025-q99,candidate,47,1.0,False,ABCD,Option order and full question require source review
+2025,100,pre-2025-q100,candidate,47,1.0,False,ABCD,Option order and full question require source review

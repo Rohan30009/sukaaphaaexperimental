@@ -1,0 +1,18 @@
+/
+  Cache-Control: public, max-age=300, must-revalidate
+/index.html
+  Cache-Control: public, max-age=300, must-revalidate
+/diagnostic.html
+  Cache-Control: public, max-age=300, must-revalidate
+/assets/*
+  Cache-Control: public, max-age=300, must-revalidate
+/css/*
+  Cache-Control: public, max-age=300, must-revalidate
+/js/*
+  Cache-Control: public, max-age=300, must-revalidate
+/data/*
+  Cache-Control: public, max-age=0, must-revalidate
+/data-loader.js
+  Cache-Control: public, max-age=300, must-revalidate
+/versioned/*
+  Cache-Control: public, max-age=31536000, immutable

@@ -1,0 +1,967 @@
+{
+  "paperId": "apsc-paper-i-part-ii-general-knowledege-aao-apdcl",
+  "authority": "APSC",
+  "exam": "Assistant Accounts Officer – APDCL",
+  "year": 2025,
+  "paper": "General Knowledge (Paper I Part II)",
+  "series": "A",
+  "session": null,
+  "durationSec": 3600,
+  "totalQuestions": 50,
+  "maximumMarks": 50,
+  "positiveMarks": 1.0,
+  "negativeMarks": null,
+  "source": "Paper-I_Part-II_General_Knowledege_AAO_APDCL(1).pdf",
+  "sourceSha256": "e95417554c82ac00a3a300172408760aae9111714eeeab88f993bca48533a722",
+  "status": "review_pending",
+  "answerKeyStatus": "official_provisional",
+  "matchedCount": 46,
+  "candidateCount": 47,
+  "mode": "apsc_mode",
+  "questions": [
+    {
+      "position": 1,
+      "questionId": "pre-aao-apdcl-24-q1",
+      "sourcePage": 2,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "C",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 2,
+      "questionId": "pre-aao-apdcl-24-q2",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 3,
+      "questionId": "pre-aao-apdcl-24-q3",
+      "sourcePage": 2,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "D",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 4,
+      "questionId": "pre-aao-apdcl-24-q4",
+      "sourcePage": 2,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "strong_ocr_candidate",
+      "globalStemScore": 0.994,
+      "fullStemSimilarity": 0.996,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 5,
+      "questionId": "pre-aao-apdcl-24-q5",
+      "sourcePage": 3,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "B",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 6,
+      "questionId": "pre-aao-apdcl-24-q6",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 7,
+      "questionId": "pre-aao-apdcl-24-q7",
+      "sourcePage": 3,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 0.944,
+      "optionOrderStatus": "strong_ocr_candidate",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 0.936,
+      "fullStemSimilarity": 0.994,
+      "optionMinSimilarity": 1.0,
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 8,
+      "questionId": "pre-aao-apdcl-24-q8",
+      "sourcePage": 3,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 0.92,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "C",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 9,
+      "questionId": "pre-aao-apdcl-24-q9",
+      "sourcePage": 4,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "C",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 10,
+      "questionId": "pre-aao-apdcl-24-q10",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 11,
+      "questionId": "pre-aao-apdcl-24-q11",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 12,
+      "questionId": "pre-aao-apdcl-24-q12",
+      "sourcePage": 4,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "C",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 13,
+      "questionId": "pre-aao-apdcl-24-q13",
+      "sourcePage": 5,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "B",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 14,
+      "questionId": "pre-aao-apdcl-24-q14",
+      "sourcePage": 5,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "A",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 16,
+      "questionId": "pre-aao-apdcl-24-q16",
+      "sourcePage": 5,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "A",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 17,
+      "questionId": "pre-aao-apdcl-24-q17",
+      "sourcePage": 5,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "D",
+      "keyReconciliation": "canonical_conflict_review"
+    },
+    {
+      "position": 18,
+      "questionId": "pre-aao-apdcl-24-q18",
+      "sourcePage": 6,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 19,
+      "questionId": "pre-aao-apdcl-24-q19",
+      "sourcePage": 6,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 20,
+      "questionId": "pre-aao-apdcl-24-q20",
+      "sourcePage": 6,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 0.833,
+      "optionOrderStatus": "strong_ocr_candidate",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 0.895,
+      "fullStemSimilarity": 0.986,
+      "optionMinSimilarity": 1.0,
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 21,
+      "questionId": "pre-aao-apdcl-24-q21",
+      "sourcePage": 6,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "D",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 22,
+      "questionId": "pre-aao-apdcl-24-q22",
+      "sourcePage": 7,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "B",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 23,
+      "questionId": "pre-aao-apdcl-24-q23",
+      "sourcePage": 7,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 24,
+      "questionId": "pre-aao-apdcl-24-q24",
+      "sourcePage": 7,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 25,
+      "questionId": "pre-aao-apdcl-24-q25",
+      "sourcePage": 8,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "ocr_candidate",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 26,
+      "questionId": "pre-aao-apdcl-24-q26",
+      "sourcePage": 8,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 27,
+      "questionId": "pre-aao-apdcl-24-q27",
+      "sourcePage": 8,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "C",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 28,
+      "questionId": "pre-aao-apdcl-24-q28",
+      "sourcePage": 8,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 30,
+      "questionId": "pre-aao-apdcl-24-q30",
+      "sourcePage": 9,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 31,
+      "questionId": "pre-aao-apdcl-24-q31",
+      "sourcePage": 9,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "A",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 32,
+      "questionId": "pre-aao-apdcl-24-q32",
+      "sourcePage": 9,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 33,
+      "questionId": "pre-aao-apdcl-24-q33",
+      "sourcePage": 10,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.8,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 35,
+      "questionId": "pre-aao-apdcl-24-q35",
+      "sourcePage": 10,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "C",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 36,
+      "questionId": "pre-aao-apdcl-24-q36",
+      "sourcePage": 10,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 0.952,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "A",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 37,
+      "questionId": "pre-aao-apdcl-24-q37",
+      "sourcePage": 11,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "D",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 38,
+      "questionId": "pre-aao-apdcl-24-q38",
+      "sourcePage": 11,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 39,
+      "questionId": "pre-aao-apdcl-24-q39",
+      "sourcePage": 11,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "B",
+      "keyReconciliation": "canonical_conflict_review"
+    },
+    {
+      "position": 40,
+      "questionId": "pre-aao-apdcl-24-q40",
+      "sourcePage": 12,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 41,
+      "questionId": "pre-aao-apdcl-24-q41",
+      "sourcePage": 12,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 0.958,
+      "optionOrderStatus": "strong_ocr_candidate",
+      "globalStemScore": 0.983,
+      "fullStemSimilarity": 0.995,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 42,
+      "questionId": "pre-aao-apdcl-24-q42",
+      "sourcePage": 12,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 43,
+      "questionId": "pre-aao-apdcl-24-q43",
+      "sourcePage": 13,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "B",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 44,
+      "questionId": "pre-aao-apdcl-24-q44",
+      "sourcePage": 13,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 45,
+      "questionId": "pre-aao-apdcl-24-q45",
+      "sourcePage": 13,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "B",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 46,
+      "questionId": "pre-aao-apdcl-24-q46",
+      "sourcePage": 13,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "ocr_candidate",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 47,
+      "questionId": "pre-aao-apdcl-24-q47",
+      "sourcePage": 14,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "B",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 48,
+      "questionId": "pre-aao-apdcl-24-q48",
+      "sourcePage": 14,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 49,
+      "questionId": "pre-aao-apdcl-24-q49",
+      "sourcePage": 14,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "D",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 50,
+      "questionId": "pre-aao-apdcl-24-q50",
+      "sourcePage": 14,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "C",
+      "keyReconciliation": "agrees_with_canonical"
+    }
+  ],
+  "notes": "Official provisional key located; final-key status not established. Printed answer letters are not canonical answers until the entire stem and option order are reconciled. Paper remains unavailable for scored original-paper attempts.",
+  "metadataVerification": "provisional_from_filename_and_cover_OCR",
+  "answerKeyPath": "data/papers/answer-keys/paper-i_part-ii_general_knowledege_aao_apdcl.json",
+  "examDate": "2025-03-23",
+  "advertisementNumber": "13/2024",
+  "keyPositions": 50,
+  "advertisementYear": 2024,
+  "keyAgreementCount": 21,
+  "keyConflictCount": 2
+}

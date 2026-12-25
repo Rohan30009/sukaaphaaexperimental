@@ -1,0 +1,27 @@
+{
+  "paperId": "upsc-cse-2024-gs1-a",
+  "authority": "UPSC",
+  "exam": "CSE",
+  "year": 2024,
+  "paper": "General Studies Paper I",
+  "series": "A",
+  "durationSec": 7200,
+  "totalQuestions": 100,
+  "maximumMarks": 200,
+  "positiveMarks": 2,
+  "negativeMarks": 0.6666666666666666,
+  "status": "review_pending",
+  "answerKeyStatus": "supplied_official_series_a_scan_requires_transcription",
+  "officialDroppedPositions": [
+    20,
+    52,
+    57
+  ],
+  "sourcePdf": "UPSC-prelims-2024-GS-Paper-1-Question-paper-PDF-set-a.pdf",
+  "answerKeyPdf": "AnsKey-CivilServicesPExam-2024-GeneralStudies-I-210525.pdf",
+  "sourceSha256": "e7a0b360c8637deb62111cfdbd5566f8459bf0607a84c2ee1f7e46634cd6b2a4",
+  "keySha256": "920d4abdd01508f62569e5a8de623fa9f2d5c860da50e57be7285019d342fb84",
+  "matchedCount": 0,
+  "candidateCount": 0,
+  "note": "STAGING ONLY: intentionally not registered in papers/index.json, because no canonical IDs have been verified. No paper mapping created."
+}

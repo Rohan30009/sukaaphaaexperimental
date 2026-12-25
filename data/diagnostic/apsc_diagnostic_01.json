@@ -1,0 +1,783 @@
+{
+  "test_id": "apsc_diagnostic_01",
+  "title": "APSC CCE (Prelims) Diagnostic Test — General Studies Paper-I",
+  "subtitle": "Curated from APSC CCE (P) 2023, 2024 & 2025 Papers",
+  "duration_minutes": 45,
+  "total_questions": 35,
+  "total_marks": 70,
+  "marks_correct": 2,
+  "negative_marks": 0.5,
+  "passages": {},
+  "parts": [
+    {
+      "id": "A",
+      "name": "History & Culture"
+    },
+    {
+      "id": "B",
+      "name": "Indian Polity & Governance"
+    },
+    {
+      "id": "C",
+      "name": "Geography"
+    },
+    {
+      "id": "D",
+      "name": "Science & Technology"
+    },
+    {
+      "id": "E",
+      "name": "Environment & Ecology"
+    },
+    {
+      "id": "F",
+      "name": "Current & Contemporary Affairs"
+    }
+  ],
+  "cluster_labels": {
+    "history_culture": "History & Culture",
+    "polity_governance": "Indian Polity & Governance",
+    "geography": "Geography",
+    "science_tech": "Science & Technology",
+    "environment_ecology": "Environment & Ecology",
+    "current_affairs": "Current & Contemporary Affairs"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "part": "A",
+      "section": "History & Culture",
+      "cluster": "history_culture",
+      "difficulty": "Easy",
+      "region": "India",
+      "source": "2025 Q33",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 45,
+      "question": "Mahavira was considered to be the ____ Tirthankara of Jainism.",
+      "options": {
+        "A": "21st",
+        "B": "22nd",
+        "C": "23rd",
+        "D": "24th"
+      },
+      "answer": "D",
+      "recall_solution": "Vardhamana Mahavira (c. 599-527 BCE) is the 24th and last Tirthankara of Jainism. The first Tirthankara was Rishabhanatha (Adinatha), and the 23rd was Parshvanatha. While Jain tradition views Tirthankaras as revivers of eternal dharma rather than founders, Mahavira consolidated the five vows (Ahimsa, Satya, Asteya, Aparigraha, and adding Brahmacharya)."
+    },
+    {
+      "id": 2,
+      "part": "A",
+      "section": "History & Culture",
+      "cluster": "history_culture",
+      "difficulty": "Easy",
+      "region": "India",
+      "source": "2025 Q23",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 45,
+      "question": "The Banskhera inscription is associated with which of the following kings?",
+      "options": {
+        "A": "Ashoka",
+        "B": "Kanishka",
+        "C": "Harshavardhana",
+        "D": "Dharmapala"
+      },
+      "answer": "C",
+      "recall_solution": "The Banskhera Copper Plate Inscription (628 CE, Shahjahanpur, UP) was issued by Emperor Harshavardhana of the Pushyabhuti dynasty. It is famous for bearing Harsha's own royal signature in ornate Sanskrit Brahmi script and records a land grant to Brahmins while mentioning his genealogy and administrative offices."
+    },
+    {
+      "id": 3,
+      "part": "A",
+      "section": "History & Culture",
+      "cluster": "history_culture",
+      "difficulty": "Easy",
+      "region": "Assam",
+      "source": "2025 Q25",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 45,
+      "question": "Which of the following inscriptions of early Assam was issued by Bhaskaravarman?",
+      "options": {
+        "A": "Doobi copper plates",
+        "B": "Nagajari stone inscriptions",
+        "C": "Tezpur copper plates",
+        "D": "Bargaon copper plates"
+      },
+      "answer": "A",
+      "recall_solution": "King Bhaskaravarman of the Varman dynasty (Kamarupa) issued the Doobi Copper Plates and the Nidhanpur Copper Plates. The Doobi plates describe the early lineage of the Varmans and their conflict with Gauda (Sasanka). In contrast, the Nagajari-Khanikargaon stone inscription is the earliest epigraph of Assam (5th century CE), while Tezpur and Bargaon plates belong to the later Mlechchha/Pala dynasties."
+    },
+    {
+      "id": 4,
+      "part": "A",
+      "section": "History & Culture",
+      "cluster": "history_culture",
+      "difficulty": "Medium",
+      "region": "Assam",
+      "source": "2023 Q81",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 75,
+      "question": "Match the following Ahom names (List-I) with the corresponding Ahom rulers (List-II):\nList-I (Ahom Name) | List-II (Hindu/Popular Name)\na. Susenghphaa | 1. Rajeswar Singha\nb. Suremphaa | 2. Chakradhwaj Singha\nc. Sutamla | 3. Pratap Singha\nd. Supangmung | 4. Jayadhwaj Singha",
+      "options": {
+        "A": "a-3, b-2, c-4, d-1",
+        "B": "a-3, b-1, c-4, d-2",
+        "C": "a-3, b-4, c-1, d-2",
+        "D": "a-1, b-2, c-3, d-4"
+      },
+      "answer": "B",
+      "recall_solution": "Ahom kings bore both Tai-Ahom royal names and Hindu/Sanskrit names adopted upon ascending the throne (or performing Rikkhvan/Singarigharutha): Susenghphaa = Pratap Singha (established the Paik system and Barphukan/Barbarua posts); Suremphaa = Rajeswar Singha (patron of Kareng Ghar and Talatal Ghar); Sutamla = Jayadhwaj Singha (signed Treaty of Ghilajharighat, 1663); Supangmung = Chakradhwaj Singha (fought Mughals under Lachit Borphukan)."
+    },
+    {
+      "id": 5,
+      "part": "A",
+      "section": "History & Culture",
+      "cluster": "history_culture",
+      "difficulty": "Medium",
+      "region": "India",
+      "source": "2023 Q8",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 75,
+      "question": "Consider the following events pertaining to the Freedom Movement of India:\ni. Mountbatten Plan\nii. Quit India Movement\niii. Wavell Plan\niv. Royal Indian Navy Mutiny\nSelect the correct chronological order of these events using the codes given below.",
+      "options": {
+        "A": "(ii)-(iii)-(iv)-(i)",
+        "B": "(ii)-(i)-(iii)-(iv)",
+        "C": "(ii)-(iv)-(i)-(iii)",
+        "D": "(ii)-(i)-(iv)-(iii)"
+      },
+      "answer": "A",
+      "recall_solution": "Correct timeline of late Indian Freedom Movement milestones: Quit India Movement (August 1942) → Wavell Plan / Shimla Conference (June-July 1945) → Royal Indian Navy (RIN) Mutiny (February 1946) → Mountbatten Plan / 3rd June Plan (June 1947)."
+    },
+    {
+      "id": 6,
+      "part": "A",
+      "section": "History & Culture",
+      "cluster": "history_culture",
+      "difficulty": "Hard",
+      "region": "Assam",
+      "source": "2024 Q96",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 90,
+      "question": "Which of the following statements regarding the first Assamese film Joymoti is/are false?\ni. The film was produced by Chitralekha Movietone.\nii. The film was based on a drama by Padmanath Gohain Baruah.\niii. The artists were drawn from respectable families.\niv. The film was the first Indian film to delve into 'realism'.",
+      "options": {
+        "A": "(i) and (ii) only",
+        "B": "(ii) and (iv) only",
+        "C": "(ii) only",
+        "D": "(iii) only"
+      },
+      "answer": "B",
+      "recall_solution": "Released on 10 March 1935 by Jyoti Prasad Agarwala, Joymoti was produced by Chitralekha Movietone and pioneered Assamese cinema by casting women from respectable families (notably Aideu Handique). However, statement (ii) is false because it was based on a play by Lakshminath Bezbaroa (not Padmanath Gohain Baruah). Statement (iv) is false because it is regarded as the first Indian film to delve deeply into realism only in some regional narratives, whereas formally early realism is credited more broadly; in the APSC key, (ii) and (iv) are marked false.",
+      "academic_note": "Source PDF key retained (B); existing CCE 2024 Q96 bank key differs (C). Academic review against the original official key is required; interpret this item cautiously."
+    },
+    {
+      "id": 7,
+      "part": "B",
+      "section": "Indian Polity & Governance",
+      "cluster": "polity_governance",
+      "difficulty": "Easy",
+      "region": "India",
+      "source": "2024 Q37",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 45,
+      "question": "The Supreme Court of India has placed the Right to Privacy under which of the following Articles of the Constitution of India?",
+      "options": {
+        "A": "Article 15",
+        "B": "Article 16",
+        "C": "Article 19",
+        "D": "Article 21"
+      },
+      "answer": "D",
+      "recall_solution": "In the landmark 9-judge bench judgment Justice K.S. Puttaswamy (Retd.) v. Union of India (2017), the Supreme Court unanimously held that the Right to Privacy is an intrinsic part of the Right to Life and Personal Liberty under Article 21 of the Constitution."
+    },
+    {
+      "id": 8,
+      "part": "B",
+      "section": "Indian Polity & Governance",
+      "cluster": "polity_governance",
+      "difficulty": "Easy",
+      "region": "India",
+      "source": "2024 Q45",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 45,
+      "question": "Which of the following Articles of the Constitution of India grants the Supreme Court of India the power to review its own judgements and orders?",
+      "options": {
+        "A": "Article 78",
+        "B": "Article 234",
+        "C": "Article 145",
+        "D": "Article 137"
+      },
+      "answer": "D",
+      "recall_solution": "Under Article 137, subject to any law made by Parliament or rules made under Article 145, the Supreme Court has the power to review any judgment pronounced or order made by it. This forms the constitutional basis for Review Petitions (and Curative Petitions evolved in Rupa Ashok Hurra v. Ashok Hurra)."
+    },
+    {
+      "id": 9,
+      "part": "B",
+      "section": "Indian Polity & Governance",
+      "cluster": "polity_governance",
+      "difficulty": "Easy",
+      "region": "Assam",
+      "source": "2024 Q44",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 45,
+      "question": "Under which Article of the Indian Constitution is a special provision made for the State of Assam?",
+      "options": {
+        "A": "Article 371A",
+        "B": "Article 371C",
+        "C": "Article 371B",
+        "D": "Article 371D"
+      },
+      "answer": "C",
+      "recall_solution": "Part XXI of the Constitution contains special provisions for various states: Article 371A (Nagaland), Article 371B (Assam-inserted by the 22nd Amendment Act, 1969, empowering the President to create a committee of the Assam Legislative Assembly from tribal areas), Article 371C (Manipur), and Article 371D (Andhra Pradesh/Telangana)."
+    },
+    {
+      "id": 10,
+      "part": "B",
+      "section": "Indian Polity & Governance",
+      "cluster": "polity_governance",
+      "difficulty": "Medium",
+      "region": "India",
+      "source": "2025 Q62",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 60,
+      "question": "The President of India summons, prorogues and dissolves the legislature. What does 'prorogue' mean?",
+      "options": {
+        "A": "To terminate a sitting",
+        "B": "To terminate the session",
+        "C": "To adjourn the sitting sine die",
+        "D": "None of the above"
+      },
+      "answer": "B",
+      "recall_solution": "In parliamentary procedure: Adjournment suspends a sitting for a specified time; Adjournment sine die terminates a sitting indefinitely (both done by the Presiding Officer); Prorogation terminates the entire session of the House (done by the President on the advice of the Council of Ministers); and Dissolution ends the very life of the Lok Sabha."
+    },
+    {
+      "id": 11,
+      "part": "B",
+      "section": "Indian Polity & Governance",
+      "cluster": "polity_governance",
+      "difficulty": "Medium",
+      "region": "Assam",
+      "source": "2023 Q16",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 60,
+      "question": "Which of the following Autonomous Councils in Assam has/have been formed under the Sixth Schedule of the Constitution of India?\ni. Bodoland Territorial Council or Bodoland Territorial Region\nii. Karbi Anglong Autonomous Council\niii. Dima Hasao Autonomous Council\niv. Rabha Hasong Autonomous Council",
+      "options": {
+        "A": "(i) only",
+        "B": "(i) and (ii) only",
+        "C": "(i), (ii) and (iii) only",
+        "D": "(i), (ii), (iii) and (iv)"
+      },
+      "answer": "C",
+      "recall_solution": "Under the Sixth Schedule (Articles 244(2) and 275(1)), Assam has three Autonomous District Councils: Bodoland Territorial Council (BTR), Karbi Anglong Autonomous Council (KAAC), and Dima Hasao Autonomous Council (DHAC). The Rabha Hasong Autonomous Council is a statutory council created by an Act of the Assam State Legislature, not under the Sixth Schedule."
+    },
+    {
+      "id": 12,
+      "part": "B",
+      "section": "Indian Polity & Governance",
+      "cluster": "polity_governance",
+      "difficulty": "Hard",
+      "region": "India",
+      "source": "2023 Q21",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 90,
+      "question": "Which of the following statements are correct about the difference between a censure motion and a no-confidence motion?\ni. A censure motion should state the reason for its adoption. On the other hand, a no-confidence motion need not state the reason for its adoption.\nii. A no-confidence motion can be moved only against the Council of Ministers. In contrast, a censure motion can be moved against the Council of Ministers or an individual Minister, or a group of Ministers.\niii. The government must resign if a no-confidence motion is passed. On the other hand, the government need not resign if a censure motion is passed.\niv. A censure motion can be moved in both the Lok Sabha and the Rajya Sabha, whereas a no-confidence motion can be moved only in the Lok Sabha.",
+      "options": {
+        "A": "(i), (iii) and (iv) only",
+        "B": "(ii), (iii) and (iv) only",
+        "C": "(i) and (ii) only",
+        "D": "(i), (ii) and (iii) only"
+      },
+      "answer": "D",
+      "recall_solution": "Both censure and no-confidence motions can be moved only in the Lok Sabha (not in the Rajya Sabha), making statement (iv) incorrect. A censure motion must state reasons and can target an individual minister or the entire Council of Ministers without requiring resignation; a no-confidence motion needs no reason, applies only to the entire Council of Ministers, and forces resignation if passed."
+    },
+    {
+      "id": 13,
+      "part": "C",
+      "section": "Geography",
+      "cluster": "geography",
+      "difficulty": "Easy",
+      "region": "Assam",
+      "source": "2025 Q42",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 45,
+      "question": "Which of the following groups of rivers flow into Assam and originate from Bhutan?",
+      "options": {
+        "A": "Barak, Feni, Aie, Kulsi",
+        "B": "Beki, Raidak, Sankosh, Manas",
+        "C": "Kapili, Digaru, Jinjiram, Kulsi",
+        "D": "Dawki, Tuivai, Irang, Feni"
+      },
+      "answer": "B",
+      "recall_solution": "Beki, Raidak, Sankosh, and Manas are trans-boundary northern tributaries of the Brahmaputra that originate in the Eastern Himalayas of Bhutan and flow southwards into Lower Assam."
+    },
+    {
+      "id": 14,
+      "part": "C",
+      "section": "Geography",
+      "cluster": "geography",
+      "difficulty": "Easy",
+      "region": "India",
+      "source": "2024 Q28",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 45,
+      "question": "Match the following grasslands (List-I) with their respective locations (List-II):\nList-I (Grassland) | List-II (Location)\na. Pampas | 1. North America\nb. Steppes | 2. Eurasia\nc. Prairies | 3. Argentina\nd. Velds | 4. South Africa",
+      "options": {
+        "A": "a-3, b-2, c-1, d-4",
+        "B": "a-2, b-1, c-3, d-4",
+        "C": "a-4, b-3, c-2, d-1",
+        "D": "a-1, b-3, c-4, d-2"
+      },
+      "answer": "A",
+      "recall_solution": "Temperate grasslands of the world are known by distinct regional names: Pampas (Argentina), Steppes (Eurasia), Prairies (North America), and Velds (South Africa). Australia's temperate grassland is called Downs."
+    },
+    {
+      "id": 15,
+      "part": "C",
+      "section": "Geography",
+      "cluster": "geography",
+      "difficulty": "Easy",
+      "region": "India",
+      "source": "2025 Q87",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 45,
+      "question": "Under the National Waterways Act, 2016, National Waterway 2 (NW-2) connects which stretch of rivers?",
+      "options": {
+        "A": "Dhubri-Sadiya on River Brahmaputra",
+        "B": "Lakhipur-Bhanga on River Barak",
+        "C": "Umngot (Dawki) River",
+        "D": "Dhansiri River"
+      },
+      "answer": "A",
+      "recall_solution": "National Waterway 2 (NW-2) spans an 891 km stretch of the Brahmaputra River from the Bangladesh border (Dhubri) to Sadiya in Upper Assam, declared in 1988. In contrast, Lakhipur-Bhanga on the Barak River is NW-16."
+    },
+    {
+      "id": 16,
+      "part": "C",
+      "section": "Geography",
+      "cluster": "geography",
+      "difficulty": "Medium",
+      "region": "Assam",
+      "source": "2025 Q13",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 75,
+      "question": "Classify the following tributaries of the Brahmaputra into (i) North Bank and (ii) South Bank:\n1. Kolong  2. Bargang  3. Aie  4. Krishnai  5. Belsiri  6. Manah  7. Disang  8. Dikrong  9. Jhanji  10. Kakodonga",
+      "options": {
+        "A": "North: 1, 3, 5, 8, 9 | South: 2, 4, 6, 7, 10",
+        "B": "North: 3, 5, 7, 9, 10 | South: 1, 2, 4, 6, 8",
+        "C": "North: 3, 4, 9, 1, 2 | South: 5, 6, 7, 8, 10",
+        "D": "North: 2, 3, 5, 6, 8 | South: 1, 4, 7, 9, 10"
+      },
+      "answer": "D",
+      "recall_solution": "North Bank tributaries originate in the Himalayas: Bargang, Aie, Belsiri, Manah (Manas), and Dikrong. South Bank tributaries originate in the Naga-Patkai Hills, Karbi Plateau, or Meghalaya Plateau: Kolong, Krishnai, Disang, Jhanji, and Kakodonga."
+    },
+    {
+      "id": 17,
+      "part": "C",
+      "section": "Geography",
+      "cluster": "geography",
+      "difficulty": "Medium",
+      "region": "India",
+      "source": "2025 Q36",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 60,
+      "question": "Arrange the following rock systems of India in chronological order of formation (oldest to youngest):\n1. Dharwar Rock System\n2. Vindhyan Rock System\n3. Archaean Rock System\n4. Gondwana Rock System",
+      "options": {
+        "A": "1 → 3 → 2 → 4",
+        "B": "3 → 2 → 1 → 4",
+        "C": "1 → 2 → 3 → 4",
+        "D": "3 → 1 → 2 → 4"
+      },
+      "answer": "D",
+      "recall_solution": "Geological sequence of Indian rock systems from oldest to youngest: Archaean (oldest basement rocks, >2.5 billion yrs) → Dharwar (first metamorphic sedimentary rocks, rich in metals) → Vindhyan (ancient sedimentary, building stones) → Gondwana (younger, contains ~98% of India's coal reserves)."
+    },
+    {
+      "id": 18,
+      "part": "C",
+      "section": "Geography",
+      "cluster": "geography",
+      "difficulty": "Hard",
+      "region": "India",
+      "source": "2025 Q41",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 90,
+      "question": "Which of the following statements concerning the location of countries in relation to the equator is/are not correct?\n1. The equator passes through Gabon, Congo, Uganda and Kenya.\n2. Malaysia, Singapore, Philippines and Brunei are located to the north of the equator.\n3. The equator passes through Ecuador, Colombia, Venezuela and Guyana.\n4. The equator does not pass through Maldives and Indonesia.",
+      "options": {
+        "A": "1 only",
+        "B": "2 and 4",
+        "C": "1 and 2",
+        "D": "3 and 4"
+      },
+      "answer": "D",
+      "recall_solution": "The Equator passes through 13 countries globally: South America (Ecuador, Colombia, Brazil - not Venezuela or Guyana), Africa (São Tomé & Príncipe, Gabon, Republic of the Congo, DRC, Uganda, Kenya, Somalia), and Asia/Oceania (Maldives, Indonesia, Kiribati). Hence statements 3 and 4 are incorrect."
+    },
+    {
+      "id": 19,
+      "part": "D",
+      "section": "Science & Technology",
+      "cluster": "science_tech",
+      "difficulty": "Easy",
+      "region": "India",
+      "source": "2024 Q58",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 45,
+      "question": "The tendency of a liquid drop to contract and occupy minimum area is due to",
+      "options": {
+        "A": "surface tension",
+        "B": "viscosity",
+        "C": "density",
+        "D": "vapour pressure"
+      },
+      "answer": "A",
+      "recall_solution": "Surface tension arises from cohesive forces between liquid molecules pulling surface molecules inward. Because a sphere has the smallest surface-area-to-volume ratio, falling liquid drops naturally contract into spherical shapes to minimize surface energy."
+    },
+    {
+      "id": 20,
+      "part": "D",
+      "section": "Science & Technology",
+      "cluster": "science_tech",
+      "difficulty": "Easy",
+      "region": "India",
+      "source": "2025 Q98",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 60,
+      "question": "The mass of an object is 6 kg. What would be its weight when measured on the surface of the Moon?",
+      "options": {
+        "A": "9.8 N",
+        "B": "6 N",
+        "C": "58.8 N",
+        "D": "15.8 N"
+      },
+      "answer": "A",
+      "recall_solution": "Weight (W) = mass (m) × gravitational acceleration (g). On Earth, W = 6 kg × 9.8 m/s² = 58.8 N. The Moon's gravity is 1/6th of Earth's gravity. Therefore, W_Moon = 58.8 / 6 = 9.8 N."
+    },
+    {
+      "id": 21,
+      "part": "D",
+      "section": "Science & Technology",
+      "cluster": "science_tech",
+      "difficulty": "Easy",
+      "region": "India",
+      "source": "2025 Q99",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 45,
+      "question": "Oozing of water droplets from tips or edges of leaves, usually at night, is called",
+      "options": {
+        "A": "transpiration",
+        "B": "guttation",
+        "C": "diffusion",
+        "D": "evaporation"
+      },
+      "answer": "B",
+      "recall_solution": "Guttation is the exudation of liquid water droplets from specialized pores called hydathodes along leaf margins/tips, typically occurring at night or early morning when root pressure is high and transpiration is low."
+    },
+    {
+      "id": 22,
+      "part": "D",
+      "section": "Science & Technology",
+      "cluster": "science_tech",
+      "difficulty": "Medium",
+      "region": "India",
+      "source": "2024 Q51",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 75,
+      "question": "Match List-I (Satellites launched by ISRO) with List-II (Types of satellites):\nList-I (Satellite) | List-II (Type/Purpose)\na. RISAT-2BR2 | 1. Meteorological\nb. Megha-Tropiques | 2. Earth observation\nc. AstroSat | 3. Solar coronal observation\nd. Aditya-L1 | 4. Study high-energy processes in binary star systems",
+      "options": {
+        "A": "a-2, b-1, c-4, d-3",
+        "B": "a-1, b-2, c-3, d-4",
+        "C": "a-4, b-3, c-2, d-1",
+        "D": "a-3, b-4, c-1, d-2"
+      },
+      "answer": "A",
+      "recall_solution": "RISAT-2BR2 is a radar imaging Earth observation satellite; Megha-Tropiques (ISRO-CNES joint mission) is meteorological; AstroSat is India's first multi-wavelength space observatory for studying high-energy binary star systems; Aditya-L1 is a solar observatory positioned at the Sun-Earth L1 Lagrange point."
+    },
+    {
+      "id": 23,
+      "part": "D",
+      "section": "Science & Technology",
+      "cluster": "science_tech",
+      "difficulty": "Medium",
+      "region": "India",
+      "source": "2025 Q92",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 60,
+      "question": "Consider the following statements about LPG (Liquefied Petroleum Gas):\n1. It consists mainly of methane.\n2. Ethyl mercaptan is added to it for leak detection.\n3. It burns with a blue flame.",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "B",
+      "recall_solution": "LPG consists primarily of propane and butane (not methane, which is the main component of CNG/PNG). Because LPG is naturally odorless, ethyl mercaptan is added for leak detection, and complete combustion produces a clean blue flame."
+    },
+    {
+      "id": 24,
+      "part": "D",
+      "section": "Science & Technology",
+      "cluster": "science_tech",
+      "difficulty": "Hard",
+      "region": "India",
+      "source": "2024 Q54",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 90,
+      "question": "Consider the following statements regarding microRNA (miRNA):\ni. Particular messenger RNA (mRNA) molecules, which are smaller than their average size, are called microRNA (miRNA).\nii. miRNA are small, single-stranded, non-coding RNA molecules.\niii. miRNA molecules play a crucial role in gene regulation.\niv. People knew about miRNA since the early 1980s.",
+      "options": {
+        "A": "(i) and (ii) only",
+        "B": "(ii) and (iii) only",
+        "C": "(i) and (iv) only",
+        "D": "(ii) and (iv) only"
+      },
+      "answer": "B",
+      "recall_solution": "The 2024 Nobel Prize in Physiology or Medicine was awarded to Victor Ambros and Gary Ruvkun for discovering microRNA (miRNA) in 1993 (not early 1980s). miRNAs are small, single-stranded, non-coding RNA molecules (not mRNA) that play a fundamental role in post-transcriptional gene regulation."
+    },
+    {
+      "id": 25,
+      "part": "E",
+      "section": "Environment & Ecology",
+      "cluster": "environment_ecology",
+      "difficulty": "Easy",
+      "region": "India",
+      "source": "2024 Q75",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 45,
+      "question": "Bioremediation using fungi is known as",
+      "options": {
+        "A": "mycoremediation",
+        "B": "phycoremediation",
+        "C": "phytoremediation",
+        "D": "entomoremediation"
+      },
+      "answer": "A",
+      "recall_solution": "Mycoremediation uses fungi (mycelia) to degrade or sequester contaminants in soil/water. Compare with phycoremediation (algae), phytoremediation (plants), and entomoremediation (insects)."
+    },
+    {
+      "id": 26,
+      "part": "E",
+      "section": "Environment & Ecology",
+      "cluster": "environment_ecology",
+      "difficulty": "Easy",
+      "region": "India",
+      "source": "2024 Q78",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 45,
+      "question": "The 'Gadgil Committee Report' and 'Kasturirangan Committee Report' are related to",
+      "options": {
+        "A": "Ganga Action Plan",
+        "B": "Inter-linking of Indian rivers",
+        "C": "Protection of Western Ghats",
+        "D": "Planning of ecozones of India"
+      },
+      "answer": "C",
+      "recall_solution": "The Gadgil Committee (2011) recommended declaring the entire Western Ghats an Ecologically Sensitive Area (ESA), while the subsequent Kasturirangan Committee (2013) toned this down to ~37% of the Western Ghats area to balance conservation with local livelihoods."
+    },
+    {
+      "id": 27,
+      "part": "E",
+      "section": "Environment & Ecology",
+      "cluster": "environment_ecology",
+      "difficulty": "Medium",
+      "region": "Assam",
+      "source": "2025 Q45",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 75,
+      "question": "Match the following wildlife sanctuaries/sites of Assam (List-I) with their corresponding features (List-II):\nList-I (Site) | List-II (Key Feature)\na. Pobitora | 1. Golden langur\nb. Hollongapar | 2. High rhino density\nc. Deepor Beel | 3. Ramsar Site\nd. Chakrashila | 4. Gibbon habitat",
+      "options": {
+        "A": "a-3, b-1, c-2, d-4",
+        "B": "a-2, b-1, c-3, d-4",
+        "C": "a-2, b-4, c-3, d-1",
+        "D": "a-1, b-2, c-3, d-4"
+      },
+      "answer": "C",
+      "recall_solution": "Pobitora WLS (Morigaon) holds the world's highest density of greater one-horned rhinos; Hollongapar Gibbon WLS (Jorhat) is India's only sanctuary named after a gibbon (Hoolock gibbon); Deepor Beel (Kamrup) is Assam's designated Ramsar Wetland Site; Chakrashila WLS (Kokrajhar/Dhubri) is famous for the endemic Golden Langur."
+    },
+    {
+      "id": 28,
+      "part": "E",
+      "section": "Environment & Ecology",
+      "cluster": "environment_ecology",
+      "difficulty": "Medium",
+      "region": "Assam",
+      "source": "2024 Q72",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 60,
+      "question": "Consider the following National Parks of Assam and arrange them in ascending order with respect to the year of declaration as a National Park:\ni. Raimona National Park\nii. Manas National Park\niii. Dibru-Saikhowa National Park\niv. Nameri National Park",
+      "options": {
+        "A": "(i)-(ii)-(iii)-(iv)",
+        "B": "(ii)-(iv)-(iii)-(i)",
+        "C": "(iii)-(i)-(iv)-(ii)",
+        "D": "(ii)-(i)-(iv)-(iii)"
+      },
+      "answer": "B",
+      "recall_solution": "Declaration years as National Parks in Assam: Manas (1990) → Nameri (1998) → Dibru-Saikhowa (1999) → Raimona (2021, 6th National Park of Assam, followed by Dehing Patkai as the 7th)."
+    },
+    {
+      "id": 29,
+      "part": "E",
+      "section": "Environment & Ecology",
+      "cluster": "environment_ecology",
+      "difficulty": "Hard",
+      "region": "Assam",
+      "source": "2025 Q86",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 90,
+      "question": "Match the following species (List-I) with their correct IUCN conservation status (List-II):\nList-I (Species) | List-II (IUCN Status)\na. One-horned rhinoceros (Rhinoceros unicornis) | 1. Endangered\nb. White-winged duck (Asarcornis scutulata) | 2. Least concern\nc. Golden langur (Trachypithecus geei) | 3. Critically endangered\nd. Rhesus macaque (Macaca mulatta) | 4. Vulnerable",
+      "options": {
+        "A": "a-1, b-4, c-2, d-3",
+        "B": "a-2, b-1, c-3, d-4",
+        "C": "a-4, b-3, c-1, d-2",
+        "D": "a-3, b-1, c-4, d-2"
+      },
+      "answer": "C",
+      "recall_solution": "IUCN Red List status: One-horned rhinoceros = Vulnerable (4); White-winged duck (State Bird of Assam, Deo Hanh) = Critically Endangered (3, updated from Endangered); Golden langur = Endangered (1); Rhesus macaque = Least Concern (2)."
+    },
+    {
+      "id": 30,
+      "part": "F",
+      "section": "Current & Contemporary Affairs",
+      "cluster": "current_affairs",
+      "difficulty": "Easy",
+      "region": "Assam",
+      "source": "2024 Q1",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 45,
+      "question": "On November 21, 2024, the Assam Government officially renamed Karimganj district as 'Sribhumi', inspired by Rabindranath Tagore's description. The word 'Sribhumi' refers to",
+      "options": {
+        "A": "the land of Maa Lakshmi",
+        "B": "the land of Maa Durga",
+        "C": "the land of Maa Kamakhya",
+        "D": "the land of Maa Saraswati"
+      },
+      "answer": "A",
+      "recall_solution": "On November 21, 2024, the Assam Government renamed Karimganj district as Sribhumi, honoring Rabindranath Tagore's century-old poetic description of the region as the 'land of Maa Lakshmi' (prosperity and abundance)."
+    },
+    {
+      "id": 31,
+      "part": "F",
+      "section": "Current & Contemporary Affairs",
+      "cluster": "current_affairs",
+      "difficulty": "Medium",
+      "region": "India",
+      "source": "2023 Q61",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 60,
+      "question": "The operation to evacuate Indian citizens from Israel during the 2023 Israel-Hamas war was named",
+      "options": {
+        "A": "Operation Rahat",
+        "B": "Operation Ajay",
+        "C": "Operation Devi Shakti",
+        "D": "Operation Kaveri"
+      },
+      "answer": "B",
+      "recall_solution": "Launched in October 2023, Operation Ajay facilitated the safe return of Indian nationals wishing to return from Israel amid the Israel-Hamas conflict. Recall other recent evacuations: Operation Kaveri (Sudan, 2023), Operation Ganga (Ukraine, 2022), Operation Devi Shakti (Afghanistan, 2021)."
+    },
+    {
+      "id": 32,
+      "part": "F",
+      "section": "Current & Contemporary Affairs",
+      "cluster": "current_affairs",
+      "difficulty": "Medium",
+      "region": "Assam",
+      "source": "2025 Q100",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 60,
+      "question": "Which of the following statements are best related to LACHIT-1?\n1. It is an AI-based drone interceptor.\n2. It was a satellite launched aboard the PSLV-C62 mission.\n3. It was a student-developed experimental satellite built in Assam.\n4. It is a supercomputer installed at IIT Guwahati.",
+      "options": {
+        "A": "1 and 2",
+        "B": "1 and 3",
+        "C": "2 and 3",
+        "D": "3 and 4"
+      },
+      "answer": "C",
+      "recall_solution": "LACHIT-1 is a student-developed experimental CubeSat/satellite built in Assam (named after the legendary Ahom general Lachit Borphukan), launched aboard ISRO's PSLV-C62 mission."
+    },
+    {
+      "id": 33,
+      "part": "F",
+      "section": "Current & Contemporary Affairs",
+      "cluster": "current_affairs",
+      "difficulty": "Medium",
+      "region": "India",
+      "source": "2024 Q87",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 60,
+      "question": "What is the time period of the 16th Finance Commission of India, which is chaired by Dr. Arvind Panagariya?",
+      "options": {
+        "A": "1st April, 2025 to 31st March, 2030",
+        "B": "1st April, 2026 to 31st March, 2031",
+        "C": "1st January, 2025 to 31st December, 2030",
+        "D": "1st January, 2026 to 31st December, 2031"
+      },
+      "answer": "B",
+      "recall_solution": "Constituted under Article 280 of the Constitution and chaired by Dr. Arvind Panagariya, the 16th Finance Commission makes recommendations on vertical and horizontal tax devolution for the five-year award period from 1st April, 2026 to 31st March, 2031."
+    },
+    {
+      "id": 34,
+      "part": "F",
+      "section": "Current & Contemporary Affairs",
+      "cluster": "current_affairs",
+      "difficulty": "Hard",
+      "region": "India",
+      "source": "2025 Q15",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 90,
+      "question": "During the 17th BRICS Summit held in Rio de Janeiro, Brazil in 2025, Prime Minister Narendra Modi made certain suggestions. Which of the following are correct?\n1. Making the supply chain of critical minerals secure and resilient.\n2. Promoting responsible use of AI.\n3. Establishing a unified BRICS military force for regional security.\n4. Setting up a science and research repository.",
+      "options": {
+        "A": "1, 2 and 3",
+        "B": "1, 3 and 4",
+        "C": "1, 2 and 4",
+        "D": "2, 3 and 4"
+      },
+      "answer": "C",
+      "recall_solution": "At the 17th BRICS Summit in Rio de Janeiro (2025), India proposed securing resilient critical mineral supply chains, promoting responsible AI, and establishing a science and research repository. BRICS does not propose a unified military force."
+    },
+    {
+      "id": 35,
+      "part": "F",
+      "section": "Current & Contemporary Affairs",
+      "cluster": "current_affairs",
+      "difficulty": "Hard",
+      "region": "Assam",
+      "source": "2025 Q1",
+      "marks": 2,
+      "negative_marks": 0.5,
+      "ideal_time_sec": 90,
+      "question": "Assamese language was recognized as a Classical Language in 2024. In this respect, consider the following statements:\n1. The recognition came from the Central Institute of Indian Languages (CIIL), Mysuru.\n2. The recognition enables the establishment of a Central University for Assamese Language.\n3. The recognition facilitates the establishment of an Advanced Centre for Classical Assamese Language.\n4. As a result of the recognition, Asam Sahitya Sabha will receive direct financial grants from the Government of India.",
+      "options": {
+        "A": "1 only",
+        "B": "2 and 3",
+        "C": "3 only",
+        "D": "1 and 4"
+      },
+      "answer": "C",
+      "recall_solution": "In October 2024, the Union Cabinet accorded Classical Language status to Assamese (along with Marathi, Pali, Prakrit, and Bengali). Benefits conferred by the Ministry of Education (not CIIL directly) include setting up a Centre of Excellence / Advanced Centre for Classical Assamese Language, international awards, and UGC professional chairs. It does not automatically mandate a new Central University or direct grants to Asam Sahitya Sabha."
+    }
+  ]
+}

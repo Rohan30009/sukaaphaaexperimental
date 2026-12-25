@@ -1,0 +1,1017 @@
+{
+  "test_id": "DIAG-ADRE-2026-12",
+  "title": "ADRE Pattern Sectional Mock Test (December 2026 Edition)",
+  "duration_minutes": 40,
+  "total_questions": 55,
+  "total_marks": 57,
+  "passages": {
+    "RC-01": "Economists long assumed that the primary barrier to long-distance trade in medieval Europe was high transportation cost. Yet historical ledgers from Genoese and Maghribi merchants reveal a more stubborn obstacle: the risk of opportunistic default by distant agents who could vanish with a shipment's proceeds. Formal courts lacked cross-border jurisdiction, making written contracts largely unenforceable. The Maghribi traders solved this not by abandoning credit, but by forming a tight-knit coalition that shared information about every member's conduct. An agent who cheated one merchant was instantaneously blacklisted by all. Ironically, while this informal network slashed transaction costs and enabled rapid expansion within the coalition, it also proved insular: by refusing to trade with outsiders whose reputations could not be verified, the coalition ultimately forfeited broader market integration once impersonal, state-backed legal institutions matured."
+  },
+  "parts": [
+    {
+      "id": "I",
+      "name": "Assam GK & 2026 Current Affairs",
+      "ideal_time_sec": 25
+    },
+    {
+      "id": "II",
+      "name": "National & World Current Affairs 2026",
+      "ideal_time_sec": 30
+    },
+    {
+      "id": "III",
+      "name": "Indian History & Polity",
+      "ideal_time_sec": 35
+    },
+    {
+      "id": "IV",
+      "name": "Quantitative Aptitude",
+      "ideal_time_sec": 75
+    },
+    {
+      "id": "V",
+      "name": "Logical Reasoning",
+      "ideal_time_sec": 40
+    },
+    {
+      "id": "VI",
+      "name": "English Grammar & RC",
+      "ideal_time_sec": 70
+    }
+  ],
+  "cluster_labels": {
+    "assam_budget_2026": "Assam Budget 2026–27 Initiatives",
+    "assam_policy_infra": "Assam Policy & Infrastructure",
+    "assam_awards_gi": "Assam Awards & GI Tags",
+    "ca_governance_ne": "Governance & North-East Affairs",
+    "ca_environment_treaties": "Environment Treaties & Green Cess",
+    "ca_economy_defense": "Economy, Defense & Global Indices",
+    "polity_constitution": "Indian Polity & Constitution",
+    "history_ancient_modern": "Indian History (Ancient & Modern)",
+    "quant_core_easy": "Quant Core (Ratio, SI, Indices, Prob, Mensuration)",
+    "quant_commercial_med": "Quant Commercial (CI, Markup/Discount, Boats)",
+    "quant_number_sys_hard": "Quant Number System (Remainder & HCF/LCM)",
+    "reasoning_patterns": "Logical Reasoning Patterns",
+    "english_grammar": "English Grammar Basics",
+    "rc_inference_2m": "2-Mark RC Inference (Paradox & Weakener)"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "part": "I",
+      "cluster": "assam_budget_2026",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 25,
+      "question": "Which flagship initiative announced in the Assam Budget 2026-27 is specifically designed to position Assam as a global hub for Golden Muga Silk?",
+      "options": {
+        "A": "Mission Senehjori",
+        "B": "Mission Basundhara 4.0",
+        "C": "Asom Mala 4.0",
+        "D": "Gaja Mitra 2.0"
+      },
+      "answer": "A",
+      "recall_solution": "Mission Senehjori: Announced in the Assam Budget 2026-27 (presented July 2026), Mission Senehjori targets transforming Assam into a global hub for Golden Muga Silk—an endemic silk variety carrying a Geographical Indication (GI) tag.",
+      "region": "Assam / Northeast"
+    },
+    {
+      "id": 2,
+      "part": "I",
+      "cluster": "assam_policy_infra",
+      "difficulty": "medium",
+      "marks": 1,
+      "ideal_time_sec": 25,
+      "question": "In December 2026, the Assam Cabinet approved the Flood-Prone Plains Zoning Bill, 2026. What is its core policy approach?",
+      "options": {
+        "A": "Complete ban on agriculture in flood plains",
+        "B": "Equal emphasis on modern flood planning and traditional flood-resilient practices",
+        "C": "Privatization of Brahmaputra embankments",
+        "D": "Mandatory relocation of all riverbank villages"
+      },
+      "answer": "B",
+      "recall_solution": "Flood-Prone Plains Zoning Bill, 2026: Approved by the Assam Cabinet in December 2026, this legislation balances modern floodplain zoning/engineering with Assam's traditional flood-resilient living practices rather than imposing blanket bans or mass relocation.",
+      "region": "Assam / Northeast"
+    },
+    {
+      "id": 3,
+      "part": "I",
+      "cluster": "assam_budget_2026",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 25,
+      "question": "What is the name of India's first state-owned Earth Observation Satellite System announced in the Assam Budget 2026-27?",
+      "options": {
+        "A": "BrahmaputraSAT",
+        "B": "PragjyotishSAT",
+        "C": "AssamSAT",
+        "D": "KazirangaSAT"
+      },
+      "answer": "C",
+      "recall_solution": "AssamSAT: Announced in the 2026-27 state budget as India's first state-owned Earth Observation Satellite System to supply localized remote-sensing data for flood forecasting, agriculture, and disaster management.",
+      "region": "Assam / Northeast"
+    },
+    {
+      "id": 4,
+      "part": "I",
+      "cluster": "assam_awards_gi",
+      "difficulty": "medium",
+      "marks": 1,
+      "ideal_time_sec": 25,
+      "question": "As notified under the Assam Literary Award and Pension Rules, 1974 in December 2026, 27 writers were selected for the 2026-27 awards. Which language group received 3 awardees?",
+      "options": {
+        "A": "Assamese",
+        "B": "Bodo",
+        "C": "Bengali",
+        "D": "Dimasa"
+      },
+      "answer": "B",
+      "recall_solution": "Bodo (3 awardees): Under the Assam Literary Award and Pension Rules, 1974 (December 2026 notification), 27 writers were selected: Assamese (22), Bodo (3), Bengali (1), and Dimasa (1). Recipients receive a ₹50,000 one-time grant and ₹8,000/month pension.",
+      "region": "Assam / Northeast"
+    },
+    {
+      "id": 5,
+      "part": "I",
+      "cluster": "assam_budget_2026",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 25,
+      "question": "The proposed Brahmaputra underwater tunnel highlighted in the Assam Budget 2026-27 will connect which two places?",
+      "options": {
+        "A": "Jorhat and Majuli",
+        "B": "Gohpur and Numaligarh",
+        "C": "Tezpur and Silghat",
+        "D": "Dhubri and Phulbari"
+      },
+      "answer": "B",
+      "recall_solution": "Gohpur and Numaligarh: The proposed Brahmaputra underwater rail-cum-road tunnel highlighted in the 2026-27 budget connects Gohpur (North Bank) and Numaligarh (South Bank), improving strategic connectivity across central and upper Assam.",
+      "region": "Assam / Northeast"
+    },
+    {
+      "id": 6,
+      "part": "I",
+      "cluster": "assam_awards_gi",
+      "difficulty": "medium",
+      "marks": 1,
+      "ideal_time_sec": 25,
+      "question": "Four traditional Assam products received GI recognition in June 2026, taking NABARD-supported GI tags in the state to 12. Which of the following was NOT among those four additions?",
+      "options": {
+        "A": "Assam Bihu Pepa",
+        "B": "Assam Bamboo Crafts (Bah Silpa)",
+        "C": "Deori Handloom Products",
+        "D": "Majuli Mukha (Mask)"
+      },
+      "answer": "D",
+      "recall_solution": "Majuli Mukha (Mask): In June 2026, four traditional Assam items received GI recognition—Assam Bihu Pepa, Assam Bamboo Crafts (Bah Silpa), Deori Handloom Products, and others—taking NABARD-supported GI tags to 12. Majuli Mukha received its GI tag earlier in 2024.",
+      "region": "Assam / Northeast"
+    },
+    {
+      "id": 7,
+      "part": "I",
+      "cluster": "assam_policy_infra",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 25,
+      "question": "Which 120 MW hydroelectric project in Assam entered trial commissioning in 2026 to advance the state toward power surplus?",
+      "options": {
+        "A": "Lower Kopili Hydroelectric Project",
+        "B": "Lower Subansiri Hydroelectric Project",
+        "C": "Karbi Langpi Hydroelectric Project",
+        "D": "Myntdu-Leshka Hydroelectric Project"
+      },
+      "answer": "A",
+      "recall_solution": "Lower Kopili Hydroelectric Project: A 120 MW hydroelectric project on the Kopili River that entered trial commissioning in 2026 to strengthen Assam's baseload renewable generation and move the state toward power surplus.",
+      "region": "Assam / Northeast"
+    },
+    {
+      "id": 8,
+      "part": "I",
+      "cluster": "assam_budget_2026",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 25,
+      "question": "As per the Assam Budget 2026-27, the exemption threshold for Agricultural Income Tax was raised from ₹2.5 lakh to what limit?",
+      "options": {
+        "A": "₹5 lakh",
+        "B": "₹7.5 lakh",
+        "C": "₹10 lakh",
+        "D": "₹12 lakh"
+      },
+      "answer": "C",
+      "recall_solution": "₹10 lakh: To provide tax relief to small and medium tea growers and agricultural producers, the Assam Budget 2026-27 raised the Agricultural Income Tax exemption limit fourfold from ₹2.5 lakh to ₹10 lakh.",
+      "region": "Assam / Northeast"
+    },
+    {
+      "id": 9,
+      "part": "I",
+      "cluster": "assam_policy_infra",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 25,
+      "question": "Under a PIB Guwahati release in August 2026, the Guwahati-Tezpur Corridor features five major bypasses spanning 58.7 km. Which town is NOT bypassed by it?",
+      "options": {
+        "A": "Baihata Chariali",
+        "B": "Sipajhar",
+        "C": "Dekiajuli",
+        "D": "Nagaon"
+      },
+      "answer": "D",
+      "recall_solution": "Nagaon: As per the August 2026 PIB Guwahati release, the Guwahati-Tezpur Corridor (North Bank) features five bypasses spanning 58.7 km, bypassing towns like Baihata Chariali, Sipajhar, and Dekiajuli. Nagaon lies on the South Bank.",
+      "region": "Assam / Northeast"
+    },
+    {
+      "id": 10,
+      "part": "I",
+      "cluster": "assam_awards_gi",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 25,
+      "question": "Who was honoured with the Assam Baibhav—Assam's highest civilian award—for the year 2025?",
+      "options": {
+        "A": "Ranjan Gogoi",
+        "B": "Lt. Gen. (Retd.) Rana Pratap Kalita",
+        "C": "Dr. Harsha Bhattacharjee",
+        "D": "Dr. Tapan Saikia"
+      },
+      "answer": "C",
+      "recall_solution": "Dr. Harsha Bhattacharjee: The Assam Baibhav is Assam's highest civilian honour. Recent sequence: 2021 Ratan Tata, 2022 Dr. Tapan Saikia, 2023 Ranjan Gogoi, 2024 Lt. Gen. (Retd.) Rana Pratap Kalita, and 2025 Dr. Harsha Bhattacharjee.",
+      "region": "Assam / Northeast"
+    },
+    {
+      "id": 11,
+      "part": "II",
+      "cluster": "ca_governance_ne",
+      "difficulty": "medium",
+      "marks": 1,
+      "ideal_time_sec": 30,
+      "question": "In December 2026, the Ministry of Rural Development's national symposium on NAKSHA focused on scaling digital governance across which domain?",
+      "options": {
+        "A": "Rural panchayat property taxes",
+        "B": "Urban land governance across 1,000 Urban Local Bodies (ULBs)",
+        "C": "Coastal fisheries licensing",
+        "D": "Forest boundary fencing"
+      },
+      "answer": "B",
+      "recall_solution": "Urban land governance across 1,000 ULBs: In December 2026, the Ministry of Rural Development's national symposium on NAKSHA (NAtional geospatial Knowledge-based land Survey of urban HAbitations) focused on modernizing digital urban land records across 1,000 Urban Local Bodies (ULBs).",
+      "region": "India"
+    },
+    {
+      "id": 12,
+      "part": "II",
+      "cluster": "ca_environment_treaties",
+      "difficulty": "hard",
+      "marks": 1,
+      "ideal_time_sec": 30,
+      "question": "Under the Access and Benefit-Sharing (ABS) mechanism, India's National Biodiversity Authority (NBA) disbursed ₹13.97 crore in December 2026. This mechanism is anchored in which international treaty?",
+      "options": {
+        "A": "Montreal Protocol",
+        "B": "Nagoya Protocol",
+        "C": "Basel Convention",
+        "D": "Stockholm Convention"
+      },
+      "answer": "B",
+      "recall_solution": "Nagoya Protocol: The Access and Benefit-Sharing (ABS) framework under India's National Biodiversity Authority (NBA) implements the Nagoya Protocol (a supplementary agreement to the Convention on Biological Diversity) ensuring fair sharing of benefits arising from genetic resources.",
+      "region": "International"
+    },
+    {
+      "id": 13,
+      "part": "II",
+      "cluster": "ca_economy_defense",
+      "difficulty": "medium",
+      "marks": 1,
+      "ideal_time_sec": 30,
+      "question": "Which indigenous basic trainer aircraft was highlighted in December 2026 Indian Air Force induction updates?",
+      "options": {
+        "A": "HTT-40 (Ankur)",
+        "B": "HJT-16 Kiran",
+        "C": "Tejas Mk-2",
+        "D": "LCH Prachand"
+      },
+      "answer": "A",
+      "recall_solution": "HTT-40 (Ankur): Developed indigenously by Hindustan Aeronautics Limited (HAL), the HTT-40 turboprop aircraft serves as the Indian Air Force's basic trainer aircraft under Atmanirbhar Bharat defence induction updates.",
+      "region": "India"
+    },
+    {
+      "id": 14,
+      "part": "II",
+      "cluster": "ca_governance_ne",
+      "difficulty": "hard",
+      "marks": 1,
+      "ideal_time_sec": 30,
+      "question": "In October 2026, the Capacity Building Commission conducted the Second Regional Workshop for North-Eastern States in Guwahati under which initiative?",
+      "options": {
+        "A": "Pragati NE",
+        "B": "Sadhana Śrinkhla (Series) 2026",
+        "C": "Vikash Setu",
+        "D": "Mission Karmayogi Rural"
+      },
+      "answer": "B",
+      "recall_solution": "Sadhana Śrinkhla (Series) 2026: In October 2026, the Capacity Building Commission (under Mission Karmayogi) organized the Second Regional Workshop for North-Eastern States in Guwahati under Sādhana Śrinkhla 2026 to strengthen state civil service training.",
+      "region": "India"
+    },
+    {
+      "id": 15,
+      "part": "II",
+      "cluster": "ca_governance_ne",
+      "difficulty": "medium",
+      "marks": 1,
+      "ideal_time_sec": 30,
+      "question": "Which cross-border economic initiative between Assam and Bhutan is supported under Act East Policy Affairs in 2026?",
+      "options": {
+        "A": "Guwahati-Thimphu Rail Link",
+        "B": "Assam-Gelephu Mindfulness City SEZ Cooperation",
+        "C": "Kokrajhar-Phuentsholing Dry Port",
+        "D": "Baksa-Samdrup Tech Corridor"
+      },
+      "answer": "B",
+      "recall_solution": "Assam-Gelephu Mindfulness City SEZ Cooperation: Under Act East Policy Affairs, Assam collaborates closely with Bhutan on cross-border infrastructure and trade links tied to Bhutan's planned Gelephu Mindfulness City Special Administrative Region across from Kokrajhar/Bongaigaon.",
+      "region": "Assam / Northeast"
+    },
+    {
+      "id": 16,
+      "part": "II",
+      "cluster": "ca_environment_treaties",
+      "difficulty": "medium",
+      "marks": 1,
+      "ideal_time_sec": 30,
+      "question": "In 2026, the Green Cess introduced in Assam's state fiscal framework applies to which set of activities?",
+      "options": {
+        "A": "Private petrol cars only",
+        "B": "Stone crushers, brick kilns, and commercial groundwater extraction",
+        "C": "Organic tea plantations",
+        "D": "Solar rooftop installations"
+      },
+      "answer": "B",
+      "recall_solution": "Stone crushers, brick kilns, and commercial groundwater extraction: The Green Cess follows the 'polluter pays' principle, taxing high-impact local extraction and particulate-emitting industries to fund environmental restoration.",
+      "region": "Assam / Northeast"
+    },
+    {
+      "id": 17,
+      "part": "II",
+      "cluster": "ca_economy_defense",
+      "difficulty": "hard",
+      "marks": 1,
+      "ideal_time_sec": 30,
+      "question": "India's Monetary Policy Committee (MPC), which periodically reviews the repo rate, is constituted under which section of the Reserve Bank of India Act, 1934?",
+      "options": {
+        "A": "Section 17",
+        "B": "Section 42",
+        "C": "Section 45ZB",
+        "D": "Section 49"
+      },
+      "answer": "C",
+      "recall_solution": "Section 45ZB, RBI Act, 1934: Inserted via the Finance Act 2016, Section 45ZB establishes the 6-member Monetary Policy Committee (3 RBI officials including the Governor as Chairperson with a casting vote, plus 3 central government nominees).",
+      "region": "India"
+    },
+    {
+      "id": 18,
+      "part": "II",
+      "cluster": "ca_governance_ne",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 30,
+      "question": "The term \"Ashtalakshmi\" used by India's Ministry of Development of North Eastern Region (DONER) refers to:",
+      "options": {
+        "A": "Eight coastal states",
+        "B": "Eight North-Eastern states of India",
+        "C": "Eight major tributaries of the Ganga",
+        "D": "Eight classical dance forms"
+      },
+      "answer": "B",
+      "recall_solution": "Eight North-Eastern states of India: The Ministry of DoNER uses Ashtalakshmi to refer collectively to Assam, Arunachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, and Tripura.",
+      "region": "Assam / Northeast"
+    },
+    {
+      "id": 19,
+      "part": "II",
+      "cluster": "ca_environment_treaties",
+      "difficulty": "medium",
+      "marks": 1,
+      "ideal_time_sec": 30,
+      "question": "The Global Biodiversity Framework (GBF), frequently referenced alongside India's ABS disbursements, targets conserving what percentage of the planet's land and oceans by 2030 (\"30×30\" target)?",
+      "options": {
+        "A": "20%",
+        "B": "25%",
+        "C": "30%",
+        "D": "40%"
+      },
+      "answer": "C",
+      "recall_solution": "30%: The Kunming-Montreal Global Biodiversity Framework (GBF) sets the '30×30' target: effectively conserving and managing at least 30% of the world's terrestrial, inland water, coastal, and marine areas by 2030.",
+      "region": "International"
+    },
+    {
+      "id": 20,
+      "part": "II",
+      "cluster": "ca_economy_defense",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 30,
+      "question": "Which international organization releases the Human Development Index (HDI) annually to track global progress in health, education, and income?",
+      "options": {
+        "A": "World Bank",
+        "B": "IMF",
+        "C": "UNDP",
+        "D": "UNESCO"
+      },
+      "answer": "C",
+      "recall_solution": "UNDP: The United Nations Development Programme (UNDP) publishes the annual Human Development Report containing the HDI, measuring three core dimensions: long & healthy life, knowledge (education), and decent standard of living (GNI per capita).",
+      "region": "International"
+    },
+    {
+      "id": 21,
+      "part": "III",
+      "cluster": "polity_constitution",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 35,
+      "question": "Which Constitutional Amendment Act lowered the voting age in India from 21 years to 18 years?",
+      "options": {
+        "A": "42nd Amendment",
+        "B": "44th Amendment",
+        "C": "61st Amendment",
+        "D": "73rd Amendment"
+      },
+      "answer": "C",
+      "recall_solution": "61st Constitutional Amendment Act (1988): Came into force in 1989 and amended Article 326 to lower the minimum voting age for Lok Sabha and State Assembly elections from 21 years to 18 years."
+    },
+    {
+      "id": 22,
+      "part": "III",
+      "cluster": "polity_constitution",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 35,
+      "question": "Which Schedule of the Indian Constitution provides for the administration of Tribal Areas in Assam, Meghalaya, Tripura, and Mizoram?",
+      "options": {
+        "A": "Fifth Schedule",
+        "B": "Sixth Schedule",
+        "C": "Seventh Schedule",
+        "D": "Eighth Schedule"
+      },
+      "answer": "B",
+      "recall_solution": "Sixth Schedule: Under Articles 244(2) and 275(1), the Sixth Schedule provides for Autonomous District Councils (ADCs) to administer Tribal Areas in Assam, Meghalaya, Tripura, and Mizoram (AMTM)."
+    },
+    {
+      "id": 23,
+      "part": "III",
+      "cluster": "polity_constitution",
+      "difficulty": "medium",
+      "marks": 1,
+      "ideal_time_sec": 35,
+      "question": "Which writ is issued by a higher court to a lower court or tribunal to prohibit it from exceeding its lawful jurisdiction?",
+      "options": {
+        "A": "Mandamus",
+        "B": "Prohibition",
+        "C": "Quo Warranto",
+        "D": "Habeas Corpus"
+      },
+      "answer": "B",
+      "recall_solution": "Prohibition: Literally meaning 'to forbid,' a writ of Prohibition is issued by a higher court to a lower court or quasi-judicial tribunal to stop it from exceeding its jurisdiction during pending proceedings."
+    },
+    {
+      "id": 24,
+      "part": "III",
+      "cluster": "polity_constitution",
+      "difficulty": "medium",
+      "marks": 1,
+      "ideal_time_sec": 35,
+      "question": "Article 142 of the Indian Constitution grants the Supreme Court extraordinary power to pass any decree or order necessary to do:",
+      "options": {
+        "A": "Judicial review of state budgets",
+        "B": "Complete justice",
+        "C": "Advisory opinions to Parliament",
+        "D": "Impeachment trials"
+      },
+      "answer": "B",
+      "recall_solution": "Complete justice: Article 142 empowers the Supreme Court of India, in the exercise of its jurisdiction, to pass any decree or make any order necessary for doing 'complete justice' in any cause or matter pending before it."
+    },
+    {
+      "id": 25,
+      "part": "III",
+      "cluster": "polity_constitution",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 35,
+      "question": "From which country's constitution did India borrow the Directive Principles of State Policy (DPSP)?",
+      "options": {
+        "A": "Canada",
+        "B": "Ireland",
+        "C": "Australia",
+        "D": "United States"
+      },
+      "answer": "B",
+      "recall_solution": "Ireland: Part IV of the Indian Constitution (Articles 36-51), covering the Directive Principles of State Policy (DPSP), was inspired by the Irish Constitution of 1937."
+    },
+    {
+      "id": 26,
+      "part": "III",
+      "cluster": "history_ancient_modern",
+      "difficulty": "medium",
+      "marks": 1,
+      "ideal_time_sec": 35,
+      "question": "The famous Aihole Inscription, composed by the poet Ravikirti, chronicles the achievements of which Chalukya ruler?",
+      "options": {
+        "A": "Samudragupta",
+        "B": "Pulakeshin II",
+        "C": "Harshavardhana",
+        "D": "Rudradaman I"
+      },
+      "answer": "B",
+      "recall_solution": "Pulakeshin II: Composed in Sanskrit by the Jain poet Ravikirti at Aihole (Karnataka), this eulogy (prashasti) records the victories of the Badami Chalukya ruler Pulakeshin II, notably his defeat of Harshavardhana on the Narmada River."
+    },
+    {
+      "id": 27,
+      "part": "III",
+      "cluster": "history_ancient_modern",
+      "difficulty": "medium",
+      "marks": 1,
+      "ideal_time_sec": 35,
+      "question": "The Fourth Buddhist Council was convened at Kundalvana (Kashmir) under the patronage of which ruler?",
+      "options": {
+        "A": "Ashoka",
+        "B": "Kalashoka",
+        "C": "Kanishka",
+        "D": "Ajatashatru"
+      },
+      "answer": "C",
+      "recall_solution": "Kanishka: The Fourth Buddhist Council (c. 1st century CE) was held at Kundalvana in Kashmir under the Kushan Emperor Kanishka, presided over by Vasumitra. It marked the formal split into Hinayana and Mahayana Buddhism."
+    },
+    {
+      "id": 28,
+      "part": "III",
+      "cluster": "history_ancient_modern",
+      "difficulty": "medium",
+      "marks": 1,
+      "ideal_time_sec": 35,
+      "question": "The Ilbert Bill Controversy (1883) during Lord Ripon's tenure revolved around allowing:",
+      "options": {
+        "A": "Indian judges to try European British subjects",
+        "B": "Vernacular newspapers to publish without licence",
+        "C": "Reduction of ICS exam age",
+        "D": "Abolition of salt duty"
+      },
+      "answer": "A",
+      "recall_solution": "Indian judges to try European British subjects: Introduced in 1883 under Viceroy Lord Ripon, the Ilbert Bill sought to remove racial judicial disqualification by empowering senior Indian magistrates/sessions judges to try European British subjects in district courts."
+    },
+    {
+      "id": 29,
+      "part": "III",
+      "cluster": "history_ancient_modern",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 35,
+      "question": "Who founded the Satyashodhak Samaj in 1873 in Maharashtra?",
+      "options": {
+        "A": "Dayananda Saraswati",
+        "B": "Jyotirao Phule",
+        "C": "Gopal Krishna Gokhale",
+        "D": "M. G. Ranade"
+      },
+      "answer": "B",
+      "recall_solution": "Jyotirao Phule: Founded in Pune in 1873, the Satyashodhak Samaj (Truth-Seekers' Society) championed education and social equality for lower castes and women, challenging Brahminical hierarchy."
+    },
+    {
+      "id": 30,
+      "part": "III",
+      "cluster": "history_ancient_modern",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 35,
+      "question": "The Treaty of Yandabo (1826) brought the First Anglo-Burmese War to an end and was signed between the British East India Company and:",
+      "options": {
+        "A": "Mughal Empire",
+        "B": "Konbaung Dynasty (Burma)",
+        "C": "Maratha Confederacy",
+        "D": "Ahom Kingdom"
+      },
+      "answer": "B",
+      "recall_solution": "Konbaung Dynasty (Burma): Signed on 24 February 1826 after the First Anglo-Burmese War, the Treaty of Yandabo forced Burma to cede Assam, Manipur, Arakan, and Tenasserim, ending Burmese rule and initiating British administration in Assam."
+    },
+    {
+      "id": 31,
+      "part": "IV",
+      "cluster": "quant_core_easy",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 60,
+      "question": "[EASY] What is the ratio of 2 hours 30 minutes to 50 minutes?",
+      "options": {
+        "A": "3:1",
+        "B": "2:1",
+        "C": "5:2",
+        "D": "3:2"
+      },
+      "answer": "A",
+      "recall_solution": "Convert both quantities to minutes: 2 hours 30 minutes = (2 × 60) + 30 = 150 minutes. Ratio = 150 : 50 = 150 / 50 = 3:1."
+    },
+    {
+      "id": 32,
+      "part": "IV",
+      "cluster": "quant_core_easy",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 60,
+      "question": "[EASY] Simple interest on ₹4,000 for 3 years at R% per annum is ₹720. Find the value of R.",
+      "options": {
+        "A": "5%",
+        "B": "6%",
+        "C": "7.5%",
+        "D": "8%"
+      },
+      "answer": "B",
+      "recall_solution": "Formula: SI = (P × R × T) / 100. 720 = (4000 × R × 3) / 100 ⇒ 720 = 120R ⇒ R = 720 / 120 = 6%."
+    },
+    {
+      "id": 33,
+      "part": "IV",
+      "cluster": "quant_core_easy",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 50,
+      "question": "[EASY] If 3^(x+1) = 81, what is the value of x?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "B",
+      "recall_solution": "Express 81 as a power of 3: 81 = 3^4. So 3^(x+1) = 3^4 ⇒ x + 1 = 4 ⇒ x = 3."
+    },
+    {
+      "id": 34,
+      "part": "IV",
+      "cluster": "quant_core_easy",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 45,
+      "question": "[EASY] A bag contains 3 red balls and 5 blue balls. What is the probability of drawing a red ball at random?",
+      "options": {
+        "A": "3/5",
+        "B": "3/8",
+        "C": "5/8",
+        "D": "1/2"
+      },
+      "answer": "B",
+      "recall_solution": "Total balls = 3 red + 5 blue = 8. Probability of drawing a red ball = Favourable / Total = 3/8."
+    },
+    {
+      "id": 35,
+      "part": "IV",
+      "cluster": "quant_core_easy",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 60,
+      "question": "[EASY] If the diagonal of a square is 8√2 cm, what is its area?",
+      "options": {
+        "A": "32 cm²",
+        "B": "48 cm²",
+        "C": "64 cm²",
+        "D": "128 cm²"
+      },
+      "answer": "C",
+      "recall_solution": "Diagonal of a square = side × √2. Given: side × √2 = 8√2 ⇒ side = 8 cm. Area = side² = 8² = 64 cm²."
+    },
+    {
+      "id": 36,
+      "part": "IV",
+      "cluster": "quant_commercial_med",
+      "difficulty": "medium",
+      "marks": 1,
+      "ideal_time_sec": 85,
+      "question": "[MEDIUM] A sum of ₹10,000 is invested at 20% p.a. compounded half-yearly for 1 year. What is the compound interest earned?",
+      "options": {
+        "A": "₹2,000",
+        "B": "₹2,050",
+        "C": "₹2,100",
+        "D": "₹2,200"
+      },
+      "answer": "C",
+      "recall_solution": "Compounded half-yearly for 1 year ⇒ n = 2 half-years; rate per half-year r = 20% / 2 = 10%. Amount A = P(1 + r/100)^n = 10,000 × (1.1)² = 10,000 × 1.21 = ₹12,100. CI = A - P = 12,100 - 10,000 = ₹2,100."
+    },
+    {
+      "id": 37,
+      "part": "IV",
+      "cluster": "quant_commercial_med",
+      "difficulty": "medium",
+      "marks": 1,
+      "ideal_time_sec": 75,
+      "question": "[MEDIUM] A merchant marks his goods 40% above cost price and allows a 20% discount. What is his net profit percentage?",
+      "options": {
+        "A": "12%",
+        "B": "15%",
+        "C": "18%",
+        "D": "20%"
+      },
+      "answer": "A",
+      "recall_solution": "Assume Cost Price (CP) = ₹100. Marked Price (MP) = 100 + 40% of 100 = 140. Selling Price (SP) after 20% discount = 140 × 0.80 = ₹112. Net Profit = 112 - 100 = ₹12 ⇒ 12%."
+    },
+    {
+      "id": 38,
+      "part": "IV",
+      "cluster": "quant_commercial_med",
+      "difficulty": "medium",
+      "marks": 1,
+      "ideal_time_sec": 80,
+      "question": "[MEDIUM] A boat travels 24 km downstream in 2 hours and returns upstream in 3 hours. Find the speed of the stream.",
+      "options": {
+        "A": "1.5 km/h",
+        "B": "2 km/h",
+        "C": "3 km/h",
+        "D": "4 km/h"
+      },
+      "answer": "B",
+      "recall_solution": "Downstream speed (D) = 24 / 2 = 12 km/h. Upstream speed (U) = 24 / 3 = 8 km/h. Speed of stream = (D - U) / 2 = (12 - 8) / 2 = 4 / 2 = 2 km/h."
+    },
+    {
+      "id": 39,
+      "part": "IV",
+      "cluster": "quant_number_sys_hard",
+      "difficulty": "hard",
+      "marks": 1,
+      "ideal_time_sec": 95,
+      "question": "[HARD] Find the non-negative remainder when -215 is divided by 11.",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "B",
+      "recall_solution": "By Euclid's division lemma: a = bq + r, where 0 ≤ r < b. Divide -215 by 11: 11 × (-19) = -209 (still above -215), so take next lower multiple: 11 × (-20) = -220. Thus, -215 = 11 × (-20) + 5 ⇒ non-negative remainder = 5."
+    },
+    {
+      "id": 40,
+      "part": "IV",
+      "cluster": "quant_number_sys_hard",
+      "difficulty": "hard",
+      "marks": 1,
+      "ideal_time_sec": 95,
+      "question": "[HARD] If the ratio of two numbers A and B is 3:5 and their LCM is 180, what is the sum of their HCF and the larger number?",
+      "options": {
+        "A": "48",
+        "B": "60",
+        "C": "72",
+        "D": "84"
+      },
+      "answer": "C",
+      "recall_solution": "Let the numbers be 3k and 5k (so HCF = k). Since 3 and 5 are co-prime, LCM = 3 × 5 × k = 15k. Given 15k = 180 ⇒ k = 12 (HCF). Larger number = 5k = 5 × 12 = 60. Required sum = HCF + Larger number = 12 + 60 = 72."
+    },
+    {
+      "id": 41,
+      "part": "V",
+      "cluster": "reasoning_patterns",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 40,
+      "question": "Find the missing number in the series: 2, 6, 12, 20, 30, ?",
+      "options": {
+        "A": "38",
+        "B": "40",
+        "C": "42",
+        "D": "44"
+      },
+      "answer": "C",
+      "recall_solution": "Pattern is n(n+1): 1×2 = 2, 2×3 = 6, 3×4 = 12, 4×5 = 20, 5×6 = 30. Next term: 6×7 = 42."
+    },
+    {
+      "id": 42,
+      "part": "V",
+      "cluster": "reasoning_patterns",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 40,
+      "question": "If A = 1 and BAT = 23, then CAT = ?",
+      "options": {
+        "A": "24",
+        "B": "25",
+        "C": "26",
+        "D": "27"
+      },
+      "answer": "A",
+      "recall_solution": "Sum of alphabetical positions: A = 1; BAT = 2 + 1 + 20 = 23. Therefore, CAT = C(3) + A(1) + T(20) = 24."
+    },
+    {
+      "id": 43,
+      "part": "V",
+      "cluster": "reasoning_patterns",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 30,
+      "question": "Which city does NOT belong with the others?",
+      "options": {
+        "A": "Tezpur",
+        "B": "Jorhat",
+        "C": "Dibrugarh",
+        "D": "Shillong"
+      },
+      "answer": "D",
+      "recall_solution": "Tezpur, Jorhat, and Dibrugarh are cities in Assam; Shillong is the capital of Meghalaya."
+    },
+    {
+      "id": 44,
+      "part": "V",
+      "cluster": "reasoning_patterns",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 45,
+      "question": "A man walks 5 km North, turns East, and walks 12 km. How far is he from his starting point?",
+      "options": {
+        "A": "13 km",
+        "B": "14 km",
+        "C": "15 km",
+        "D": "17 km"
+      },
+      "answer": "A",
+      "recall_solution": "The path forms a right-angled triangle with legs 5 km (North) and 12 km (East). Distance = √(5² + 12²) = √(25 + 144) = √169 = 13 km."
+    },
+    {
+      "id": 45,
+      "part": "V",
+      "cluster": "reasoning_patterns",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 35,
+      "question": "Arrange logically: 1. Fruit, 2. Seed, 3. Flower, 4. Plant",
+      "options": {
+        "A": "2-4-3-1",
+        "B": "2-3-4-1",
+        "C": "4-2-3-1",
+        "D": "3-2-4-1"
+      },
+      "answer": "A",
+      "recall_solution": "Natural botanical sequence: Seed (2) grows into a Plant (4), which bears a Flower (3), which develops into a Fruit (1)."
+    },
+    {
+      "id": 46,
+      "part": "V",
+      "cluster": "reasoning_patterns",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 40,
+      "question": "In a code, INDIA is written as 9-14-4-9-1. How is GOA written?",
+      "options": {
+        "A": "7-14-1",
+        "B": "7-15-1",
+        "C": "6-15-1",
+        "D": "8-15-1"
+      },
+      "answer": "B",
+      "recall_solution": "Each letter is replaced by its numerical position in the English alphabet: G = 7, O = 15, A = 1 ⇒ 7-15-1."
+    },
+    {
+      "id": 47,
+      "part": "V",
+      "cluster": "reasoning_patterns",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 40,
+      "question": "Complete the letter series: AZ, BY, CX, DW, ?",
+      "options": {
+        "A": "EU",
+        "B": "EV",
+        "C": "FV",
+        "D": "EW"
+      },
+      "answer": "B",
+      "recall_solution": "First letter advances by +1 (A→B→C→D→E); second letter retreats by -1 (Z→Y→X→W→V)."
+    },
+    {
+      "id": 48,
+      "part": "V",
+      "cluster": "reasoning_patterns",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 40,
+      "question": "In a row of 40 students, Priya is 13th from the left. What is her position from the right end?",
+      "options": {
+        "A": "26th",
+        "B": "27th",
+        "C": "28th",
+        "D": "29th"
+      },
+      "answer": "C",
+      "recall_solution": "Formula: Position from right = Total - Position from left + 1 = 40 - 13 + 1 = 28th."
+    },
+    {
+      "id": 49,
+      "part": "V",
+      "cluster": "reasoning_patterns",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 25,
+      "question": "If today is Monday, what day will it be after 7 days?",
+      "options": {
+        "A": "Sunday",
+        "B": "Monday",
+        "C": "Tuesday",
+        "D": "Wednesday"
+      },
+      "answer": "B",
+      "recall_solution": "Every 7 days repeats the exact same weekday: Monday + 7 days = Monday."
+    },
+    {
+      "id": 50,
+      "part": "V",
+      "cluster": "reasoning_patterns",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 25,
+      "question": "On a standard six-faced die (opposite faces sum to 7), which face is opposite to 3?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "C",
+      "recall_solution": "On a standard die, opposite faces sum to 7: 7 - 3 = 4."
+    },
+    {
+      "id": 51,
+      "part": "VI",
+      "cluster": "english_grammar",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 30,
+      "question": "[EASY] Choose the correctly spelt word:",
+      "options": {
+        "A": "Accomodate",
+        "B": "Accommodate",
+        "C": "Acommodate",
+        "D": "Acomodate"
+      },
+      "answer": "B",
+      "recall_solution": "Accommodate: Frequently tested spelling rule—accommodate contains both a double c and a double m."
+    },
+    {
+      "id": 52,
+      "part": "VI",
+      "cluster": "english_grammar",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 30,
+      "question": "[EASY] Choose the correct collective noun for a group of lions:",
+      "options": {
+        "A": "Pack",
+        "B": "Herd",
+        "C": "Pride",
+        "D": "Flock"
+      },
+      "answer": "C",
+      "recall_solution": "Pride: Standard collective nouns: a pride of lions, a pack of wolves, a herd of cattle, and a flock of birds/sheep."
+    },
+    {
+      "id": 53,
+      "part": "VI",
+      "cluster": "english_grammar",
+      "difficulty": "easy",
+      "marks": 1,
+      "ideal_time_sec": 30,
+      "question": "[EASY] Fill in the blank: The letter was written ______ blue ink.",
+      "options": {
+        "A": "with",
+        "B": "by",
+        "C": "in",
+        "D": "from"
+      },
+      "answer": "C",
+      "recall_solution": "in: Preposition usage rule—write in ink/pencil (medium/material), but write with a pen/pencil (instrument)."
+    },
+    {
+      "id": 54,
+      "part": "VI",
+      "cluster": "rc_inference_2m",
+      "difficulty": "hard",
+      "marks": 2,
+      "ideal_time_sec": 120,
+      "passage_id": "RC-01",
+      "question": "[HARD 2 MARKS] Which of the following best summarizes the central paradox highlighted by the author?",
+      "options": {
+        "A": "Formal courts were cheaper than informal networks but slower to issue verdicts.",
+        "B": "The same mechanism that enabled the Maghribi coalition's early success eventually constrained its long-term scalability.",
+        "C": "Genoese merchants rejected credit entirely to avoid opportunistic defaults.",
+        "D": "Transportation costs remained negligible throughout medieval Europe."
+      },
+      "answer": "B",
+      "recall_solution": "Central Paradox (RC): The passage establishes a clear causal irony: the Maghribi coalition's closed information network slashed transaction costs and enabled rapid early expansion, yet that exact insularity (refusing to trade with unverified outsiders) stopped it from scaling once impersonal, state-backed legal institutions matured."
+    },
+    {
+      "id": 55,
+      "part": "VI",
+      "cluster": "rc_inference_2m",
+      "difficulty": "hard",
+      "marks": 2,
+      "ideal_time_sec": 120,
+      "passage_id": "RC-01",
+      "question": "[HARD 2 MARKS] Which of the following, if true, would most weaken the author's conclusion about why the Maghribi coalition lost ground?",
+      "options": {
+        "A": "Maghribi traders regularly shared ledgers with non-member European banks.",
+        "B": "Transportation costs spiked sharply in the 14th century.",
+        "C": "Genoese merchants also relied occasionally on family ties.",
+        "D": "State-backed courts charged higher filing fees than informal arbitrators."
+      },
+      "answer": "A",
+      "recall_solution": "Weakener (RC): The author's conclusion rests on the premise that the coalition was insular and refused to trade with outsiders. If Maghribi traders regularly shared ledgers with non-member European banks, the insularity premise collapses directly, weakening the conclusion."
+    }
+  ]
+}

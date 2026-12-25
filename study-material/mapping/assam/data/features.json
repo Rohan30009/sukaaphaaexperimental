@@ -1,0 +1,695 @@
+[
+  {
+    "id": "AS_NP_KAZIRANGA",
+    "name": "Kaziranga National Park",
+    "type": "National park",
+    "lat": 26.61,
+    "lng": 93.35,
+    "region": "Central Assam",
+    "river": "Brahmaputra",
+    "summary": "A major Brahmaputra floodplain conservation landscape, renowned for the greater one-horned rhinoceros and seasonal floodplain ecology.",
+    "exam": [
+      "UNESCO World Heritage Site (1985).",
+      "Brahmaputra floodplain and associated grassland-wetland habitats.",
+      "Important greater one-horned rhinoceros habitat.",
+      "UNESCO natural World Heritage property (1985), criteria (ix) and (x)."
+    ],
+    "analysis": "Seasonal flooding renews wetland and grassland ecosystems, but extreme floods can threaten wildlife and increase movement towards higher ground.",
+    "links": [
+      "https://whc.unesco.org/en/list/337/"
+    ],
+    "unesco": {
+      "id": 337,
+      "kind": "Natural",
+      "year": 1985,
+      "criteria": [
+        "ix",
+        "x"
+      ]
+    }
+  },
+  {
+    "id": "AS_NP_MANAS",
+    "name": "Manas National Park",
+    "type": "National park",
+    "lat": 26.72,
+    "lng": 91.0,
+    "region": "Lower Assam",
+    "river": "Manas",
+    "summary": "Protected landscape in the Himalayan foothills adjoining Bhutan, associated with the Manas river system.",
+    "exam": [
+      "UNESCO World Heritage Site.",
+      "Located near the Bhutan border.",
+      "Also associated with tiger-reserve and biosphere-reserve designations.",
+      "UNESCO natural World Heritage property (1985); distinguish the World Heritage property from the larger park and biosphere reserve."
+    ],
+    "analysis": "The foothill location links Himalayan and alluvial habitats and makes cross-border ecosystem connectivity important.",
+    "links": [
+      "https://whc.unesco.org/en/list/338/"
+    ],
+    "unesco": {
+      "id": 338,
+      "kind": "Natural",
+      "year": 1985,
+      "criteria": [
+        "vii",
+        "ix",
+        "x"
+      ]
+    }
+  },
+  {
+    "id": "AS_NP_ORANG",
+    "name": "Orang National Park",
+    "type": "National park",
+    "lat": 26.56,
+    "lng": 92.34,
+    "region": "North bank",
+    "river": "Brahmaputra",
+    "summary": "Protected floodplain grassland and wetland landscape on the north bank of the Brahmaputra.",
+    "exam": [
+      "North-bank Brahmaputra floodplain.",
+      "Greater one-horned rhinoceros habitat.",
+      "Also designated a tiger reserve."
+    ],
+    "analysis": "Its grasslands and wetlands are closely connected to river dynamics and monsoonal flooding."
+  },
+  {
+    "id": "AS_NP_NAMERI",
+    "name": "Nameri National Park",
+    "type": "National park",
+    "lat": 26.94,
+    "lng": 92.88,
+    "region": "North bank foothills",
+    "river": "Jia Bharali",
+    "summary": "Foothill forest landscape associated with the Jia Bharali river and the Arunachal Pradesh border.",
+    "exam": [
+      "Jia Bharali river system.",
+      "Himalayan foothill ecosystem.",
+      "Important forest and bird habitats."
+    ],
+    "analysis": "Foothill rivers connect upland catchments with Assam's alluvial plains."
+  },
+  {
+    "id": "AS_NP_RAIMONA",
+    "name": "Raimona National Park",
+    "type": "National park",
+    "lat": 26.73,
+    "lng": 89.99,
+    "region": "Western Assam",
+    "river": "Sankosh region",
+    "summary": "Western Assam protected forest near the Bhutan border and important transboundary habitat connections.",
+    "exam": [
+      "Western Assam, near Bhutan.",
+      "Known for golden langur habitat.",
+      "Part of a larger transboundary conservation landscape."
+    ],
+    "analysis": "Connectivity between adjoining forests is important for wide-ranging and threatened wildlife."
+  },
+  {
+    "id": "AS_NP_DIBRU",
+    "name": "Dibru-Saikhowa National Park",
+    "type": "National park",
+    "lat": 27.66,
+    "lng": 95.35,
+    "region": "Upper Assam",
+    "river": "Brahmaputra-Lohit",
+    "summary": "Riverine forest, grassland and wetland landscape in the eastern Brahmaputra valley.",
+    "exam": [
+      "Associated with Dibru-Saikhowa Biosphere Reserve.",
+      "Upper Assam riverine ecosystem.",
+      "River dynamics shape its habitats."
+    ],
+    "analysis": "Channel migration, sediment deposition and flood pulses create a shifting mosaic of habitats."
+  },
+  {
+    "id": "AS_NP_DEHING",
+    "name": "Dehing Patkai National Park",
+    "type": "National park",
+    "lat": 27.28,
+    "lng": 95.62,
+    "region": "Upper Assam",
+    "river": "Burhi Dihing",
+    "summary": "Rainforest landscape of eastern Assam, associated with the Patkai foothills.",
+    "exam": [
+      "Eastern Assam rainforest ecosystem.",
+      "Associated with Burhi Dihing drainage.",
+      "Notable for evergreen forest biodiversity."
+    ],
+    "analysis": "Forest fragmentation and landscape connectivity are important conservation concerns."
+  },
+  {
+    "id": "AS_NP_SIKHNA_JWHWLAO",
+    "name": "Sikhna Jwhwlao National Park",
+    "type": "National park",
+    "lat": 26.78,
+    "lng": 90.45,
+    "region": "Kokrajhar–Chirang, western Assam / Bhutan foothills",
+    "river": "Western Assam foothill drainage",
+    "summary": "Forest landscape in Kokrajhar and Chirang districts, included as Assam’s eighth national park in the Economic Survey 2025–26. Its 5 March 2025 forest notification was preliminary; final legal notification has not been independently established in this release. The locator is indicative, not a surveyed park centroid.",
+    "exam": [
+      "Assam Economic Survey 2025–26 counts Sikhna Jwhwlao as the eighth national park.",
+      "Reported area: 316.29 sq km; Kokrajhar and Chirang districts.",
+      "The 5 March 2025 notification was preliminary under Section 35 of the Wild Life (Protection) Act, 1972; verify final notification before asserting fully notified legal status.",
+      "Part of the western Assam / Indo-Bhutan forest landscape."
+    ],
+    "analysis": "Distinguish a government statistical listing from a final gazette notification. Discuss habitat connectivity in the Bhutan foothill forest landscape, wildlife movement, and the importance of legal boundary verification.",
+    "links": [
+      "https://transdev.assam.gov.in/sites/default/files/swf1/dms11_economic_survey_assam_2025-26_0_2_0.pdf#page=161"
+    ],
+    "legal_status_note": "Listed as eighth national park by Assam Economic Survey 2025–26; preliminary notification known, final notification unverified.",
+    "location_precision": "indicative regional marker"
+  },
+  {
+    "id": "AS_WLS_POBITORA",
+    "name": "Pobitora Wildlife Sanctuary",
+    "type": "Wildlife sanctuary",
+    "lat": 26.24,
+    "lng": 92.05,
+    "region": "Central Assam",
+    "river": "Brahmaputra floodplain",
+    "summary": "Compact floodplain sanctuary east of Guwahati, well known for greater one-horned rhinoceroses.",
+    "exam": [
+      "Located in Morigaon district.",
+      "Known for high rhinoceros density.",
+      "Brahmaputra floodplain ecology."
+    ],
+    "analysis": "A small protected landscape illustrates the importance of surrounding habitat and human-wildlife interactions."
+  },
+  {
+    "id": "AS_WLS_DEEPOR",
+    "name": "Deepor Beel Wildlife Sanctuary",
+    "type": "Wildlife sanctuary",
+    "lat": 26.12,
+    "lng": 91.65,
+    "region": "Guwahati",
+    "river": "Brahmaputra wetland system",
+    "summary": "Freshwater wetland near Guwahati with important waterbird habitat.",
+    "exam": [
+      "Deepor Beel is a Ramsar wetland.",
+      "Located near Guwahati.",
+      "Important for migratory and resident waterbirds."
+    ],
+    "analysis": "Urban expansion, waste and hydrological alteration can affect wetland ecosystems."
+  },
+  {
+    "id": "AS_WLS_HOOLLONGAPAR",
+    "name": "Hoollongapar Gibbon Wildlife Sanctuary",
+    "type": "Wildlife sanctuary",
+    "lat": 26.72,
+    "lng": 94.34,
+    "region": "Upper Assam",
+    "river": "Bhogdoi region",
+    "summary": "Forest sanctuary known for India's only ape, the hoolock gibbon.",
+    "exam": [
+      "Located in Jorhat district.",
+      "Hoolock gibbon habitat.",
+      "Forest canopy connectivity matters for arboreal primates."
+    ],
+    "analysis": "Canopy breaks and habitat isolation can affect arboreal wildlife movement."
+  },
+  {
+    "id": "AS_WLS_CHAKRASHILA",
+    "name": "Chakrashila Wildlife Sanctuary",
+    "type": "Wildlife sanctuary",
+    "lat": 26.35,
+    "lng": 90.33,
+    "region": "Lower Assam",
+    "river": "Lower Brahmaputra region",
+    "summary": "Western Assam forest sanctuary notable for golden langur conservation.",
+    "exam": [
+      "Golden langur habitat.",
+      "Western Assam hill forest.",
+      "Associated with Kokrajhar and Dhubri region."
+    ],
+    "analysis": "Fragmented forests create challenges for primate movement and habitat conservation."
+  },
+  {
+    "id": "AS_WLS_AMCHANG",
+    "name": "Amchang Wildlife Sanctuary",
+    "type": "Wildlife sanctuary",
+    "lat": 26.16,
+    "lng": 91.89,
+    "region": "Guwahati",
+    "river": "Brahmaputra region",
+    "summary": "Forest landscape near Guwahati, significant for urban-edge biodiversity.",
+    "exam": [
+      "Located near Guwahati.",
+      "Important forested habitat close to urban development.",
+      "Human-elephant interaction is a relevant conservation theme."
+    ],
+    "analysis": "Urban expansion and habitat connectivity create complex management challenges."
+  },
+  {
+    "id": "AS_WLS_SONAI",
+    "name": "Sonai Rupai Wildlife Sanctuary",
+    "type": "Wildlife sanctuary",
+    "lat": 26.94,
+    "lng": 92.56,
+    "region": "North bank foothills",
+    "river": "North-bank tributaries",
+    "summary": "Protected forest and grassland landscape along the northern foothill belt.",
+    "exam": [
+      "Northern Assam foothills.",
+      "Forest-grassland mosaic.",
+      "Relevant to elephant habitat connectivity."
+    ],
+    "analysis": "Foothill corridors connect forest habitats across administrative boundaries."
+  },
+  {
+    "id": "AS_WLS_BORNADI",
+    "name": "Bornadi Wildlife Sanctuary",
+    "type": "Wildlife sanctuary",
+    "lat": 26.87,
+    "lng": 91.72,
+    "region": "North bank foothills",
+    "river": "Bornadi",
+    "summary": "Foothill sanctuary in northern Assam.",
+    "exam": [
+      "Associated with the Bornadi river.",
+      "Himalayan foothill landscape.",
+      "Conservation of grassland and forest fauna."
+    ],
+    "analysis": "Tributary channels and foothill forests shape local habitat conditions."
+  },
+  {
+    "id": "AS_WLS_LAOKHOWA",
+    "name": "Laokhowa Wildlife Sanctuary",
+    "type": "Wildlife sanctuary",
+    "lat": 26.51,
+    "lng": 92.73,
+    "region": "Central Assam",
+    "river": "Brahmaputra",
+    "summary": "Central Assam floodplain grassland and wetland sanctuary.",
+    "exam": [
+      "Brahmaputra floodplain.",
+      "Connected conservation landscape with Burachapori.",
+      "Grassland and wetland habitats."
+    ],
+    "analysis": "Floodplain restoration and connectivity are important for ecological resilience."
+  },
+  {
+    "id": "AS_WLS_BURACHAPORI",
+    "name": "Burachapori Wildlife Sanctuary",
+    "type": "Wildlife sanctuary",
+    "lat": 26.59,
+    "lng": 92.82,
+    "region": "Central Assam",
+    "river": "Brahmaputra",
+    "summary": "Floodplain sanctuary associated with the Laokhowa-Burachapori landscape.",
+    "exam": [
+      "Central Assam Brahmaputra floodplain.",
+      "Linked ecologically with Laokhowa.",
+      "Important grassland-wetland habitat."
+    ],
+    "analysis": "Flooding and riverbank change influence habitat and conservation management."
+  },
+  {
+    "id": "AS_WLS_PANIDIHING",
+    "name": "Panidihing Wildlife Sanctuary",
+    "type": "Wildlife sanctuary",
+    "lat": 27.12,
+    "lng": 94.73,
+    "region": "Upper Assam",
+    "river": "Brahmaputra wetlands",
+    "summary": "Upper Assam wetland and bird habitat.",
+    "exam": [
+      "Important waterbird habitat.",
+      "Upper Assam wetland ecosystem.",
+      "Associated with the Brahmaputra basin."
+    ],
+    "analysis": "Seasonal wetland hydrology influences bird populations and aquatic biodiversity."
+  },
+  {
+    "id": "AS_WLS_BHERJAN",
+    "name": "Bherjan-Borajan-Padumoni Wildlife Sanctuary",
+    "type": "Wildlife sanctuary",
+    "lat": 27.48,
+    "lng": 95.43,
+    "region": "Upper Assam",
+    "river": "Upper Brahmaputra region",
+    "summary": "Fragmented forest patches in Upper Assam supporting primates and other forest fauna.",
+    "exam": [
+      "Upper Assam forest sanctuary.",
+      "Known for primate biodiversity.",
+      "Comprises separated forest patches."
+    ],
+    "analysis": "Separated habitat patches make landscape connectivity particularly relevant."
+  },
+  {
+    "id": "AS_WLS_GARAMPANI",
+    "name": "Garampani Wildlife Sanctuary",
+    "type": "Wildlife sanctuary",
+    "lat": 26.32,
+    "lng": 93.89,
+    "region": "Karbi Anglong",
+    "river": "Dhansiri basin",
+    "summary": "Small forest sanctuary in the Karbi Anglong landscape.",
+    "exam": [
+      "Karbi Anglong hill ecosystem.",
+      "Forest biodiversity.",
+      "Associated with a hot-spring locality."
+    ],
+    "analysis": "Hill forests and surrounding land use shape ecological connectivity."
+  },
+  {
+    "id": "AS_WLS_NAMBOR",
+    "name": "Nambor Wildlife Sanctuary",
+    "type": "Wildlife sanctuary",
+    "lat": 26.4,
+    "lng": 93.83,
+    "region": "Karbi Anglong",
+    "river": "Dhansiri basin",
+    "summary": "Forest sanctuary within the Karbi Anglong landscape.",
+    "exam": [
+      "Karbi Anglong forest habitat.",
+      "Part of a broader Nambor landscape.",
+      "Important for biodiversity connectivity."
+    ],
+    "analysis": "Maintaining forest connections can help support viable wildlife populations."
+  },
+  {
+    "id": "AS_WLS_NAMBOR_DOI",
+    "name": "Nambor-Doigrung Wildlife Sanctuary",
+    "type": "Wildlife sanctuary",
+    "lat": 26.46,
+    "lng": 93.74,
+    "region": "Central Assam",
+    "river": "Dhansiri basin",
+    "summary": "Protected forest landscape in central Assam.",
+    "exam": [
+      "Nambor-Doigrung forest landscape.",
+      "Associated with Karbi Anglong and Golaghat region.",
+      "Relevant for forest conservation."
+    ],
+    "analysis": "Forest fragmentation is a key consideration for habitat management."
+  },
+  {
+    "id": "AS_WLS_EAST_KARBI",
+    "name": "East Karbi Anglong Wildlife Sanctuary",
+    "type": "Wildlife sanctuary",
+    "lat": 26.16,
+    "lng": 93.59,
+    "region": "Karbi Anglong",
+    "river": "Kopili-Dhansiri region",
+    "summary": "Hill forest protected area in eastern Karbi Anglong.",
+    "exam": [
+      "Karbi Anglong hill forests.",
+      "Part of Assam's important hill biodiversity landscape.",
+      "Different ecology from Brahmaputra floodplain grasslands."
+    ],
+    "analysis": "Hill forest conservation requires attention to land-use pressures and habitat connectivity."
+  },
+  {
+    "id": "AS_WLS_MARAT",
+    "name": "Marat Longri Wildlife Sanctuary",
+    "type": "Wildlife sanctuary",
+    "lat": 26.06,
+    "lng": 93.34,
+    "region": "Karbi Anglong",
+    "river": "Kopili region",
+    "summary": "Protected hill forest landscape in Karbi Anglong.",
+    "exam": [
+      "Karbi Anglong hill ecosystem.",
+      "Forest conservation significance.",
+      "Distinct from valley wetlands."
+    ],
+    "analysis": "Hill slopes and forest cover affect both biodiversity and catchment hydrology."
+  },
+  {
+    "id": "AS_WLS_BARAIL",
+    "name": "Barail Wildlife Sanctuary",
+    "type": "Wildlife sanctuary",
+    "lat": 25.18,
+    "lng": 92.82,
+    "region": "Barak valley hills",
+    "river": "Barak basin",
+    "summary": "Forest sanctuary in the Barail hill system of southern Assam.",
+    "exam": [
+      "Barail hill landscape.",
+      "Southern Assam forest biodiversity.",
+      "Linked to the Barak basin."
+    ],
+    "analysis": "The Barail hill system influences drainage, orographic rainfall and forest habitats."
+  },
+  {
+    "id": "AS_WLS_BHUBAN",
+    "name": "Barak Bhuban Wildlife Sanctuary",
+    "type": "Wildlife sanctuary",
+    "lat": 24.76,
+    "lng": 92.93,
+    "region": "Barak valley",
+    "river": "Barak",
+    "summary": "Southern Assam protected area in the Barak valley landscape.",
+    "exam": [
+      "Barak valley conservation geography.",
+      "Hill and valley habitat relationships.",
+      "Verify official notified extent before boundary display."
+    ],
+    "analysis": "Rainfall and hill-valley hydrology are important for the surrounding landscape."
+  },
+  {
+    "id": "AS_BR_MANAS",
+    "name": "Manas Biosphere Reserve",
+    "type": "Biosphere reserve",
+    "lat": 26.75,
+    "lng": 91.05,
+    "region": "Lower Assam",
+    "river": "Manas",
+    "summary": "Biosphere reserve designation associated with the wider Manas landscape; its extent is not identical to the national park.",
+    "exam": [
+      "Biosphere reserve and national park boundaries are different concepts.",
+      "Himalayan foothill biodiversity.",
+      "Verify UNESCO network membership separately."
+    ],
+    "analysis": "Biosphere reserves combine conservation and sustainable-use objectives across zoned landscapes."
+  },
+  {
+    "id": "AS_BR_DIBRU",
+    "name": "Dibru-Saikhowa Biosphere Reserve",
+    "type": "Biosphere reserve",
+    "lat": 27.65,
+    "lng": 95.31,
+    "region": "Upper Assam",
+    "river": "Brahmaputra-Lohit",
+    "summary": "Biosphere reserve associated with the Dibru-Saikhowa riverine landscape.",
+    "exam": [
+      "Upper Assam biosphere reserve.",
+      "Riverine wetlands and forests.",
+      "Not identical in extent to the national park."
+    ],
+    "analysis": "Biosphere-scale management considers ecological processes beyond the national park boundary."
+  },
+  {
+    "id": "AS_RAMSAR_DEEPOR",
+    "name": "Deepor Beel Ramsar Site",
+    "type": "Ramsar wetland",
+    "lat": 26.12,
+    "lng": 91.65,
+    "region": "Guwahati",
+    "river": "Brahmaputra wetland system",
+    "summary": "Internationally important wetland near Guwahati.",
+    "exam": [
+      "Ramsar designation recognises international wetland importance.",
+      "Near Guwahati.",
+      "Important bird and freshwater habitat."
+    ],
+    "analysis": "Wetland connectivity and urban pressures are key environmental themes.",
+    "links": [
+      "https://rsis.ramsar.org/"
+    ]
+  },
+  {
+    "id": "AS_RIVER_BRAHMAPUTRA",
+    "name": "Brahmaputra",
+    "type": "River",
+    "lat": 26.42,
+    "lng": 92.3,
+    "region": "Brahmaputra Valley",
+    "river": "Brahmaputra",
+    "summary": "Major transboundary river shaping Assam's alluvial valley, braided channels, floodplain ecology and flood hazards.",
+    "exam": [
+      "Braided river morphology is characteristic of many Assam reaches.",
+      "High monsoonal discharge and sediment transport contribute to channel changes.",
+      "North-bank and south-bank tributaries drain different physiographic regions."
+    ],
+    "analysis": "Monsoon discharge, sediment transport, lateral erosion, tributary inflows and floodplain occupation interact to shape flood risk."
+  },
+  {
+    "id": "AS_RIVER_BARAK",
+    "name": "Barak",
+    "type": "River",
+    "lat": 24.83,
+    "lng": 92.78,
+    "region": "Barak Valley",
+    "river": "Barak",
+    "summary": "Major river of southern Assam draining the Barak valley and adjoining hills.",
+    "exam": [
+      "Important river of southern Assam.",
+      "Barak Valley is separated from Brahmaputra Valley by hill systems.",
+      "Flooding is influenced by heavy rainfall and drainage constraints."
+    ],
+    "analysis": "Orographic precipitation, tributary inflows and low-gradient valley sections contribute to recurring flood problems."
+  },
+  {
+    "id": "AS_RIVER_SUBANSIRI",
+    "name": "Subansiri",
+    "type": "River",
+    "lat": 27.05,
+    "lng": 94.12,
+    "region": "North bank",
+    "river": "Brahmaputra",
+    "summary": "Major north-bank tributary entering Assam from the Arunachal Pradesh hills.",
+    "exam": [
+      "North-bank Brahmaputra tributary.",
+      "Catchment extends into the Eastern Himalayas.",
+      "Important for hydropower and flood-management debates."
+    ],
+    "analysis": "Upland rainfall and sediment transport affect downstream river conditions."
+  },
+  {
+    "id": "AS_RIVER_JIABHARALI",
+    "name": "Jia Bharali",
+    "type": "River",
+    "lat": 26.92,
+    "lng": 92.88,
+    "region": "North bank",
+    "river": "Brahmaputra",
+    "summary": "North-bank tributary associated with the Nameri foothill landscape; upstream known as Kameng.",
+    "exam": [
+      "Associated with Nameri National Park.",
+      "North-bank Brahmaputra tributary.",
+      "Kameng upstream name."
+    ],
+    "analysis": "Foothill river flows respond strongly to catchment rainfall."
+  },
+  {
+    "id": "AS_RIVER_MANAS",
+    "name": "Manas River",
+    "type": "River",
+    "lat": 26.69,
+    "lng": 90.97,
+    "region": "Lower Assam",
+    "river": "Brahmaputra",
+    "summary": "River draining Bhutan's foothills into Assam and associated with the Manas conservation landscape.",
+    "exam": [
+      "Associated with Manas National Park.",
+      "North-bank Brahmaputra system.",
+      "Transboundary Himalayan foothill catchment."
+    ],
+    "analysis": "Cross-border catchment processes affect local river hydrology."
+  },
+  {
+    "id": "AS_RIVER_KOPILI",
+    "name": "Kopili",
+    "type": "River",
+    "lat": 25.98,
+    "lng": 92.92,
+    "region": "Central Assam",
+    "river": "Brahmaputra",
+    "summary": "Major tributary draining parts of the Meghalaya and Assam hill region.",
+    "exam": [
+      "South-bank Brahmaputra tributary.",
+      "Associated with the central Assam hill region.",
+      "Relevant to hydropower and catchment management."
+    ],
+    "analysis": "Hill catchment rainfall and erosion affect downstream sediment and water flow."
+  },
+  {
+    "id": "AS_RIVER_BURHIDIHING",
+    "name": "Burhi Dihing",
+    "type": "River",
+    "lat": 27.31,
+    "lng": 95.1,
+    "region": "Upper Assam",
+    "river": "Brahmaputra",
+    "summary": "Important Upper Assam tributary associated with the Dihing-Patkai landscape.",
+    "exam": [
+      "Upper Assam river system.",
+      "South-bank tributary of the Brahmaputra.",
+      "Associated with eastern Assam forests."
+    ],
+    "analysis": "Forested headwaters and land use influence river hydrology."
+  },
+  {
+    "id": "AS_HILL_BARAIL",
+    "name": "Barail Range",
+    "type": "Physiography",
+    "lat": 25.25,
+    "lng": 93.04,
+    "region": "Southern Assam",
+    "river": "Barak basin",
+    "summary": "Hill range associated with the separation of Brahmaputra and Barak drainage landscapes.",
+    "exam": [
+      "Important southern Assam hill system.",
+      "Influences drainage and orographic rainfall.",
+      "Associated with Dima Hasao and Cachar geography."
+    ],
+    "analysis": "Orographic rainfall on hill slopes contributes to runoff and valley hydrology."
+  },
+  {
+    "id": "AS_HILL_KARBI",
+    "name": "Karbi Anglong Hills",
+    "type": "Physiography",
+    "lat": 26.13,
+    "lng": 93.46,
+    "region": "Central Assam",
+    "river": "Kopili-Dhansiri",
+    "summary": "Hill and plateau landscape south of the Brahmaputra valley.",
+    "exam": [
+      "Important central Assam physiographic unit.",
+      "Historically referred to as Mikir Hills.",
+      "Separates and influences local tributary catchments."
+    ],
+    "analysis": "Hill relief and vegetation shape tributary drainage and biodiversity."
+  },
+  {
+    "id": "AS_ISLAND_MAJULI",
+    "name": "Majuli",
+    "type": "Island",
+    "lat": 26.95,
+    "lng": 94.19,
+    "region": "Upper Assam",
+    "river": "Brahmaputra",
+    "summary": "Large inhabited river island within the Brahmaputra system, known for its cultural heritage and erosion exposure.",
+    "exam": [
+      "Brahmaputra river island.",
+      "Important Assamese Vaishnavite cultural heritage.",
+      "Riverbank erosion and channel migration are major geographical themes."
+    ],
+    "analysis": "Dynamic braided channels can alter island margins over time."
+  },
+  {
+    "id": "AS_UNESCO_CHARAIDEO",
+    "name": "Charaideo Moidams (Ahom Royal Necropolis)",
+    "type": "UNESCO cultural site",
+    "lat": 26.9411747,
+    "lng": 94.87635,
+    "region": "Charaideo district, Patkai foothills, Upper Assam",
+    "river": "Patkai foothill landscape; not defined by a single major river",
+    "summary": "UNESCO World Heritage cultural property inscribed in 2024, comprising the Tai-Ahom royal mound-burial necropolis at Charaideo. The locator uses UNESCO’s published reference coordinates; it is not the legal property boundary.",
+    "exam": [
+      "UNESCO inscription: 2024; cultural criteria (iii) and (iv).",
+      "UNESCO property area: 96.5 ha; buffer zone: 793.7 ha.",
+      "Situated in Charaideo district at the foothills of the Patkai Ranges.",
+      "Associated with the Tai-Ahom dynasty, whose founder Siu-kha-pha established Charaideo as an early capital.",
+      "UNESCO describes 90 moidams in the Charaideo necropolis.",
+      "Moidams are royal funerary monuments, not Buddhist stupas."
+    ],
+    "analysis": "The Charaideo necropolis links Tai-Ahom state formation, ancestor veneration, sacred landscapes, archaeology and conservation management. UNESCO criteria (iii) and (iv) recognise cultural testimony and a distinctive funerary architectural ensemble.",
+    "links": [
+      "https://whc.unesco.org/en/list/1711/",
+      "https://whc.unesco.org/en/decisions/8608/"
+    ],
+    "unesco": {
+      "id": 1711,
+      "kind": "Cultural",
+      "year": 2024,
+      "criteria": [
+        "iii",
+        "iv"
+      ]
+    },
+    "location_precision": "UNESCO reference point, not boundary"
+  }
+]

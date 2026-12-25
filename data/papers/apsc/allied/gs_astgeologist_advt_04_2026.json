@@ -1,0 +1,1863 @@
+{
+  "paperId": "apsc-gs-astgeologist-advt-04-2026",
+  "authority": "APSC",
+  "exam": "Assistant Geologist",
+  "year": 2026,
+  "paper": "General Studies / General Knowledge",
+  "series": "A",
+  "session": null,
+  "durationSec": 7200,
+  "totalQuestions": 100,
+  "maximumMarks": 100,
+  "positiveMarks": 1.0,
+  "negativeMarks": null,
+  "source": "GS_AstGeologist_Advt_04_2026.pdf",
+  "sourceSha256": "f3fbdbc13b740a56edc18bb5afc029a2412e4fe72de8bfa8194918bc46cae19b",
+  "status": "review_pending",
+  "answerKeyStatus": "official_provisional",
+  "matchedCount": 92,
+  "candidateCount": 100,
+  "mode": "apsc_mode",
+  "questions": [
+    {
+      "position": 1,
+      "questionId": "pre-ast-geologist-26-q1",
+      "sourcePage": 2,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 0.88,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 0.953,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "A",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 2,
+      "questionId": "pre-ast-geologist-26-q2",
+      "sourcePage": 2,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "B",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 3,
+      "questionId": "pre-ast-geologist-26-q3",
+      "sourcePage": 2,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "D",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 4,
+      "questionId": "pre-ast-geologist-26-q4",
+      "sourcePage": 2,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 0.88,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "C",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 5,
+      "questionId": "pre-ast-geologist-26-q5",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 6,
+      "questionId": "pre-ast-geologist-26-q6",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 7,
+      "questionId": "pre-ast-geologist-26-q7",
+      "sourcePage": 3,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "D",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 8,
+      "questionId": "pre-ast-geologist-26-q8",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 9,
+      "questionId": "pre-ast-geologist-26-q9",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.88,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 10,
+      "questionId": "pre-ast-geologist-26-q10",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 11,
+      "questionId": "pre-ast-geologist-26-q11",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 12,
+      "questionId": "pre-ast-geologist-26-q12",
+      "sourcePage": 4,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "A",
+      "keyReconciliation": "canonical_conflict_review"
+    },
+    {
+      "position": 13,
+      "questionId": "pre-ast-geologist-26-q13",
+      "sourcePage": 5,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 14,
+      "questionId": "pre-ast-geologist-26-q14",
+      "sourcePage": 5,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "C",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 15,
+      "questionId": "pre-ast-geologist-26-q15",
+      "sourcePage": 5,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.92,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 16,
+      "questionId": "pre-ast-geologist-26-q16",
+      "sourcePage": 6,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "C",
+      "keyReconciliation": "canonical_conflict_review"
+    },
+    {
+      "position": 17,
+      "questionId": "pre-ast-geologist-26-q17",
+      "sourcePage": 6,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "A",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 18,
+      "questionId": "pre-ast-geologist-26-q18",
+      "sourcePage": 6,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "strong_ocr_candidate",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 0.923,
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 19,
+      "questionId": "pre-ast-geologist-26-q19",
+      "sourcePage": 6,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 0.995,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "D",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 20,
+      "questionId": "pre-ast-geologist-26-q20",
+      "sourcePage": 7,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "D",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 21,
+      "questionId": "pre-ast-geologist-26-q21",
+      "sourcePage": 7,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 22,
+      "questionId": "pre-ast-geologist-26-q22",
+      "sourcePage": 7,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "D",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 23,
+      "questionId": "pre-ast-geologist-26-q23",
+      "sourcePage": 7,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 24,
+      "questionId": "pre-ast-geologist-26-q24",
+      "sourcePage": 8,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "A",
+      "keyReconciliation": "canonical_conflict_review"
+    },
+    {
+      "position": 25,
+      "questionId": "pre-ast-geologist-26-q25",
+      "sourcePage": 8,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 26,
+      "questionId": "pre-ast-geologist-26-q26",
+      "sourcePage": 8,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "B",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 27,
+      "questionId": "pre-ast-geologist-26-q27",
+      "sourcePage": 8,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "D",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 28,
+      "questionId": "pre-ast-geologist-26-q28",
+      "sourcePage": 8,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "B",
+      "keyReconciliation": "canonical_conflict_review"
+    },
+    {
+      "position": 29,
+      "questionId": "pre-ast-geologist-26-q29",
+      "sourcePage": 8,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.76,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 30,
+      "questionId": "pre-ast-geologist-26-q30",
+      "sourcePage": 9,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 31,
+      "questionId": "pre-ast-geologist-26-q31",
+      "sourcePage": 9,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 32,
+      "questionId": "pre-ast-geologist-26-q32",
+      "sourcePage": 9,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "A",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 33,
+      "questionId": "pre-ast-geologist-26-q33",
+      "sourcePage": 9,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 34,
+      "questionId": "pre-ast-geologist-26-q34",
+      "sourcePage": 9,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 35,
+      "questionId": "pre-ast-geologist-26-q35",
+      "sourcePage": 9,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 36,
+      "questionId": "pre-ast-geologist-26-q36",
+      "sourcePage": 9,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 37,
+      "questionId": "pre-ast-geologist-26-q37",
+      "sourcePage": 10,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.88,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 38,
+      "questionId": "pre-ast-geologist-26-q38",
+      "sourcePage": 10,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.84,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 39,
+      "questionId": "pre-ast-geologist-26-q39",
+      "sourcePage": 10,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "C",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 40,
+      "questionId": "pre-ast-geologist-26-q40",
+      "sourcePage": 10,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "strong_ocr_candidate",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 0.982,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 41,
+      "questionId": "pre-ast-geologist-26-q41",
+      "sourcePage": 10,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "strong_ocr_candidate",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 0.957,
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 42,
+      "questionId": "pre-ast-geologist-26-q42",
+      "sourcePage": 11,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.857,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 43,
+      "questionId": "pre-ast-geologist-26-q43",
+      "sourcePage": 11,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 44,
+      "questionId": "pre-ast-geologist-26-q44",
+      "sourcePage": 11,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 45,
+      "questionId": "pre-ast-geologist-26-q45",
+      "sourcePage": 11,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 46,
+      "questionId": "pre-ast-geologist-26-q46",
+      "sourcePage": 11,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 0.818,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "C",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 47,
+      "questionId": "pre-ast-geologist-26-q47",
+      "sourcePage": 11,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.92,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 48,
+      "questionId": "pre-ast-geologist-26-q48",
+      "sourcePage": 12,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "strong_ocr_candidate",
+      "globalStemScore": 0.988,
+      "fullStemSimilarity": 0.997,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 49,
+      "questionId": "pre-ast-geologist-26-q49",
+      "sourcePage": 12,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 50,
+      "questionId": "pre-ast-geologist-26-q50",
+      "sourcePage": 12,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.8,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 51,
+      "questionId": "pre-ast-geologist-26-q51",
+      "sourcePage": 12,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 52,
+      "questionId": "pre-ast-geologist-26-q52",
+      "sourcePage": 13,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.84,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 53,
+      "questionId": "pre-ast-geologist-26-q53",
+      "sourcePage": 13,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.76,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 54,
+      "questionId": "pre-ast-geologist-26-q54",
+      "sourcePage": 13,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "strong_ocr_candidate",
+      "globalStemScore": 0.979,
+      "fullStemSimilarity": 0.962,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 55,
+      "questionId": "pre-ast-geologist-26-q55",
+      "sourcePage": 13,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 56,
+      "questionId": "pre-ast-geologist-26-q56",
+      "sourcePage": 14,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.84,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 57,
+      "questionId": "pre-ast-geologist-26-q57",
+      "sourcePage": 14,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 0.88,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "D",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 58,
+      "questionId": "pre-ast-geologist-26-q58",
+      "sourcePage": 14,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "B",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 59,
+      "questionId": "pre-ast-geologist-26-q59",
+      "sourcePage": 14,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.72,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 60,
+      "questionId": "pre-ast-geologist-26-q60",
+      "sourcePage": 15,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 0.92,
+      "optionOrderStatus": "strong_ocr_candidate",
+      "globalStemScore": 0.977,
+      "fullStemSimilarity": 0.997,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 61,
+      "questionId": "pre-ast-geologist-26-q61",
+      "sourcePage": 15,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 62,
+      "questionId": "pre-ast-geologist-26-q62",
+      "sourcePage": 15,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 63,
+      "questionId": "pre-ast-geologist-26-q63",
+      "sourcePage": 16,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 0.76,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "D",
+      "keyReconciliation": "canonical_conflict_review"
+    },
+    {
+      "position": 64,
+      "questionId": "pre-ast-geologist-26-q64",
+      "sourcePage": 16,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 65,
+      "questionId": "pre-ast-geologist-26-q65",
+      "sourcePage": 16,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 66,
+      "questionId": "pre-ast-geologist-26-q66",
+      "sourcePage": 17,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 67,
+      "questionId": "pre-ast-geologist-26-q67",
+      "sourcePage": 17,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "strong_ocr_candidate",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 0.909,
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 68,
+      "questionId": "pre-ast-geologist-26-q68",
+      "sourcePage": 17,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "D",
+      "keyReconciliation": "canonical_conflict_review"
+    },
+    {
+      "position": 69,
+      "questionId": "pre-ast-geologist-26-q69",
+      "sourcePage": 17,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 70,
+      "questionId": "pre-ast-geologist-26-q70",
+      "sourcePage": 18,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.909,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 71,
+      "questionId": "pre-ast-geologist-26-q71",
+      "sourcePage": 18,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "A",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 72,
+      "questionId": "pre-ast-geologist-26-q72",
+      "sourcePage": 18,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "strong_ocr_candidate",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 0.993,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 73,
+      "questionId": "pre-ast-geologist-26-q73",
+      "sourcePage": 18,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "C",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 74,
+      "questionId": "pre-ast-geologist-26-q74",
+      "sourcePage": 18,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "D",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 75,
+      "questionId": "pre-ast-geologist-26-q75",
+      "sourcePage": 18,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 76,
+      "questionId": "pre-ast-geologist-26-q76",
+      "sourcePage": 19,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.958,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 77,
+      "questionId": "pre-ast-geologist-26-q77",
+      "sourcePage": 19,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 78,
+      "questionId": "pre-ast-geologist-26-q78",
+      "sourcePage": 19,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 79,
+      "questionId": "pre-ast-geologist-26-q79",
+      "sourcePage": 19,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 0.882,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 0.968,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "D",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 80,
+      "questionId": "pre-ast-geologist-26-q80",
+      "sourcePage": 19,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "B",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 81,
+      "questionId": "pre-ast-geologist-26-q81",
+      "sourcePage": 19,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 82,
+      "questionId": "pre-ast-geologist-26-q82",
+      "sourcePage": 20,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "C",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 83,
+      "questionId": "pre-ast-geologist-26-q83",
+      "sourcePage": 20,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "B",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 84,
+      "questionId": "pre-ast-geologist-26-q84",
+      "sourcePage": 20,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "B",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 85,
+      "questionId": "pre-ast-geologist-26-q85",
+      "sourcePage": 20,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "C",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 86,
+      "questionId": "pre-ast-geologist-26-q86",
+      "sourcePage": 20,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 87,
+      "questionId": "pre-ast-geologist-26-q87",
+      "sourcePage": 20,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "B",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 88,
+      "questionId": "pre-ast-geologist-26-q88",
+      "sourcePage": 20,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "strong_ocr_candidate",
+      "globalStemScore": 0.997,
+      "fullStemSimilarity": 0.996,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 89,
+      "questionId": "pre-ast-geologist-26-q89",
+      "sourcePage": 21,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "strong_ocr_candidate",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 0.999,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 90,
+      "questionId": "pre-ast-geologist-26-q90",
+      "sourcePage": 21,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "C",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 91,
+      "questionId": "pre-ast-geologist-26-q91",
+      "sourcePage": 21,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "C",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 92,
+      "questionId": "pre-ast-geologist-26-q92",
+      "sourcePage": 21,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "B",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 93,
+      "questionId": "pre-ast-geologist-26-q93",
+      "sourcePage": 21,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "C",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 94,
+      "questionId": "pre-ast-geologist-26-q94",
+      "sourcePage": 21,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 95,
+      "questionId": "pre-ast-geologist-26-q95",
+      "sourcePage": 22,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "strong_ocr_candidate",
+      "globalStemScore": 0.992,
+      "fullStemSimilarity": 0.995,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "printedKey": "A",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 96,
+      "questionId": "pre-ast-geologist-26-q96",
+      "sourcePage": 22,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "C",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 97,
+      "questionId": "pre-ast-geologist-26-q97",
+      "sourcePage": 22,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 0.875,
+      "optionOrderStatus": "strong_ocr_candidate",
+      "globalStemScore": 0.985,
+      "fullStemSimilarity": 0.938,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "printedKey": "B",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 98,
+      "questionId": "pre-ast-geologist-26-q98",
+      "sourcePage": 22,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "D",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    },
+    {
+      "position": 99,
+      "questionId": "pre-ast-geologist-26-q99",
+      "sourcePage": 22,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "canonicalKeyCandidate": "C",
+      "keyReconciliation": "agrees_with_canonical"
+    },
+    {
+      "position": 100,
+      "questionId": "pre-ast-geologist-26-q100",
+      "sourcePage": 22,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review",
+      "printedKey": "C",
+      "printedKeyStatus": "official_provisional",
+      "keyReconciliation": "awaiting_option_and_stem_review"
+    }
+  ],
+  "notes": "Official provisional key located; final-key status not established. Printed answer letters are not canonical answers until the entire stem and option order are reconciled. Paper remains unavailable for scored original-paper attempts.",
+  "metadataVerification": "provisional_from_filename_and_cover_OCR",
+  "answerKeyPath": "data/papers/answer-keys/gs_astgeologist_advt_04_2026.json",
+  "examDate": "2026-12-13",
+  "advertisementNumber": "04/2026",
+  "keyPositions": 100,
+  "keyAgreementCount": 33,
+  "keyConflictCount": 6
+}

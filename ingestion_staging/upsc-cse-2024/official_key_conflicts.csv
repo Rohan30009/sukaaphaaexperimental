@@ -1,0 +1,3 @@
+paper_position,canonical_question_id,existing_or_new,match_confidence,official_key,canonical_answer,key_status,conflict,source_pdf_page
+94,upsc-pre-139,existing,high_stem_match_manual,B,C,official_key_conflict,True,22
+95,upsc-pre-140,existing,high_stem_match_manual,C,B,official_key_conflict,True,22

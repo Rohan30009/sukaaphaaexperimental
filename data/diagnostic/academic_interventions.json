@@ -1,0 +1,2644 @@
+{
+  "apsc:1": {
+    "test_id": "apsc",
+    "question_id": 1,
+    "subject": "History",
+    "parent_topic": "Ancient religions",
+    "microtopic": "Jainism and Tirthankaras",
+    "primary_concept": "Jainism and Tirthankaras",
+    "secondary_concepts": "Jain doctrines, Tirthankaras, sects and comparison with Buddhism",
+    "reading": "NCERT ancient history; Jain doctrines, Tirthankaras, sects and comparison with Buddhism",
+    "recall": "Make a table of first, 23rd and 24th Tirthankaras and the five vows",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "HIS-M006",
+        "file": "history",
+        "title": "Jainism & Heterodox Traditions (Ajivikas, Charvaka)",
+        "taxonomy_id": "HIS-T03"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q1 and recall solution; 2025 Q33",
+    "source_question_id": "pre-2025-q33",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:2": {
+    "test_id": "apsc",
+    "question_id": 2,
+    "subject": "History",
+    "parent_topic": "Early medieval India",
+    "microtopic": "Harsha and Banskhera inscription",
+    "primary_concept": "Harsha and Banskhera inscription",
+    "secondary_concepts": "Pushyabhuti dynasty, Harsha's reign and inscriptions",
+    "reading": "NCERT early medieval history; Pushyabhuti dynasty, Harsha's reign and inscriptions",
+    "recall": "Match Banskhera, Aihole and other inscriptions to rulers and regions",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "HIS-M011",
+        "file": "history",
+        "title": "Post-Gupta North & South — Pushyabhuti (Harsha), Pallavas, Chalukyas & Kadambas",
+        "taxonomy_id": "HIS-T05"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q2 and recall solution; 2025 Q23",
+    "source_question_id": "pre-2025-q23",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:3": {
+    "test_id": "apsc",
+    "question_id": 3,
+    "subject": "Assam History",
+    "parent_topic": "Ancient Kamarupa",
+    "microtopic": "Varman dynasty and copper plates",
+    "primary_concept": "Varman dynasty and copper plates",
+    "secondary_concepts": "Kamarupa, Bhaskaravarman, Doobi and Nidhanpur plates",
+    "reading": "Gait, A History of Assam; Kamarupa, Bhaskaravarman, Doobi and Nidhanpur plates",
+    "recall": "Construct a dynasty–inscription–ruler table",
+    "practice": "Solve the linked, source-audited curated Assam History MCQs (not PYQs); explain each incorrect answer and revise the chapter.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "HIS-M043",
+        "file": "history",
+        "title": "Pragjyotisha, Kamarupa — Varman, Mlechchha (Salastambha) & Pala Dynasties",
+        "taxonomy_id": "HIS-T24"
+      }
+    ],
+    "practice_ids": [
+      "SS-AH-000031",
+      "SS-AH-000032",
+      "SS-AH-000033",
+      "SS-AH-000039",
+      "SS-AH-000040",
+      "SS-AH-000041",
+      "SS-AH-000042",
+      "SS-AH-000054"
+    ],
+    "source_reference": "APSC supplied diagnostic PDF, Q3 and recall solution; 2025 Q25",
+    "source_question_id": "pre-2025-q25",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": true
+    }
+  },
+  "apsc:4": {
+    "test_id": "apsc",
+    "question_id": 4,
+    "subject": "Assam History",
+    "parent_topic": "Ahom kingdom",
+    "microtopic": "Ahom royal names and succession",
+    "primary_concept": "Ahom royal names and succession",
+    "secondary_concepts": "Ahom monarchs, Tai names and major events",
+    "reading": "Gait, A History of Assam; Ahom monarchs, Tai names and major events",
+    "recall": "Make a chronological ruler/name/event table and test both directions",
+    "practice": "Solve the linked, source-audited curated Assam History MCQs (not PYQs); explain each incorrect answer and revise the chapter.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "HIS-M044",
+        "file": "history",
+        "title": "Ahom Kingdom — Sukapha to Rudra Singha, Paik/Khel System & Military History (Saraighat)",
+        "taxonomy_id": "HIS-T25"
+      }
+    ],
+    "practice_ids": [
+      "SS-AH-000097",
+      "SS-AH-000132",
+      "SS-AH-000134"
+    ],
+    "source_reference": "APSC supplied diagnostic PDF, Q4 and recall solution; 2023 Q81",
+    "source_question_id": "pre-2023-q81",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": true
+    }
+  },
+  "apsc:5": {
+    "test_id": "apsc",
+    "question_id": 5,
+    "subject": "History",
+    "parent_topic": "Freedom struggle",
+    "microtopic": "Late independence movement chronology",
+    "primary_concept": "Late independence movement chronology",
+    "secondary_concepts": "Quit India, Wavell Plan, naval mutiny, Mountbatten Plan",
+    "reading": "NCERT modern India; Quit India, Wavell Plan, naval mutiny, Mountbatten Plan",
+    "recall": "Draw a timeline 1942–47 and shuffle events for sequencing",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "HIS-M033",
+        "file": "history",
+        "title": "Gandhian Era II — 1935 Act, Quit India, INA & Post-1940 Freedom Struggle (1935–1947)",
+        "taxonomy_id": "HIS-T17"
+      },
+      {
+        "id": "HIS-M036",
+        "file": "history",
+        "title": "Cripps, Cabinet Mission, Partition, Independence & Princely Integration",
+        "taxonomy_id": "HIS-T19"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q5 and recall solution; 2023 Q8",
+    "source_question_id": "pre-2023-q8",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:6": {
+    "test_id": "apsc",
+    "question_id": 6,
+    "subject": "Assam History",
+    "parent_topic": "Cultural heritage",
+    "microtopic": "Joymoti and Assamese cinema",
+    "primary_concept": "Joymoti and Assamese cinema",
+    "secondary_concepts": "consult a reliable Assam cinema history for its production, source drama and cast",
+    "reading": "Read the supplied recall on Joymoti; consult a reliable Assam cinema history for its production, source drama and cast",
+    "recall": "Build a film–director–literary source card; flag disputed realism statement for review",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q6 and recall solution; 2024 Q96",
+    "source_question_id": "pre-2024-q96",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "apsc:7": {
+    "test_id": "apsc",
+    "question_id": 7,
+    "subject": "Polity",
+    "parent_topic": "Fundamental Rights",
+    "microtopic": "Privacy and personal liberty",
+    "primary_concept": "Privacy and personal liberty",
+    "secondary_concepts": "Read Articles 19–22 and the right to privacy judgment summary",
+    "reading": "Read Articles 19–22 and the right to privacy judgment summary",
+    "recall": "Compare Articles 19 and 21; recall what fundamental right privacy belongs to",
+    "practice": "Attempt up to 8 related source-checked questions (where available), then explain errors; use a standard textbook exercise if coverage is insufficient.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "POL-M017",
+        "file": "polity",
+        "title": "Right to Freedom & Personal Liberty (Arts. 19–22)",
+        "taxonomy_id": "POL-T07"
+      }
+    ],
+    "practice_ids": [
+      "pre-2022-q27",
+      "pre-cce-2018-q12",
+      "pre-cce-2015-q51",
+      "pre-cce-2014-q56",
+      "pre-vo-bvo-26-q57",
+      "pre-adci-25-q3",
+      "pre-ado-25-q63",
+      "pre-aao-aegcl-25-q21",
+      "pre-jipro-23-q72"
+    ],
+    "source_reference": "APSC supplied diagnostic PDF, Q7 and recall solution; 2024 Q37",
+    "source_question_id": "pre-2024-q37",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": true
+    }
+  },
+  "apsc:8": {
+    "test_id": "apsc",
+    "question_id": 8,
+    "subject": "Polity",
+    "parent_topic": "Judiciary",
+    "microtopic": "Supreme Court review jurisdiction",
+    "primary_concept": "Supreme Court review jurisdiction",
+    "secondary_concepts": "Read constitutional provisions for Supreme Court review, appeal and writ jurisdiction",
+    "reading": "Read constitutional provisions for Supreme Court review, appeal and writ jurisdiction",
+    "recall": "Compare Article 137 with Articles 32, 136 and 142",
+    "practice": "Attempt up to 8 related source-checked questions (where available), then explain errors; use a standard textbook exercise if coverage is insufficient.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "POL-M047",
+        "file": "polity",
+        "title": "Jurisdiction, Judicial Review, PIL & Landmark Cases",
+        "taxonomy_id": "POL-T16"
+      }
+    ],
+    "practice_ids": [
+      "pre-2024-q47",
+      "pre-je-03-2026-q51"
+    ],
+    "source_reference": "APSC supplied diagnostic PDF, Q8 and recall solution; 2024 Q45",
+    "source_question_id": "pre-2024-q45",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": true
+    }
+  },
+  "apsc:9": {
+    "test_id": "apsc",
+    "question_id": 9,
+    "subject": "Polity",
+    "parent_topic": "Special provisions",
+    "microtopic": "Article 371B and Assam",
+    "primary_concept": "Article 371B and Assam",
+    "secondary_concepts": "Read Constitution Article 371B and compare regional special provisions",
+    "reading": "Read Constitution Article 371B and compare regional special provisions",
+    "recall": "Make a state–article–purpose table for Article 371 provisions",
+    "practice": "Attempt up to 8 related source-checked questions (where available), then explain errors; use a standard textbook exercise if coverage is insufficient.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "POL-M066",
+        "file": "polity",
+        "title": "Assam Sixth Schedule, Autonomous Councils & ILP",
+        "taxonomy_id": "POL-T23"
+      }
+    ],
+    "practice_ids": [
+      "pre-je-fishery-25-q69"
+    ],
+    "source_reference": "APSC supplied diagnostic PDF, Q9 and recall solution; 2024 Q44",
+    "source_question_id": "pre-2024-q44",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": true
+    }
+  },
+  "apsc:10": {
+    "test_id": "apsc",
+    "question_id": 10,
+    "subject": "Polity",
+    "parent_topic": "Parliament",
+    "microtopic": "Sessions and prorogation",
+    "primary_concept": "Sessions and prorogation",
+    "secondary_concepts": "Read parliamentary sessions, adjournment, prorogation and dissolution",
+    "reading": "Read parliamentary sessions, adjournment, prorogation and dissolution",
+    "recall": "Create a table of authority and effect for each procedure",
+    "practice": "Attempt up to 8 related source-checked questions (where available), then explain errors; use a standard textbook exercise if coverage is insufficient.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "POL-M039",
+        "file": "polity",
+        "title": "Sessions, Adjournment, Prorogation & Dissolution",
+        "taxonomy_id": "POL-T14"
+      }
+    ],
+    "practice_ids": [
+      "pre-cce-2015-q66",
+      "pre-cce-2014-q67",
+      "pre-inspt-of-schools-25-q32",
+      "pre-jdo-25-q39"
+    ],
+    "source_reference": "APSC supplied diagnostic PDF, Q10 and recall solution; 2025 Q62",
+    "source_question_id": "pre-2025-q62",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": true
+    }
+  },
+  "apsc:11": {
+    "test_id": "apsc",
+    "question_id": 11,
+    "subject": "Polity",
+    "parent_topic": "Autonomous governance",
+    "microtopic": "Sixth Schedule councils of Assam",
+    "primary_concept": "Sixth Schedule councils of Assam",
+    "secondary_concepts": "Read Sixth Schedule provisions and Assam autonomous councils",
+    "reading": "Read Sixth Schedule provisions and Assam autonomous councils",
+    "recall": "Distinguish Sixth Schedule councils from statutory councils",
+    "practice": "Attempt up to 8 related source-checked questions (where available), then explain errors; use a standard textbook exercise if coverage is insufficient.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "POL-M066",
+        "file": "polity",
+        "title": "Assam Sixth Schedule, Autonomous Councils & ILP",
+        "taxonomy_id": "POL-T23"
+      },
+      {
+        "id": "POL-M055",
+        "file": "polity",
+        "title": "Sixth Schedule & Autonomous District Councils",
+        "taxonomy_id": "POL-T18"
+      }
+    ],
+    "practice_ids": [
+      "pre-2025-q27",
+      "pre-cce-2018-q13",
+      "pre-cce-2013-q4",
+      "pre-cce-2013-q56",
+      "pre-cce-2001-q12",
+      "pre-jdo-25-q40",
+      "pre-ado-25-q15",
+      "pre-je-soil-25-q58",
+      "pre-je-phe-25-q54",
+      "pre-je-fishery-25-q37",
+      "pre-je-fishery-25-q69",
+      "pre-jm-apdcl-23-q45"
+    ],
+    "source_reference": "APSC supplied diagnostic PDF, Q11 and recall solution; 2023 Q16",
+    "source_question_id": "pre-2023-q16",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": true
+    }
+  },
+  "apsc:12": {
+    "test_id": "apsc",
+    "question_id": 12,
+    "subject": "Polity",
+    "parent_topic": "Parliament",
+    "microtopic": "Censure and no-confidence motions",
+    "primary_concept": "Censure and no-confidence motions",
+    "secondary_concepts": "Study parliamentary motions: notice, scope and consequences",
+    "reading": "Study parliamentary motions: notice, scope and consequences",
+    "recall": "Compare admission, grounds, targets and effect of the two motions",
+    "practice": "Attempt up to 8 related source-checked questions (where available), then explain errors; use a standard textbook exercise if coverage is insufficient.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "POL-M040",
+        "file": "polity",
+        "title": "Question Hour, Zero Hour & Parliamentary Motions",
+        "taxonomy_id": "POL-T14"
+      }
+    ],
+    "practice_ids": [
+      "pre-jdo-25-q43",
+      "pre-ado-25-q29"
+    ],
+    "source_reference": "APSC supplied diagnostic PDF, Q12 and recall solution; 2023 Q21",
+    "source_question_id": "pre-2023-q21",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": true
+    }
+  },
+  "apsc:13": {
+    "test_id": "apsc",
+    "question_id": 13,
+    "subject": "Geography",
+    "parent_topic": "Assam drainage",
+    "microtopic": "Bhutan-origin Brahmaputra tributaries",
+    "primary_concept": "Bhutan-origin Brahmaputra tributaries",
+    "secondary_concepts": "Study Brahmaputra drainage, transboundary rivers and tributary origins using an atlas",
+    "reading": "Study Brahmaputra drainage, transboundary rivers and tributary origins using an atlas",
+    "recall": "Locate Beki, Raidak, Sankosh and Manas on an outline map",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "GEO-M034",
+        "file": "geography",
+        "title": "Brahmaputra & Barak River Systems, Tributaries, Majuli & Floods",
+        "taxonomy_id": "GEO-T11"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q13 and recall solution; 2025 Q42",
+    "source_question_id": "pre-2025-q42",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:14": {
+    "test_id": "apsc",
+    "question_id": 14,
+    "subject": "Geography",
+    "parent_topic": "World physical geography",
+    "microtopic": "Temperate grasslands",
+    "primary_concept": "Temperate grasslands",
+    "secondary_concepts": "grassland biomes and their continents",
+    "reading": "NCERT physical geography; grassland biomes and their continents",
+    "recall": "Match Pampas, Steppes, Prairies and Veld to continents",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "GEO-M015",
+        "file": "geography",
+        "title": "World Mountains, Plateaus, Plains, Deserts & Grasslands",
+        "taxonomy_id": "GEO-T04"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q14 and recall solution; 2024 Q28",
+    "source_question_id": "pre-2024-q28",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:15": {
+    "test_id": "apsc",
+    "question_id": 15,
+    "subject": "Geography",
+    "parent_topic": "Transport and drainage",
+    "microtopic": "National Waterway 2",
+    "primary_concept": "National Waterway 2",
+    "secondary_concepts": "Read Indian inland waterways and the Brahmaputra river stretch using an atlas",
+    "reading": "Read Indian inland waterways and the Brahmaputra river stretch using an atlas",
+    "recall": "Mark terminal locations and river course on Assam map",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "GEO-M034",
+        "file": "geography",
+        "title": "Brahmaputra & Barak River Systems, Tributaries, Majuli & Floods",
+        "taxonomy_id": "GEO-T11"
+      },
+      {
+        "id": "ECO-M070",
+        "file": "economy",
+        "title": "Assam Petroleum, Gas Cracker, Power, Waterways & Connectivity",
+        "taxonomy_id": "ECO-T024"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q15 and recall solution; 2025 Q87",
+    "source_question_id": "pre-2025-q87",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:16": {
+    "test_id": "apsc",
+    "question_id": 16,
+    "subject": "Geography",
+    "parent_topic": "Assam drainage",
+    "microtopic": "North-bank and south-bank tributaries",
+    "primary_concept": "North-bank and south-bank tributaries",
+    "secondary_concepts": "Study Brahmaputra basin and major river tributaries on an Assam map",
+    "reading": "Study Brahmaputra basin and major river tributaries on an Assam map",
+    "recall": "Sort each sampled tributary by bank and locate its confluence",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "GEO-M034",
+        "file": "geography",
+        "title": "Brahmaputra & Barak River Systems, Tributaries, Majuli & Floods",
+        "taxonomy_id": "GEO-T11"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q16 and recall solution; 2025 Q13",
+    "source_question_id": "pre-2025-q13",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:17": {
+    "test_id": "apsc",
+    "question_id": 17,
+    "subject": "Geography",
+    "parent_topic": "Geology",
+    "microtopic": "Indian rock systems and geological chronology",
+    "primary_concept": "Indian rock systems and geological chronology",
+    "secondary_concepts": "geological time, Archaean, Dharwar, Vindhyan and Gondwana",
+    "reading": "NCERT physical geography; geological time, Archaean, Dharwar, Vindhyan and Gondwana",
+    "recall": "Order rock systems and list distinguishing features",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "GEO-M004",
+        "file": "geography",
+        "title": "Minerals, Rocks & Geological Time Scale",
+        "taxonomy_id": "GEO-T01"
+      },
+      {
+        "id": "GEO-M018",
+        "file": "geography",
+        "title": "India: Location, Frontiers & Geological Structure",
+        "taxonomy_id": "GEO-T05"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q17 and recall solution; 2025 Q36",
+    "source_question_id": "pre-2025-q36",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:18": {
+    "test_id": "apsc",
+    "question_id": 18,
+    "subject": "Geography",
+    "parent_topic": "World maps",
+    "microtopic": "Equator and countries",
+    "primary_concept": "Equator and countries",
+    "secondary_concepts": "Use an atlas to trace the equator across continents and islands",
+    "reading": "Use an atlas to trace the equator across continents and islands",
+    "recall": "Draw a west-to-east list of equator-crossed countries",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "GEO-M014",
+        "file": "geography",
+        "title": "Latitudes, Longitudes, Time Zones, Earth Motions & Borders",
+        "taxonomy_id": "GEO-T04"
+      },
+      {
+        "id": "GEO-M017",
+        "file": "geography",
+        "title": "Countries, Capitals, Geopolitical Boundaries & Continents",
+        "taxonomy_id": "GEO-T04"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q18 and recall solution; 2025 Q41",
+    "source_question_id": "pre-2025-q41",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:19": {
+    "test_id": "apsc",
+    "question_id": 19,
+    "subject": "Science",
+    "parent_topic": "Physics",
+    "microtopic": "Surface tension",
+    "primary_concept": "Surface tension",
+    "secondary_concepts": "cohesion, adhesion, surface tension and capillary action",
+    "reading": "NCERT physics; cohesion, adhesion, surface tension and capillary action",
+    "recall": "Explain why drops contract and distinguish surface tension from viscosity",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "SCI-M004",
+        "file": "science",
+        "title": "Fluids, Pressure, Buoyancy, Properties of Matter & Elasticity",
+        "taxonomy_id": "SCI-T01"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q19 and recall solution; 2024 Q58",
+    "source_question_id": "pre-2024-q58",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:20": {
+    "test_id": "apsc",
+    "question_id": 20,
+    "subject": "Science",
+    "parent_topic": "Physics",
+    "microtopic": "Mass, weight and lunar gravity",
+    "primary_concept": "Mass, weight and lunar gravity",
+    "secondary_concepts": "mass versus weight, W=mg and lunar gravity",
+    "reading": "NCERT physics; mass versus weight, W=mg and lunar gravity",
+    "recall": "Calculate weight for three masses on Earth and Moon with units",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "SCI-M003",
+        "file": "science",
+        "title": "Work, Energy, Power, Gravitation & Satellite Orbits",
+        "taxonomy_id": "SCI-T01"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q20 and recall solution; 2025 Q98",
+    "source_question_id": "pre-2025-q98",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:21": {
+    "test_id": "apsc",
+    "question_id": 21,
+    "subject": "Science",
+    "parent_topic": "Plant biology",
+    "microtopic": "Guttation and transpiration",
+    "primary_concept": "Guttation and transpiration",
+    "secondary_concepts": "hydathodes, root pressure and water loss",
+    "reading": "NCERT biology; hydathodes, root pressure and water loss",
+    "recall": "Compare guttation, transpiration and dew in a table",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "SCI-M027",
+        "file": "science",
+        "title": "Plant Physiology: Photosynthesis, Respiration, Transpiration & Hormones",
+        "taxonomy_id": "SCI-T10"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q21 and recall solution; 2025 Q99",
+    "source_question_id": "pre-2025-q99",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:22": {
+    "test_id": "apsc",
+    "question_id": 22,
+    "subject": "Science",
+    "parent_topic": "Space technology",
+    "microtopic": "ISRO satellite types and mission purposes",
+    "primary_concept": "ISRO satellite types and mission purposes",
+    "secondary_concepts": "meteorological, navigation, communication and remote sensing satellites",
+    "reading": "ISRO mission descriptions; meteorological, navigation, communication and remote sensing satellites",
+    "recall": "Match satellite missions to purpose, payload category and orbit",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "SCI-M030",
+        "file": "science",
+        "title": "Solar System, Astronomy, Launch Vehicles (PSLV/GSLV/LVM3) & ISRO Missions",
+        "taxonomy_id": "SCI-T12"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q22 and recall solution; 2024 Q51",
+    "source_question_id": "pre-2024-q51",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:23": {
+    "test_id": "apsc",
+    "question_id": 23,
+    "subject": "Science",
+    "parent_topic": "Chemistry",
+    "microtopic": "LPG composition and fuel properties",
+    "primary_concept": "LPG composition and fuel properties",
+    "secondary_concepts": "propane, butane, methane and fuel safety odorants",
+    "reading": "NCERT chemistry; propane, butane, methane and fuel safety odorants",
+    "recall": "Compare LPG, CNG and PNG composition and uses",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "SCI-M018",
+        "file": "science",
+        "title": "Hydrocarbons, Functional Groups, Isomerism & Carbon Compounds",
+        "taxonomy_id": "SCI-T07"
+      },
+      {
+        "id": "SCI-M019",
+        "file": "science",
+        "title": "Polymers, Plastics, Soaps, Detergents, Drugs, Fuels & Fertilizers",
+        "taxonomy_id": "SCI-T07"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q23 and recall solution; 2025 Q92",
+    "source_question_id": "pre-2025-q92",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:24": {
+    "test_id": "apsc",
+    "question_id": 24,
+    "subject": "Science",
+    "parent_topic": "Genetics",
+    "microtopic": "MicroRNA and gene regulation",
+    "primary_concept": "MicroRNA and gene regulation",
+    "secondary_concepts": "distinguish mRNA, tRNA and regulatory RNA",
+    "reading": "NCERT molecular genetics; distinguish mRNA, tRNA and regulatory RNA",
+    "recall": "Sketch transcription and post-transcriptional regulation",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "SCI-M021",
+        "file": "science",
+        "title": "Genetics, DNA/RNA, Mendelian Inheritance & Evolution",
+        "taxonomy_id": "SCI-T08"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q24 and recall solution; 2024 Q54",
+    "source_question_id": "pre-2024-q54",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:25": {
+    "test_id": "apsc",
+    "question_id": 25,
+    "subject": "Environment",
+    "parent_topic": "Pollution management",
+    "microtopic": "Mycoremediation",
+    "primary_concept": "Mycoremediation",
+    "secondary_concepts": "Read biotechnology and environmental remediation techniques",
+    "reading": "Read biotechnology and environmental remediation techniques",
+    "recall": "Compare mycoremediation, phytoremediation and microbial remediation",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "SCI-M029",
+        "file": "science",
+        "title": "Vaccines, Bioremediation, Bioinformatics & Indian Biotech Missions",
+        "taxonomy_id": "SCI-T11"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q25 and recall solution; 2024 Q75",
+    "source_question_id": "pre-2024-q75",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:26": {
+    "test_id": "apsc",
+    "question_id": 26,
+    "subject": "Environment",
+    "parent_topic": "Conservation policy",
+    "microtopic": "Western Ghats committees",
+    "primary_concept": "Western Ghats committees",
+    "secondary_concepts": "Read the Gadgil and Kasturirangan reports' main conservation approaches",
+    "reading": "Read the Gadgil and Kasturirangan reports' main conservation approaches",
+    "recall": "Compare proposed coverage, zoning and recommendations",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "ENV-M024",
+        "file": "environment",
+        "title": "Environmental Institutions, Governance & EIA (NGT, CPCB, NBA, CAMPA, FRA)",
+        "taxonomy_id": "ENV-T10"
+      },
+      {
+        "id": "ENV-M009",
+        "file": "environment",
+        "title": "Biodiversity Levels, Measurement, Hotspots & Threats",
+        "taxonomy_id": "ENV-T05"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q26 and recall solution; 2024 Q78",
+    "source_question_id": "pre-2024-q78",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:27": {
+    "test_id": "apsc",
+    "question_id": 27,
+    "subject": "Environment",
+    "parent_topic": "Assam protected areas",
+    "microtopic": "Sanctuaries and flagship fauna",
+    "primary_concept": "Sanctuaries and flagship fauna",
+    "secondary_concepts": "Review Assam protected areas and species associations",
+    "reading": "Review Assam protected areas and species associations",
+    "recall": "Map sanctuaries to flagship species and districts",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "ENV-M027",
+        "file": "environment",
+        "title": "Assam's National Parks, Wildlife Sanctuaries, Tiger & Elephant Reserves",
+        "taxonomy_id": "ENV-T12"
+      },
+      {
+        "id": "ENV-M028",
+        "file": "environment",
+        "title": "Endemic & Flagship Fauna/Flora of Assam & Northeast India",
+        "taxonomy_id": "ENV-T12"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q27 and recall solution; 2025 Q45",
+    "source_question_id": "pre-2025-q45",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:28": {
+    "test_id": "apsc",
+    "question_id": 28,
+    "subject": "Environment",
+    "parent_topic": "Assam protected areas",
+    "microtopic": "Chronology of national parks",
+    "primary_concept": "Chronology of national parks",
+    "secondary_concepts": "Review verified declaration dates from Assam forest sources",
+    "reading": "Review verified declaration dates from Assam forest sources",
+    "recall": "Build a timeline and distinguish declaration from notification dates",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "ENV-M027",
+        "file": "environment",
+        "title": "Assam's National Parks, Wildlife Sanctuaries, Tiger & Elephant Reserves",
+        "taxonomy_id": "ENV-T12"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q28 and recall solution; 2024 Q72",
+    "source_question_id": "pre-2024-q72",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:29": {
+    "test_id": "apsc",
+    "question_id": 29,
+    "subject": "Environment",
+    "parent_topic": "Biodiversity",
+    "microtopic": "IUCN categories and Assam fauna",
+    "primary_concept": "IUCN categories and Assam fauna",
+    "secondary_concepts": "Study IUCN categories and check current species assessments",
+    "reading": "Study IUCN categories and check current species assessments",
+    "recall": "Match species to status with an assessment date; separate global and local status",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "ENV-M010",
+        "file": "environment",
+        "title": "IUCN Red List, Flagship/Keystone Species & Invasive Alien Species",
+        "taxonomy_id": "ENV-T05"
+      },
+      {
+        "id": "ENV-M028",
+        "file": "environment",
+        "title": "Endemic & Flagship Fauna/Flora of Assam & Northeast India",
+        "taxonomy_id": "ENV-T12"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q29 and recall solution; 2025 Q86",
+    "source_question_id": "pre-2025-q86",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:30": {
+    "test_id": "apsc",
+    "question_id": 30,
+    "subject": "Current Affairs",
+    "parent_topic": "Assam administration",
+    "microtopic": "Sribhumi district renaming",
+    "primary_concept": "Sribhumi district renaming",
+    "secondary_concepts": "Read the relevant Assam government district notification and historical name context",
+    "reading": "Read the relevant Assam government district notification and historical name context",
+    "recall": "Make a district–former name–new name card",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "GEO-M038",
+        "file": "geography",
+        "title": "Population, Tribes, Districts, Boundaries & Human Geography of Assam",
+        "taxonomy_id": "GEO-T11"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q30 and recall solution; 2024 Q1",
+    "source_question_id": "pre-2024-q1",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:31": {
+    "test_id": "apsc",
+    "question_id": 31,
+    "subject": "Current Affairs",
+    "parent_topic": "International affairs",
+    "microtopic": "Indian consular evacuation operations",
+    "primary_concept": "Indian consular evacuation operations",
+    "secondary_concepts": "Read MEA material concerning Operation Ajay and distinguish other evacuation operations",
+    "reading": "Read MEA material concerning Operation Ajay and distinguish other evacuation operations",
+    "recall": "Prepare an operation–location–objective table",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q31 and recall solution; 2023 Q61",
+    "source_question_id": "pre-2023-q61",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "apsc:32": {
+    "test_id": "apsc",
+    "question_id": 32,
+    "subject": "Science",
+    "parent_topic": "Space technology",
+    "microtopic": "Student satellites and PSLV missions",
+    "primary_concept": "Student satellites and PSLV missions",
+    "secondary_concepts": "verify chronology before memorising",
+    "reading": "Consult ISRO launch documentation and student satellite mission descriptions; verify chronology before memorising",
+    "recall": "Distinguish satellite payload, launch vehicle and institution",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "SCI-M030",
+        "file": "science",
+        "title": "Solar System, Astronomy, Launch Vehicles (PSLV/GSLV/LVM3) & ISRO Missions",
+        "taxonomy_id": "SCI-T12"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q32 and recall solution; 2025 Q100",
+    "source_question_id": "pre-2025-q100",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "apsc:33": {
+    "test_id": "apsc",
+    "question_id": 33,
+    "subject": "Economy",
+    "parent_topic": "Fiscal federalism",
+    "microtopic": "Finance Commission award periods",
+    "primary_concept": "Finance Commission award periods",
+    "secondary_concepts": "Read Article 280 and the Finance Commission's official award period and functions",
+    "reading": "Read Article 280 and the Finance Commission's official award period and functions",
+    "recall": "Make a table of commission chair, award period and transfer role",
+    "practice": "Attempt up to 8 related source-checked questions (where available), then explain errors; use a standard textbook exercise if coverage is insufficient.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "POL-M026",
+        "file": "polity",
+        "title": "Financial Relations, Finance Commission & GST Council",
+        "taxonomy_id": "POL-T10"
+      },
+      {
+        "id": "ECO-M042",
+        "file": "economy",
+        "title": "GST Architecture, GST Council & Finance Commission Transfers",
+        "taxonomy_id": "ECO-T014"
+      }
+    ],
+    "practice_ids": [
+      "pre-2025-q71",
+      "pre-2024-q39",
+      "pre-2023-q14",
+      "pre-cce-2015-q21",
+      "pre-cce-2013-q37",
+      "pre-ast-geologist-26-q9",
+      "pre-vo-bvo-26-q56",
+      "pre-vo-bvo-26-q62",
+      "pre-jdo-25-q58",
+      "pre-scr-25-q5",
+      "pre-je-phe-25-q41",
+      "pre-jaa-25-q38",
+      "pre-mvi-24-q39"
+    ],
+    "source_reference": "APSC supplied diagnostic PDF, Q33 and recall solution; 2024 Q87",
+    "source_question_id": "pre-2024-q87",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": true
+    }
+  },
+  "apsc:34": {
+    "test_id": "apsc",
+    "question_id": 34,
+    "subject": "Current Affairs",
+    "parent_topic": "Multilateral relations",
+    "microtopic": "BRICS summit agenda",
+    "primary_concept": "BRICS summit agenda",
+    "secondary_concepts": "distinguish proposals from adopted outcomes",
+    "reading": "Read the official 2025 BRICS summit declaration; distinguish proposals from adopted outcomes",
+    "recall": "Summarise summit venue, participants and agenda themes",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q34 and recall solution; 2025 Q15",
+    "source_question_id": "pre-2025-q15",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "apsc:35": {
+    "test_id": "apsc",
+    "question_id": 35,
+    "subject": "History",
+    "parent_topic": "Language and heritage",
+    "microtopic": "Classical language recognition",
+    "primary_concept": "Classical language recognition",
+    "secondary_concepts": "Read the official classical language recognition announcement and associated institutional benefits",
+    "reading": "Read the official classical language recognition announcement and associated institutional benefits",
+    "recall": "Compare recognition criteria and verified benefits; avoid assuming new grants",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "HIS-M039",
+        "file": "history",
+        "title": "Indian Literature, Scripts, Classical Languages & Epigraphy",
+        "taxonomy_id": "HIS-T21"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "APSC supplied diagnostic PDF, Q35 and recall solution; 2025 Q1",
+    "source_question_id": "pre-2025-q1",
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "adre:1": {
+    "test_id": "adre",
+    "question_id": 1,
+    "subject": "Assam GK",
+    "parent_topic": "State budget and livelihoods",
+    "microtopic": "Muga silk and sericulture initiatives",
+    "primary_concept": "Muga silk and sericulture initiatives",
+    "secondary_concepts": "Read the relevant Assam Budget scheme entry and sericulture context",
+    "reading": "Read the relevant Assam Budget scheme entry and sericulture context",
+    "recall": "Create a scheme–objective–beneficiary card after checking official wording",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "ECO-M069",
+        "file": "economy",
+        "title": "Assam Agriculture, Tea, Bamboo, Sericulture & Allied Sectors",
+        "taxonomy_id": "ECO-T024"
+      },
+      {
+        "id": "ECO-M072",
+        "file": "economy",
+        "title": "Assam Flagship Welfare, Livelihood & Entrepreneurship Schemes",
+        "taxonomy_id": "ECO-T024"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q1 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "adre:2": {
+    "test_id": "adre",
+    "question_id": 2,
+    "subject": "Assam GK",
+    "parent_topic": "Disaster governance",
+    "microtopic": "Floodplain zoning and resilience",
+    "primary_concept": "Floodplain zoning and resilience",
+    "secondary_concepts": "study floodplain land-use and resilient housing",
+    "reading": "Read the relevant Assam Cabinet notification; study floodplain land-use and resilient housing",
+    "recall": "Compare flood mitigation, zoning and traditional adaptation",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "GEO-M034",
+        "file": "geography",
+        "title": "Brahmaputra & Barak River Systems, Tributaries, Majuli & Floods",
+        "taxonomy_id": "GEO-T11"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q2 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "adre:3": {
+    "test_id": "adre",
+    "question_id": 3,
+    "subject": "Science",
+    "parent_topic": "Space technology",
+    "microtopic": "Assam earth observation satellite proposal",
+    "primary_concept": "Assam earth observation satellite proposal",
+    "secondary_concepts": "Read the relevant budget proposal and distinguish Earth observation from communication missions",
+    "reading": "Read the relevant budget proposal and distinguish Earth observation from communication missions",
+    "recall": "List potential applications and verify whether proposal or operational system",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "SCI-M030",
+        "file": "science",
+        "title": "Solar System, Astronomy, Launch Vehicles (PSLV/GSLV/LVM3) & ISRO Missions",
+        "taxonomy_id": "SCI-T12"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q3 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "adre:4": {
+    "test_id": "adre",
+    "question_id": 4,
+    "subject": "Assam GK",
+    "parent_topic": "Culture",
+    "microtopic": "Assam literary awards",
+    "primary_concept": "Assam literary awards",
+    "secondary_concepts": "Consult the official literary award notification and language-wise recipients",
+    "reading": "Consult the official literary award notification and language-wise recipients",
+    "recall": "Create an award–year–language table",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q4 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:5": {
+    "test_id": "adre",
+    "question_id": 5,
+    "subject": "Assam GK",
+    "parent_topic": "Infrastructure",
+    "microtopic": "Brahmaputra tunnel connectivity",
+    "primary_concept": "Brahmaputra tunnel connectivity",
+    "secondary_concepts": "Study the budget transport project and locate its proposed endpoints on an Assam map",
+    "reading": "Study the budget transport project and locate its proposed endpoints on an Assam map",
+    "recall": "Draw a connectivity map; distinguish proposed from completed infrastructure",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "ECO-M070",
+        "file": "economy",
+        "title": "Assam Petroleum, Gas Cracker, Power, Waterways & Connectivity",
+        "taxonomy_id": "ECO-T024"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q5 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "adre:6": {
+    "test_id": "adre",
+    "question_id": 6,
+    "subject": "Assam GK",
+    "parent_topic": "Cultural economy",
+    "microtopic": "GI-tagged products",
+    "primary_concept": "GI-tagged products",
+    "secondary_concepts": "Consult the GI registry and relevant dated Assam product notification",
+    "reading": "Consult the GI registry and relevant dated Assam product notification",
+    "recall": "Match product, district, craft and recognition year",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "HIS-M050",
+        "file": "history",
+        "title": "Assam & Northeast Festivals, Dances (Sattriya, Bihu), Textiles & Tribes",
+        "taxonomy_id": "HIS-T27"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q6 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "adre:7": {
+    "test_id": "adre",
+    "question_id": 7,
+    "subject": "Assam GK",
+    "parent_topic": "Energy",
+    "microtopic": "Lower Kopili hydropower",
+    "primary_concept": "Lower Kopili hydropower",
+    "secondary_concepts": "Study Assam hydropower projects, river basins, installed capacity and dated status",
+    "reading": "Study Assam hydropower projects, river basins, installed capacity and dated status",
+    "recall": "Make project–river–capacity cards after verification",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "ECO-M070",
+        "file": "economy",
+        "title": "Assam Petroleum, Gas Cracker, Power, Waterways & Connectivity",
+        "taxonomy_id": "ECO-T024"
+      },
+      {
+        "id": "GEO-M037",
+        "file": "geography",
+        "title": "Minerals, Oil, Coal, Energy & Industries of Assam & Northeast",
+        "taxonomy_id": "GEO-T11"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q7 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "adre:8": {
+    "test_id": "adre",
+    "question_id": 8,
+    "subject": "Economy",
+    "parent_topic": "Assam public finances",
+    "microtopic": "Agricultural income tax threshold",
+    "primary_concept": "Agricultural income tax threshold",
+    "secondary_concepts": "Read the relevant Assam Budget tax provision and distinguish exemptions from rates",
+    "reading": "Read the relevant Assam Budget tax provision and distinguish exemptions from rates",
+    "recall": "Create a dated before-and-after threshold comparison",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "ECO-M071",
+        "file": "economy",
+        "title": "Assam State Finances, Budget, Taxation & Planning",
+        "taxonomy_id": "ECO-T024"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q8 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "adre:9": {
+    "test_id": "adre",
+    "question_id": 9,
+    "subject": "Assam GK",
+    "parent_topic": "Infrastructure",
+    "microtopic": "Guwahati–Tezpur corridor",
+    "primary_concept": "Guwahati–Tezpur corridor",
+    "secondary_concepts": "locate route towns on an atlas",
+    "reading": "Read the cited transport project release; locate route towns on an atlas",
+    "recall": "Map the corridor, bypass towns and river crossings",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "ECO-M070",
+        "file": "economy",
+        "title": "Assam Petroleum, Gas Cracker, Power, Waterways & Connectivity",
+        "taxonomy_id": "ECO-T024"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q9 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "adre:10": {
+    "test_id": "adre",
+    "question_id": 10,
+    "subject": "Assam GK",
+    "parent_topic": "Awards",
+    "microtopic": "Assam civilian honours",
+    "primary_concept": "Assam civilian honours",
+    "secondary_concepts": "Check the official awards notification for Assam Baibhav and other honours",
+    "reading": "Check the official awards notification for Assam Baibhav and other honours",
+    "recall": "Build a dated award–recipient–field table",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q10 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:11": {
+    "test_id": "adre",
+    "question_id": 11,
+    "subject": "Polity",
+    "parent_topic": "Urban governance",
+    "microtopic": "NAKSHA land governance",
+    "primary_concept": "NAKSHA land governance",
+    "secondary_concepts": "Read the relevant Ministry of Rural Development programme release and urban land mapping concepts",
+    "reading": "Read the relevant Ministry of Rural Development programme release and urban land mapping concepts",
+    "recall": "Compare rural land records, urban surveys and property mapping",
+    "practice": "Attempt up to 8 related source-checked questions (where available), then explain errors; use a standard textbook exercise if coverage is insufficient.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "POL-M052",
+        "file": "polity",
+        "title": "PESA Act, 1996 & Urban Local Bodies (74th Amendment)",
+        "taxonomy_id": "POL-T17"
+      },
+      {
+        "id": "POL-M063",
+        "file": "polity",
+        "title": "Public Policy, E-Governance & Welfare Schemes",
+        "taxonomy_id": "POL-T22"
+      }
+    ],
+    "practice_ids": [
+      "pre-forest-ranger-25-q19",
+      "pre-cce-2001-q111",
+      "pre-cce-1998-q71"
+    ],
+    "source_reference": "ADRE supplied diagnostic PDF, Q11 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": true
+    }
+  },
+  "adre:12": {
+    "test_id": "adre",
+    "question_id": 12,
+    "subject": "Environment",
+    "parent_topic": "Biodiversity governance",
+    "microtopic": "Nagoya Protocol and benefit sharing",
+    "primary_concept": "Nagoya Protocol and benefit sharing",
+    "secondary_concepts": "Read CBD access and benefit-sharing provisions and India's biodiversity institutions",
+    "reading": "Read CBD access and benefit-sharing provisions and India's biodiversity institutions",
+    "recall": "Compare CBD, Nagoya and Cartagena objectives",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "ENV-M026",
+        "file": "environment",
+        "title": "Biodiversity Conventions: CBD, Nagoya/Cartagena, CITES, CMS & Basel/Rotterdam/Stockholm",
+        "taxonomy_id": "ENV-T11"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q12 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "adre:13": {
+    "test_id": "adre",
+    "question_id": 13,
+    "subject": "Science",
+    "parent_topic": "Aviation technology",
+    "microtopic": "Indigenous aircraft training programmes",
+    "primary_concept": "Indigenous aircraft training programmes",
+    "secondary_concepts": "Read official HAL or defence ministry descriptions of indigenous training aircraft",
+    "reading": "Read official HAL or defence ministry descriptions of indigenous training aircraft",
+    "recall": "Distinguish trainers from combat and transport aircraft",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "SCI-M032",
+        "file": "science",
+        "title": "AI, Quantum Computing, 5G/6G, Blockchain, Robotics & Defence Tech (DRDO)",
+        "taxonomy_id": "SCI-T13"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q13 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "adre:14": {
+    "test_id": "adre",
+    "question_id": 14,
+    "subject": "Polity",
+    "parent_topic": "Public administration",
+    "microtopic": "Capacity Building Commission and Mission Karmayogi",
+    "primary_concept": "Capacity Building Commission and Mission Karmayogi",
+    "secondary_concepts": "Read the relevant commission workshop notice and civil service capacity-building framework",
+    "reading": "Read the relevant commission workshop notice and civil service capacity-building framework",
+    "recall": "Match programme, institution and objective",
+    "practice": "Attempt up to 8 related source-checked questions (where available), then explain errors; use a standard textbook exercise if coverage is insufficient.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "POL-M063",
+        "file": "polity",
+        "title": "Public Policy, E-Governance & Welfare Schemes",
+        "taxonomy_id": "POL-T22"
+      }
+    ],
+    "practice_ids": [
+      "pre-forest-ranger-25-q19",
+      "pre-cce-2001-q111"
+    ],
+    "source_reference": "ADRE supplied diagnostic PDF, Q14 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": true
+    }
+  },
+  "adre:15": {
+    "test_id": "adre",
+    "question_id": 15,
+    "subject": "Current Affairs",
+    "parent_topic": "Regional relations",
+    "microtopic": "Assam–Bhutan economic cooperation",
+    "primary_concept": "Assam–Bhutan economic cooperation",
+    "secondary_concepts": "Consult official India–Bhutan cooperation material and map the border region",
+    "reading": "Consult official India–Bhutan cooperation material and map the border region",
+    "recall": "Write a project–partner–objective note; distinguish proposals from agreements",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q15 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:16": {
+    "test_id": "adre",
+    "question_id": 16,
+    "subject": "Economy",
+    "parent_topic": "Environmental taxation",
+    "microtopic": "Green cess and externalities",
+    "primary_concept": "Green cess and externalities",
+    "secondary_concepts": "Study the cited state fiscal measure and polluter-pays principle",
+    "reading": "Study the cited state fiscal measure and polluter-pays principle",
+    "recall": "Distinguish the tax base, objective and affected activities using dated sources",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "ECO-M071",
+        "file": "economy",
+        "title": "Assam State Finances, Budget, Taxation & Planning",
+        "taxonomy_id": "ECO-T024"
+      },
+      {
+        "id": "ENV-M024",
+        "file": "environment",
+        "title": "Environmental Institutions, Governance & EIA (NGT, CPCB, NBA, CAMPA, FRA)",
+        "taxonomy_id": "ENV-T10"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q16 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "adre:17": {
+    "test_id": "adre",
+    "question_id": 17,
+    "subject": "Economy",
+    "parent_topic": "Monetary policy",
+    "microtopic": "MPC and RBI Act",
+    "primary_concept": "MPC and RBI Act",
+    "secondary_concepts": "Study Section 45ZB, MPC composition, inflation target and repo decision process",
+    "reading": "Study Section 45ZB, MPC composition, inflation target and repo decision process",
+    "recall": "Recall committee composition and distinguish policy instruments",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "ECO-M025",
+        "file": "economy",
+        "title": "Monetary Policy Committee (MPC), Inflation Targeting & Stance",
+        "taxonomy_id": "ECO-T009"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q17 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "adre:18": {
+    "test_id": "adre",
+    "question_id": 18,
+    "subject": "Current Affairs",
+    "parent_topic": "Regional geography",
+    "microtopic": "Eight Northeastern states",
+    "primary_concept": "Eight Northeastern states",
+    "secondary_concepts": "Use an atlas and the Ministry of DoNER regional overview",
+    "reading": "Use an atlas and the Ministry of DoNER regional overview",
+    "recall": "Name all eight states and mark capitals and borders",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "GEO-M038",
+        "file": "geography",
+        "title": "Population, Tribes, Districts, Boundaries & Human Geography of Assam",
+        "taxonomy_id": "GEO-T11"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q18 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "adre:19": {
+    "test_id": "adre",
+    "question_id": 19,
+    "subject": "Environment",
+    "parent_topic": "Conservation targets",
+    "microtopic": "Global Biodiversity Framework 30×30",
+    "primary_concept": "Global Biodiversity Framework 30×30",
+    "secondary_concepts": "Study Kunming–Montreal framework targets and conservation definitions",
+    "reading": "Study Kunming–Montreal framework targets and conservation definitions",
+    "recall": "Compare 2030 area targets with national conservation categories",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "ENV-M026",
+        "file": "environment",
+        "title": "Biodiversity Conventions: CBD, Nagoya/Cartagena, CITES, CMS & Basel/Rotterdam/Stockholm",
+        "taxonomy_id": "ENV-T11"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q19 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "adre:20": {
+    "test_id": "adre",
+    "question_id": 20,
+    "subject": "Economy",
+    "parent_topic": "Human development",
+    "microtopic": "HDI components and organisation",
+    "primary_concept": "HDI components and organisation",
+    "secondary_concepts": "Read UNDP human development indicators, dimensions and index limitations",
+    "reading": "Read UNDP human development indicators, dimensions and index limitations",
+    "recall": "Distinguish HDI from MPI and income-only indicators",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "ECO-M011",
+        "file": "economy",
+        "title": "Human Development Index (HDI), MPI & Global Composite Indices",
+        "taxonomy_id": "ECO-T004"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q20 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "adre:21": {
+    "test_id": "adre",
+    "question_id": 21,
+    "subject": "Polity",
+    "parent_topic": "Amendments and elections",
+    "microtopic": "Voting age and 61st Amendment",
+    "primary_concept": "Voting age and 61st Amendment",
+    "secondary_concepts": "Read Article 326 and landmark constitutional amendments affecting elections",
+    "reading": "Read Article 326 and landmark constitutional amendments affecting elections",
+    "recall": "Match amendments to their purpose and distinguish voting age from candidature age",
+    "practice": "Attempt up to 8 related source-checked questions (where available), then explain errors; use a standard textbook exercise if coverage is insufficient.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "POL-M023",
+        "file": "polity",
+        "title": "Landmark Amendments & Basic Structure Doctrine",
+        "taxonomy_id": "POL-T09"
+      },
+      {
+        "id": "POL-M056",
+        "file": "polity",
+        "title": "Election Commission & Electoral Process",
+        "taxonomy_id": "POL-T19"
+      }
+    ],
+    "practice_ids": [
+      "pre-je-03-2026-q45",
+      "pre-lmi-fpca-25-q47",
+      "pre-ado-25-q35",
+      "pre-ado-25-q61",
+      "pre-asst-architect-25-q94",
+      "pre-jaa-25-q48",
+      "pre-jaa-25-q54",
+      "pre-je-soil-25-q57",
+      "pre-forest-ranger-25-q90",
+      "pre-je-phe-25-q45",
+      "pre-je-phe-25-q56",
+      "pre-urban-tech-23-q18",
+      "pre-2023-q12",
+      "pre-2023-q13",
+      "pre-cce-2011-q34",
+      "pre-cce-2011-q42",
+      "pre-cce-2011-q43",
+      "pre-cce-1998-q75"
+    ],
+    "source_reference": "ADRE supplied diagnostic PDF, Q21 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": true
+    }
+  },
+  "adre:22": {
+    "test_id": "adre",
+    "question_id": 22,
+    "subject": "Polity",
+    "parent_topic": "Autonomous governance",
+    "microtopic": "Sixth Schedule tribal administration",
+    "primary_concept": "Sixth Schedule tribal administration",
+    "secondary_concepts": "Read Fifth and Sixth Schedule provisions and autonomous councils",
+    "reading": "Read Fifth and Sixth Schedule provisions and autonomous councils",
+    "recall": "Build a state–schedule–council powers comparison",
+    "practice": "Attempt up to 8 related source-checked questions (where available), then explain errors; use a standard textbook exercise if coverage is insufficient.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "POL-M055",
+        "file": "polity",
+        "title": "Sixth Schedule & Autonomous District Councils",
+        "taxonomy_id": "POL-T18"
+      },
+      {
+        "id": "POL-M066",
+        "file": "polity",
+        "title": "Assam Sixth Schedule, Autonomous Councils & ILP",
+        "taxonomy_id": "POL-T23"
+      }
+    ],
+    "practice_ids": [
+      "pre-jdo-25-q40",
+      "pre-ado-25-q15",
+      "pre-je-soil-25-q58",
+      "pre-je-phe-25-q54",
+      "pre-je-fishery-25-q37",
+      "pre-je-fishery-25-q69",
+      "pre-jm-apdcl-23-q45",
+      "pre-2025-q27",
+      "pre-cce-2018-q13",
+      "pre-cce-2013-q4",
+      "pre-cce-2013-q56",
+      "pre-cce-2001-q12"
+    ],
+    "source_reference": "ADRE supplied diagnostic PDF, Q22 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": true
+    }
+  },
+  "adre:23": {
+    "test_id": "adre",
+    "question_id": 23,
+    "subject": "Polity",
+    "parent_topic": "Fundamental Rights",
+    "microtopic": "Constitutional writ of prohibition",
+    "primary_concept": "Constitutional writ of prohibition",
+    "secondary_concepts": "Study five constitutional writs and when courts issue them",
+    "reading": "Study five constitutional writs and when courts issue them",
+    "recall": "Use five short scenarios to identify the correct writ",
+    "practice": "Attempt up to 8 related source-checked questions (where available), then explain errors; use a standard textbook exercise if coverage is insufficient.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "POL-M019",
+        "file": "polity",
+        "title": "Constitutional Remedies & Writs (Arts. 32–35)",
+        "taxonomy_id": "POL-T07"
+      }
+    ],
+    "practice_ids": [
+      "pre-vo-bvo-26-q59",
+      "pre-je-03-2026-q48",
+      "pre-ado-25-q68",
+      "pre-asst-architect-25-q86",
+      "pre-asst-architect-25-q88",
+      "pre-je-phe-25-q47",
+      "pre-je-phe-25-q49",
+      "pre-2023-q15",
+      "pre-2022-q30",
+      "pre-2022-q48",
+      "pre-cce-2011-q1"
+    ],
+    "source_reference": "ADRE supplied diagnostic PDF, Q23 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": true
+    }
+  },
+  "adre:24": {
+    "test_id": "adre",
+    "question_id": 24,
+    "subject": "Polity",
+    "parent_topic": "Judiciary",
+    "microtopic": "Article 142 and complete justice",
+    "primary_concept": "Article 142 and complete justice",
+    "secondary_concepts": "Read Supreme Court constitutional powers, Articles 136, 137 and 142",
+    "reading": "Read Supreme Court constitutional powers, Articles 136, 137 and 142",
+    "recall": "Compare appeal, review and complete justice using examples",
+    "practice": "Attempt up to 8 related source-checked questions (where available), then explain errors; use a standard textbook exercise if coverage is insufficient.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "POL-M047",
+        "file": "polity",
+        "title": "Jurisdiction, Judicial Review, PIL & Landmark Cases",
+        "taxonomy_id": "POL-T16"
+      }
+    ],
+    "practice_ids": [
+      "pre-je-03-2026-q51",
+      "pre-2024-q47"
+    ],
+    "source_reference": "ADRE supplied diagnostic PDF, Q24 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": true
+    }
+  },
+  "adre:25": {
+    "test_id": "adre",
+    "question_id": 25,
+    "subject": "Polity",
+    "parent_topic": "Constitutional design",
+    "microtopic": "Directive Principles and borrowed sources",
+    "primary_concept": "Directive Principles and borrowed sources",
+    "secondary_concepts": "Read DPSP origin, constitutional provisions and distinction from enforceable rights",
+    "reading": "Read DPSP origin, constitutional provisions and distinction from enforceable rights",
+    "recall": "Create borrowed features and DPSP classification cards",
+    "practice": "Attempt up to 8 related source-checked questions (where available), then explain errors; use a standard textbook exercise if coverage is insufficient.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "POL-M020",
+        "file": "polity",
+        "title": "Directive Principles of State Policy (Arts. 36–51)",
+        "taxonomy_id": "POL-T08"
+      },
+      {
+        "id": "POL-M008",
+        "file": "polity",
+        "title": "Salient Features & Borrowed Sources",
+        "taxonomy_id": "POL-T04"
+      }
+    ],
+    "practice_ids": [
+      "pre-ast-geologist-26-q1",
+      "pre-lmi-fpca-25-q1",
+      "pre-lmi-fpca-25-q41",
+      "pre-inspt-of-schools-25-q28",
+      "pre-adci-25-q2",
+      "pre-ado-25-q12",
+      "pre-ado-25-q64",
+      "pre-asst-architect-25-q79",
+      "pre-jaa-25-q56",
+      "pre-je-soil-25-q74",
+      "pre-aao-apdcl-24-q5",
+      "pre-jipro-23-q56",
+      "pre-urban-tech-23-q21",
+      "pre-2024-q41",
+      "pre-2022-q26",
+      "pre-cce-2014-q53",
+      "pre-cce-2014-q69",
+      "pre-cce-2013-q3",
+      "pre-cce-2006-q5",
+      "pre-cce-2006-q13"
+    ],
+    "source_reference": "ADRE supplied diagnostic PDF, Q25 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": true
+    }
+  },
+  "adre:26": {
+    "test_id": "adre",
+    "question_id": 26,
+    "subject": "History",
+    "parent_topic": "Early medieval India",
+    "microtopic": "Aihole inscription and Chalukyas",
+    "primary_concept": "Aihole inscription and Chalukyas",
+    "secondary_concepts": "Study Chalukya dynasty, Pulakeshin II and Ravikirti's inscription",
+    "reading": "Study Chalukya dynasty, Pulakeshin II and Ravikirti's inscription",
+    "recall": "Match inscriptions and dynasties using a chronology table",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "HIS-M011",
+        "file": "history",
+        "title": "Post-Gupta North & South — Pushyabhuti (Harsha), Pallavas, Chalukyas & Kadambas",
+        "taxonomy_id": "HIS-T05"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q26 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "adre:27": {
+    "test_id": "adre",
+    "question_id": 27,
+    "subject": "History",
+    "parent_topic": "Ancient religions",
+    "microtopic": "Buddhist councils",
+    "primary_concept": "Buddhist councils",
+    "secondary_concepts": "Study four Buddhist councils, patronage, locations and sects",
+    "reading": "Study four Buddhist councils, patronage, locations and sects",
+    "recall": "Build council–place–ruler–outcome table",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "HIS-M005",
+        "file": "history",
+        "title": "Buddhism — Life, Teachings, Councils, Sects & Literature",
+        "taxonomy_id": "HIS-T03"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q27 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "adre:28": {
+    "test_id": "adre",
+    "question_id": 28,
+    "subject": "History",
+    "parent_topic": "Colonial administration",
+    "microtopic": "Ilbert Bill controversy",
+    "primary_concept": "Ilbert Bill controversy",
+    "secondary_concepts": "Study Lord Ripon's reforms and colonial judicial discrimination",
+    "reading": "Study Lord Ripon's reforms and colonial judicial discrimination",
+    "recall": "Summarise proposed change, opposition and compromise",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "HIS-M025",
+        "file": "history",
+        "title": "Governor-Generals & Viceroys — Key Policies, Reforms & Controversies",
+        "taxonomy_id": "HIS-T14"
+      },
+      {
+        "id": "HIS-M027",
+        "file": "history",
+        "title": "Press, Education, Civil Services, Judiciary & Police Commissions",
+        "taxonomy_id": "HIS-T14"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q28 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "adre:29": {
+    "test_id": "adre",
+    "question_id": 29,
+    "subject": "History",
+    "parent_topic": "Social reform",
+    "microtopic": "Jyotiba Phule and Satyashodhak Samaj",
+    "primary_concept": "Jyotiba Phule and Satyashodhak Samaj",
+    "secondary_concepts": "Study 19th-century social reform movements and anti-caste educational efforts",
+    "reading": "Study 19th-century social reform movements and anti-caste educational efforts",
+    "recall": "Compare organisation, founder, year and purpose",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "HIS-M030",
+        "file": "history",
+        "title": "Socio-Religious & Caste Reform Movements (Brahmo, Arya, Satyashodhak, Aligarh, etc.)",
+        "taxonomy_id": "HIS-T16"
+      }
+    ],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q29 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": false
+    }
+  },
+  "adre:30": {
+    "test_id": "adre",
+    "question_id": 30,
+    "subject": "Assam History",
+    "parent_topic": "Colonial transition",
+    "microtopic": "Treaty of Yandabo",
+    "primary_concept": "Treaty of Yandabo",
+    "secondary_concepts": "Burmese invasions, Anglo-Burmese War and treaty consequences",
+    "reading": "Gait, A History of Assam; Burmese invasions, Anglo-Burmese War and treaty consequences",
+    "recall": "Make a timeline of Assam's transition to British administration",
+    "practice": "Solve the linked, source-audited curated Assam History MCQs (not PYQs); explain each incorrect answer and revise the chapter.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [
+      {
+        "id": "HIS-M047",
+        "file": "history",
+        "title": "Moamoria Rebellion, Burmese Invasions, Treaty of Yandabo (1826) & British Administration",
+        "taxonomy_id": "HIS-T26"
+      }
+    ],
+    "practice_ids": [
+      "SS-AH-000183",
+      "SS-AH-000188"
+    ],
+    "source_reference": "ADRE supplied diagnostic PDF, Q30 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": true,
+      "practice": true
+    }
+  },
+  "adre:31": {
+    "test_id": "adre",
+    "question_id": 31,
+    "subject": "Quantitative Aptitude",
+    "parent_topic": "Arithmetic",
+    "microtopic": "Ratios and unit conversion",
+    "primary_concept": "Ratios and unit conversion",
+    "secondary_concepts": "Study equivalent units, simplification and ratio comparison in a standard aptitude book",
+    "reading": "Study equivalent units, simplification and ratio comparison in a standard aptitude book",
+    "recall": "Convert hours to minutes first; solve five mixed-unit ratios",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q31 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:32": {
+    "test_id": "adre",
+    "question_id": 32,
+    "subject": "Quantitative Aptitude",
+    "parent_topic": "Commercial mathematics",
+    "microtopic": "Simple interest",
+    "primary_concept": "Simple interest",
+    "secondary_concepts": "rearrange for each unknown",
+    "reading": "Study principal, rate, time and SI=PRT/100; rearrange for each unknown",
+    "recall": "Solve five variable-missing simple-interest calculations and check units",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q32 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:33": {
+    "test_id": "adre",
+    "question_id": 33,
+    "subject": "Quantitative Aptitude",
+    "parent_topic": "Number properties",
+    "microtopic": "Indices and exponents",
+    "primary_concept": "Indices and exponents",
+    "secondary_concepts": "Study laws of exponents, same-base equations and inverse powers",
+    "reading": "Study laws of exponents, same-base equations and inverse powers",
+    "recall": "Rewrite values using a common base and solve five equations",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q33 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:34": {
+    "test_id": "adre",
+    "question_id": 34,
+    "subject": "Quantitative Aptitude",
+    "parent_topic": "Probability",
+    "microtopic": "Single-event probability",
+    "primary_concept": "Single-event probability",
+    "secondary_concepts": "Study equally likely outcomes and favourable outcomes over total outcomes",
+    "reading": "Study equally likely outcomes and favourable outcomes over total outcomes",
+    "recall": "Draw sample spaces for bag, coin and dice problems",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q34 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:35": {
+    "test_id": "adre",
+    "question_id": 35,
+    "subject": "Quantitative Aptitude",
+    "parent_topic": "Mensuration",
+    "microtopic": "Square diagonal and area",
+    "primary_concept": "Square diagonal and area",
+    "secondary_concepts": "Study square side, diagonal, area and Pythagoras theorem",
+    "reading": "Study square side, diagonal, area and Pythagoras theorem",
+    "recall": "Derive area from diagonal and solve five reverse-formula problems",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q35 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:36": {
+    "test_id": "adre",
+    "question_id": 36,
+    "subject": "Quantitative Aptitude",
+    "parent_topic": "Commercial mathematics",
+    "microtopic": "Compound interest and frequency",
+    "primary_concept": "Compound interest and frequency",
+    "secondary_concepts": "Study amount formula, compounding periods and annual-to-periodic rate conversion",
+    "reading": "Study amount formula, compounding periods and annual-to-periodic rate conversion",
+    "recall": "Compare annual and half-yearly calculations on the same principal",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q36 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:37": {
+    "test_id": "adre",
+    "question_id": 37,
+    "subject": "Quantitative Aptitude",
+    "parent_topic": "Commercial mathematics",
+    "microtopic": "Markup, discount and profit",
+    "primary_concept": "Markup, discount and profit",
+    "secondary_concepts": "sequential percentage changes",
+    "reading": "Study cost, marked and selling price; sequential percentage changes",
+    "recall": "Use cost price 100 as base and practise markup-discount sequences",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q37 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:38": {
+    "test_id": "adre",
+    "question_id": 38,
+    "subject": "Quantitative Aptitude",
+    "parent_topic": "Speed and distance",
+    "microtopic": "Boats and streams",
+    "primary_concept": "Boats and streams",
+    "secondary_concepts": "Study upstream/downstream speeds and half-difference formula",
+    "reading": "Study upstream/downstream speeds and half-difference formula",
+    "recall": "Set up two speed equations and solve five boat-stream problems",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q38 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:39": {
+    "test_id": "adre",
+    "question_id": 39,
+    "subject": "Quantitative Aptitude",
+    "parent_topic": "Number system",
+    "microtopic": "Non-negative remainders",
+    "primary_concept": "Non-negative remainders",
+    "secondary_concepts": "Study Euclidean division, negative dividends and 0≤remainder<divisor",
+    "reading": "Study Euclidean division, negative dividends and 0≤remainder<divisor",
+    "recall": "Verify a=q×d+r for five positive and negative dividends",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q39 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:40": {
+    "test_id": "adre",
+    "question_id": 40,
+    "subject": "Quantitative Aptitude",
+    "parent_topic": "Number system",
+    "microtopic": "HCF, LCM and ratios",
+    "primary_concept": "HCF, LCM and ratios",
+    "secondary_concepts": "Study coprime ratio factors, HCF and LCM relationships",
+    "reading": "Study coprime ratio factors, HCF and LCM relationships",
+    "recall": "Express numbers as ak and bk and check product=HCF×LCM",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q40 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:41": {
+    "test_id": "adre",
+    "question_id": 41,
+    "subject": "Logical Reasoning",
+    "parent_topic": "Series",
+    "microtopic": "Quadratic numerical sequences",
+    "primary_concept": "Quadratic numerical sequences",
+    "secondary_concepts": "Study first and second differences and product patterns",
+    "reading": "Study first and second differences and product patterns",
+    "recall": "Generate three series and infer missing terms by differences",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q41 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:42": {
+    "test_id": "adre",
+    "question_id": 42,
+    "subject": "Logical Reasoning",
+    "parent_topic": "Coding-decoding",
+    "microtopic": "Alphabet positions and word sums",
+    "primary_concept": "Alphabet positions and word sums",
+    "secondary_concepts": "Study A=1 to Z=26 and sum-of-letter coding",
+    "reading": "Study A=1 to Z=26 and sum-of-letter coding",
+    "recall": "Encode ten words and solve reverse-code examples",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q42 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:43": {
+    "test_id": "adre",
+    "question_id": 43,
+    "subject": "Logical Reasoning",
+    "parent_topic": "Classification",
+    "microtopic": "Geographic odd-one-out properties",
+    "primary_concept": "Geographic odd-one-out properties",
+    "secondary_concepts": "Study category selection and identify the common geographic feature",
+    "reading": "Study category selection and identify the common geographic feature",
+    "recall": "Explain the common property before selecting each odd item",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q43 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:44": {
+    "test_id": "adre",
+    "question_id": 44,
+    "subject": "Logical Reasoning",
+    "parent_topic": "Direction sense",
+    "microtopic": "Orthogonal movement and distance",
+    "primary_concept": "Orthogonal movement and distance",
+    "secondary_concepts": "Study compass directions, coordinate diagrams and Pythagoras",
+    "reading": "Study compass directions, coordinate diagrams and Pythagoras",
+    "recall": "Draw movement paths and calculate displacement versus distance",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q44 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:45": {
+    "test_id": "adre",
+    "question_id": 45,
+    "subject": "Logical Reasoning",
+    "parent_topic": "Sequencing",
+    "microtopic": "Logical stages and life cycle",
+    "primary_concept": "Logical stages and life cycle",
+    "secondary_concepts": "Study process ordering and prerequisite relations",
+    "reading": "Study process ordering and prerequisite relations",
+    "recall": "Arrange five biological or everyday process sequences",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q45 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:46": {
+    "test_id": "adre",
+    "question_id": 46,
+    "subject": "Logical Reasoning",
+    "parent_topic": "Coding-decoding",
+    "microtopic": "Letter-to-number substitution",
+    "primary_concept": "Letter-to-number substitution",
+    "secondary_concepts": "Study direct alphabet-number correspondence without arithmetic assumptions",
+    "reading": "Study direct alphabet-number correspondence without arithmetic assumptions",
+    "recall": "Decode and encode five unfamiliar words",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q46 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:47": {
+    "test_id": "adre",
+    "question_id": 47,
+    "subject": "Logical Reasoning",
+    "parent_topic": "Series",
+    "microtopic": "Paired alphabetical sequences",
+    "primary_concept": "Paired alphabetical sequences",
+    "secondary_concepts": "Study forward and backward alphabet patterns in parallel",
+    "reading": "Study forward and backward alphabet patterns in parallel",
+    "recall": "Generate next pairs using two independently tracked sequences",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q47 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:48": {
+    "test_id": "adre",
+    "question_id": 48,
+    "subject": "Logical Reasoning",
+    "parent_topic": "Ranking",
+    "microtopic": "Relative position from opposite ends",
+    "primary_concept": "Relative position from opposite ends",
+    "secondary_concepts": "Study total-left-right relation and inclusive counting",
+    "reading": "Study total-left-right relation and inclusive counting",
+    "recall": "Draw rows and calculate opposite-end ranks in five examples",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q48 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:49": {
+    "test_id": "adre",
+    "question_id": 49,
+    "subject": "Logical Reasoning",
+    "parent_topic": "Calendar",
+    "microtopic": "Weekday cycles",
+    "primary_concept": "Weekday cycles",
+    "secondary_concepts": "Study modulo seven and weekday shifts",
+    "reading": "Study modulo seven and weekday shifts",
+    "recall": "Reduce day gaps modulo seven and solve five calendar questions",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q49 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:50": {
+    "test_id": "adre",
+    "question_id": 50,
+    "subject": "Logical Reasoning",
+    "parent_topic": "Spatial reasoning",
+    "microtopic": "Opposite faces of a standard die",
+    "primary_concept": "Opposite faces of a standard die",
+    "secondary_concepts": "Study standard die opposite-face pairs and spatial constraints",
+    "reading": "Study standard die opposite-face pairs and spatial constraints",
+    "recall": "Sketch cube nets and identify opposite pairs",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q50 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:51": {
+    "test_id": "adre",
+    "question_id": 51,
+    "subject": "English",
+    "parent_topic": "Vocabulary",
+    "microtopic": "Spelling patterns",
+    "primary_concept": "Spelling patterns",
+    "secondary_concepts": "Study common doubled consonants and confusing spellings in a standard grammar text",
+    "reading": "Study common doubled consonants and confusing spellings in a standard grammar text",
+    "recall": "Make a spelling error list and cover-write-check ten words",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q51 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:52": {
+    "test_id": "adre",
+    "question_id": 52,
+    "subject": "English",
+    "parent_topic": "Vocabulary",
+    "microtopic": "Collective nouns",
+    "primary_concept": "Collective nouns",
+    "secondary_concepts": "Study collective nouns for people, animals and objects",
+    "reading": "Study collective nouns for people, animals and objects",
+    "recall": "Make flashcards and use ten collective nouns in sentences",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q52 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:53": {
+    "test_id": "adre",
+    "question_id": 53,
+    "subject": "English",
+    "parent_topic": "Grammar",
+    "microtopic": "Prepositions of medium and instrument",
+    "primary_concept": "Prepositions of medium and instrument",
+    "secondary_concepts": "Study preposition 'in' for ink and 'with' for instruments",
+    "reading": "Study preposition 'in' for ink and 'with' for instruments",
+    "recall": "Complete ten sentence gaps and explain the selected preposition",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q53 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:54": {
+    "test_id": "adre",
+    "question_id": 54,
+    "subject": "English",
+    "parent_topic": "Reading comprehension",
+    "microtopic": "Central idea and causal paradox",
+    "primary_concept": "Central idea and causal paradox",
+    "secondary_concepts": "Read the supplied passage and study argument structure, contrast and central claim",
+    "reading": "Read the supplied passage and study argument structure, contrast and central claim",
+    "recall": "Summarise the passage in one sentence; eliminate options that capture only one side",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q54 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  },
+  "adre:55": {
+    "test_id": "adre",
+    "question_id": 55,
+    "subject": "English",
+    "parent_topic": "Reading comprehension",
+    "microtopic": "Argument weakening and assumptions",
+    "primary_concept": "Argument weakening and assumptions",
+    "secondary_concepts": "Read the supplied passage and study evidence, assumption and counterexample",
+    "reading": "Read the supplied passage and study evidence, assumption and counterexample",
+    "recall": "Identify the key premise and construct a counterexample that directly weakens it",
+    "practice": "Use the reading and recall activities above, then solve 5–10 relevant textbook exercises or self-generated recall prompts; no verified matched practice set is presently available.",
+    "proficiency_check": "Explain the concept without notes and solve a fresh example; aim for at least 80% on a suitable practice set before increasing speed.",
+    "recall_modules": [],
+    "practice_ids": [],
+    "source_reference": "ADRE supplied diagnostic PDF, Q55 and recall solution",
+    "source_question_id": null,
+    "mapping_confidence": "manual topic mapping; related modules may be broader than this question",
+    "resource_availability": {
+      "recall": false,
+      "practice": false
+    }
+  }
+}

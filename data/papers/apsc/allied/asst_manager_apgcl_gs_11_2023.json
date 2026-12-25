@@ -1,0 +1,113 @@
+{
+  "paperId": "apsc-asst-manager-apgcl-gs-11-2023",
+  "authority": "APSC",
+  "exam": "Assistant Manager – APGCL",
+  "year": 2023,
+  "paper": "General Studies / General Knowledge",
+  "series": "A",
+  "session": null,
+  "durationSec": 7200,
+  "totalQuestions": 100,
+  "maximumMarks": 100,
+  "positiveMarks": 1.0,
+  "negativeMarks": null,
+  "source": "Asst_Manager_APGCL_GS_11_2023(1).pdf",
+  "sourceSha256": "781df92bc0e62597d1a47fae3bf0fe04007c654f0312d4bb747b146fe7bc354b",
+  "status": "review_pending",
+  "answerKeyStatus": "not_independently_verified",
+  "matchedCount": 7,
+  "candidateCount": 11,
+  "mode": "apsc_mode",
+  "questions": [
+    {
+      "position": 76,
+      "questionId": "pre-am-apgcl-23-q76",
+      "sourcePage": 12,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.72,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 77,
+      "questionId": "pre-am-apgcl-23-q77",
+      "sourcePage": 13,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.8,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 81,
+      "questionId": "pre-am-apgcl-23-q81",
+      "sourcePage": 14,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.92,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 82,
+      "questionId": "pre-am-apgcl-23-q82",
+      "sourcePage": 14,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.72,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 85,
+      "questionId": "pre-am-apgcl-23-q85",
+      "sourcePage": 15,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 87,
+      "questionId": "pre-am-apgcl-23-q87",
+      "sourcePage": 15,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 88,
+      "questionId": "pre-am-apgcl-23-q88",
+      "sourcePage": 15,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 89,
+      "questionId": "pre-am-apgcl-23-q89",
+      "sourcePage": 16,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 92,
+      "questionId": "pre-am-apgcl-23-q92",
+      "sourcePage": 16,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 94,
+      "questionId": "pre-am-apgcl-23-q94",
+      "sourcePage": 17,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.75,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 98,
+      "questionId": "pre-am-apgcl-23-q98",
+      "sourcePage": 18,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.9,
+      "optionOrderStatus": "needs_review"
+    }
+  ],
+  "notes": "Draft only. Existing question numbers and OCR stem evidence are candidate positions, not certified original sequence or option order. Source-specific answer keys, marking, metadata and missing positions require review.",
+  "metadataVerification": "provisional_from_filename_and_cover_OCR"
+}

@@ -1,0 +1,3917 @@
+[
+  {
+    "q": {
+      "n": 1,
+      "stem": "\u2018\u2019Rapid Financing Instrument\u2019\u2019 and \u2018\u2019Rapid Credit Facility\u2019\u2019 are related to the provisions of lending by which one of the following?",
+      "options": {
+        "A": "Asian Development Bank",
+        "B": "International Monetary Fund",
+        "C": "United Nations Environment Programme Finance Initiative",
+        "D": "World Bank"
+      },
+      "answer": "B",
+      "page": 1,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-2344",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-2344"
+      ],
+      [
+        0.444,
+        "upsc-pre-1448"
+      ],
+      [
+        0.419,
+        "upsc-pre-719"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 2,
+      "stem": "With reference to the Indian economy, consider the following statements: 1. An increase in Nominal Effective Exchange Rate (NEER) indicates the appreciation of rupee. 2. An increase in the Real Effective Exchange Rate (REER) indicates an improvement in trade competitiveness. 3. An increasing trend in domestic inflation relative to inflation in other countries is likely to cause an increasing divergence between NEER and REER. Which of the above statements are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "C",
+      "page": 1,
+      "optionCount": 4
+    },
+    "ratio": 0.9828571428571429,
+    "id": "upsc-pre-391",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.983,
+        "upsc-pre-391"
+      ],
+      [
+        0.316,
+        "upsc-pre-1132"
+      ],
+      [
+        0.309,
+        "upsc-pre-1238"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 3,
+      "stem": "With reference to the Indian economy, consider the following statements: 1. If the inflation is too high, Reserve Bank of India (RBI) is likely to buy government securities. 2. If the rupee is rapidly depreciating, RBI is likely to sell dollars in the market. 3. If interest rates in the USA or European Union were to fall, that is likely to induce RBI to buy dollars. Which of the statements given above are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "B",
+      "page": 2,
+      "optionCount": 4
+    },
+    "ratio": 0.995475113122172,
+    "id": "upsc-pre-392",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.995,
+        "upsc-pre-392"
+      ],
+      [
+        0.402,
+        "upsc-pre-1238"
+      ],
+      [
+        0.399,
+        "upsc-pre-1823"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 4,
+      "stem": "With reference to the \u201cG20 Common Framework\u201d, consider the following statements : 1. It is an initiative endorsed by the G20 together with the Paris Club. 2. It is an initiative to support Low Income Countries with unsustainable debt. Which of the statements given above is/are correct?",
+      "options": {
+        "A": "1 only",
+        "B": "2 only",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "answer": "C",
+      "page": 3,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-2345",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-2345"
+      ],
+      [
+        0.465,
+        "upsc-pre-1132"
+      ],
+      [
+        0.403,
+        "upsc-pre-1526"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 5,
+      "stem": "With reference to the Indian economy, what are the advantages of \u201cInflation-Indexed Bonds (IIBs)\u201d? 1. Government can reduce the coupon rates on its borrowing by way of IIBs. 2. IIBs provide protection to the investors from uncertainty regarding inflation. 3. The interest received as well as capital gains on IIBs are not taxable. Which of the statements given above are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "A",
+      "page": 4,
+      "optionCount": 4
+    },
+    "ratio": 0.9901639344262295,
+    "id": "upsc-pre-504",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.99,
+        "upsc-pre-504"
+      ],
+      [
+        0.338,
+        "upsc-pre-1132"
+      ],
+      [
+        0.336,
+        "upsc-pre-1424"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 6,
+      "stem": "With reference to foreign-owned e-commerce firms operating in India, which of the following statements is/are correct? 1. They can sell their own goods in addition to offering their platforms as market-places. 2. The degree to which they can own big sellers on their platforms is limited. Select the correct answer using the code given below:",
+      "options": {
+        "A": "1 only",
+        "B": "2 only",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "answer": "B",
+      "page": 5,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-446",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": true,
+    "approved": false,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-446"
+      ],
+      [
+        0.392,
+        "upsc-pre-2267"
+      ],
+      [
+        0.345,
+        "upsc-pre-264"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 7,
+      "stem": "Which of the following activities constitute real sector in the economy? 1. Farmers harvesting their crops 2. Textile mills converting raw cotton into fabrics 3. A commercial bank lending money to a trading company 4. A corporate body issuing Rupee Denominated Bonds overseas Select the correct answer using the code given below:",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2, 3 and 4 only",
+        "C": "1, 3 and 4 only",
+        "D": "1,2, 3 and 4"
+      },
+      "answer": "A",
+      "page": 5,
+      "optionCount": 4
+    },
+    "ratio": 0.9945155393053017,
+    "id": "upsc-pre-447",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.995,
+        "upsc-pre-447"
+      ],
+      [
+        0.436,
+        "upsc-pre-2267"
+      ],
+      [
+        0.364,
+        "upsc-pre-1526"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 8,
+      "stem": "Which one of the following situations best reflects \u201cIndirect Transfers\u201d often talked about in media recently with reference to India?",
+      "options": {
+        "A": "An Indian company investing in a foreign enterprise and paying taxes to the foreign country on the profits arising out of its investment",
+        "B": "A foreign company investing in India and paying taxes to the country of its base on the profits arising out of its investment",
+        "C": "An Indian company purchases tangible assets in a foreign country and sells such assets after their value increases and transfers the proceeds to India",
+        "D": "A foreign company transfers shares and such shares derive their substantial value from assets located in India."
+      },
+      "answer": "D",
+      "page": 6,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-417",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": false,
+    "conflict": false,
+    "approved": false,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-417"
+      ],
+      [
+        0.646,
+        "upsc-pre-2205"
+      ],
+      [
+        0.509,
+        "upsc-pre-1522"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 9,
+      "stem": "With reference to the expenditure made by an organization or a company, which of the following statements is/are correct? 1. Acquiring new technology is capital expenditure. 2. Debt financing is considered capital expenditure, while equity financing is considered revenue expenditure. Select the correct answer using the code given below:",
+      "options": {
+        "A": "1 only",
+        "B": "2 only",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "answer": "A",
+      "page": 7,
+      "optionCount": 4
+    },
+    "ratio": 0.9982238010657194,
+    "id": "upsc-pre-523",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.998,
+        "upsc-pre-523"
+      ],
+      [
+        0.408,
+        "upsc-pre-2267"
+      ],
+      [
+        0.341,
+        "upsc-pre-264"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 10,
+      "stem": "With reference to the Indian economy, consider the following statements: 1. A share of the household financial savings goes towards government borrowings. 2. Dated securities issued at market-related rates in auctions form a large component of internal debt. Which of the above statements are correct?",
+      "options": {
+        "A": "1 only",
+        "B": "2 only",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "answer": "C",
+      "page": 8,
+      "optionCount": 4
+    },
+    "ratio": 0.956,
+    "id": "upsc-pre-560",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.956,
+        "upsc-pre-560"
+      ],
+      [
+        0.416,
+        "upsc-pre-1238"
+      ],
+      [
+        0.414,
+        "upsc-pre-1132"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 11,
+      "stem": "Consider the following statements: 1. Pursuant to the report of H.N. Sanyal Committee, the Contempt of Courts Act, 1971 was passed. 2.The Constitution of India empowers the supreme court and High court to punish for contempt of themselves. 3. The Constitution of India defines Civil Contempt and Criminal Contempt. 4. In India, the Parliament is vested with the powers to make laws on Contempt of Court. Which of the statements given above is/are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "1, 2 and 4",
+        "C": "3 and 4 only",
+        "D": "3 only"
+      },
+      "answer": "B",
+      "page": 9,
+      "optionCount": 4
+    },
+    "ratio": 0.9257142857142857,
+    "id": "upsc-pre-194",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.926,
+        "upsc-pre-194"
+      ],
+      [
+        0.337,
+        "upsc-pre-2343"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 12,
+      "stem": "With reference to India, consider the following statements: 1. Government law officers and legal firms are recognized as advocates, but corporate lawyers and patent attorneys are excluded from recognition as advocates. 2. Bar Councils have the power to lay down the rules relating to legal education and recognition of law colleges. Which of the statements given above is/are correct?",
+      "options": {
+        "A": "1 only",
+        "B": "2 only",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "answer": "B",
+      "page": 10,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-192",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-192"
+      ],
+      [
+        0.405,
+        "upsc-pre-1132"
+      ],
+      [
+        0.404,
+        "upsc-pre-1238"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 13,
+      "stem": "Consider the following statements: 1. A bill amending the Constitution requires a prior recommendation of the President of India. 2. When a Constitution Amendment Bill is presented to the President of India, it is obligatory for the President of India to give his/her assent. 3. A Constitution Amendment Bill must be passed by a special majority and there is no provision for Joint Sitting. Which of the statements given above are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "B",
+      "page": 10,
+      "optionCount": 4
+    },
+    "ratio": 0.88,
+    "id": "upsc-pre-77",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.88,
+        "upsc-pre-77"
+      ],
+      [
+        0.349,
+        "upsc-pre-2343"
+      ],
+      [
+        0.319,
+        "upsc-pre-1449"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 14,
+      "stem": "Consider the following statements: 1. The Constitution of India classifies the ministers into four ranks viz. Cabinet Minister, Minister of State with Independent Charge, Minister of State and Deputy Minister. 2. The total number of ministers in the Union Government, including the Prime Minister, shall not exceed 15 percent of the total number of members in the Lok Sabha. Which of the statements given above is/are correct?",
+      "options": {
+        "A": "1 only",
+        "B": "2 only",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "answer": "B",
+      "page": 11,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-128",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-128"
+      ],
+      [
+        0.359,
+        "upsc-pre-1424"
+      ],
+      [
+        0.313,
+        "upsc-pre-1132"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 15,
+      "stem": "Which of the following is/are the exclusive power(s) of Lok Sabha? 1. To ratify the declaration of Emergency 2. To pass a motion of no-confidence against the Council of Ministers 3. To impeach the President of India Select the correct answer using the code given below:",
+      "options": {
+        "A": "1 and 2",
+        "B": "2 only",
+        "C": "1 and 3",
+        "D": "3 only"
+      },
+      "answer": "B",
+      "page": 12,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-146",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-146"
+      ],
+      [
+        0.494,
+        "upsc-pre-2267"
+      ],
+      [
+        0.365,
+        "upsc-pre-1202"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 16,
+      "stem": "With reference to anti-defection law in India, consider the following statements: 1. The law specifies that a nominated legislator cannot join any political party within six months of being appointed to the House. 2. The law does not provide any time-frame within which the presiding officer has to decide a defection case. Which of the statements given above is/are correct?",
+      "options": {
+        "A": "1 only",
+        "B": "2 only",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "answer": "B",
+      "page": 13,
+      "optionCount": 4
+    },
+    "ratio": 0.9951219512195122,
+    "id": "upsc-pre-145",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.995,
+        "upsc-pre-145"
+      ],
+      [
+        0.372,
+        "upsc-pre-1238"
+      ],
+      [
+        0.363,
+        "upsc-pre-1132"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 17,
+      "stem": "Consider the following statements: 1. Attorney General of India and Solicitor General of India are the only officers of the Government who are allowed to participate in the meetings of the Parliament of India. 2. According to the Constitution of India, the Attorney General of India submits his resignation when the Government which appointed him resigns. Which of the statements given above is/are correct?",
+      "options": {
+        "A": "1 only",
+        "B": "2 only",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "answer": "D",
+      "page": 13,
+      "optionCount": 4
+    },
+    "ratio": 0.9955555555555555,
+    "id": "upsc-pre-275",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.996,
+        "upsc-pre-275"
+      ],
+      [
+        0.37,
+        "upsc-pre-1526"
+      ],
+      [
+        0.327,
+        "upsc-pre-1424"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 18,
+      "stem": "With reference to the writs issued by the Courts in India, consider the following statements: 1. Mandamus will not lie against a private organization unless it is entrusted with a public duty. 2. Mandamus will not lie against a Company even though it may be a Government Company. 3. Any public minded person can be a petitioner to move the Court to obtain the writ of Quo Warranto. Which of the statements given above are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "C",
+      "page": 14,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-32",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": true,
+    "approved": false,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-32"
+      ],
+      [
+        0.35,
+        "upsc-pre-1132"
+      ],
+      [
+        0.337,
+        "upsc-pre-1238"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 19,
+      "stem": "With reference to Ayushman Bharat Digital Mission, consider the following statements: 1. Private and public hospitals must adopt it. 2. As it aims to achieve universal health coverage, every citizen of India should be part of it ultimately. 3. It has seamless portability across the country. Which of the statements given above is/are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "B",
+      "page": 15,
+      "optionCount": 4
+    },
+    "ratio": 0.9946524064171123,
+    "id": "upsc-pre-2144",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.995,
+        "upsc-pre-2144"
+      ],
+      [
+        0.428,
+        "upsc-pre-1238"
+      ],
+      [
+        0.408,
+        "upsc-pre-1132"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 20,
+      "stem": "With reference to Deputy Speaker of Lok Sabha, consider the following statements: 1. As per the Rules of Procedure and Conduct of Business in Lok Sabha, the election of Deputy Speaker shall be held on such date as the Speaker may fix. 2. There is a mandatory provision that the election of a candidate as Deputy Speaker of Lok Sabha shall be from either the principal opposition party or the ruling party. 3. The Deputy Speaker has the same power as of the Speaker when presiding over the sitting of the House and no appeal lies against his rulings. 4. The well-established parliamentary practice regarding the appointment of Deputy Speaker is that the motion is moved by the Speaker and duly seconded by the Prime Minister. Which of the statements given above are correct?",
+      "options": {
+        "A": "1 and 3 only",
+        "B": "1, 2 and 3",
+        "C": "3 and 4 only",
+        "D": "2 and 4 only"
+      },
+      "answer": "A",
+      "page": 16,
+      "optionCount": 4
+    },
+    "ratio": 0.9828571428571429,
+    "id": "upsc-pre-144",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.983,
+        "upsc-pre-144"
+      ],
+      [
+        0.302,
+        "upsc-pre-1522"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 21,
+      "stem": "Among the following crops, which one is the most important anthropogenic source of both methane and nitrous oxide?",
+      "options": {
+        "A": "Cotton",
+        "B": "Rice",
+        "C": "Sugarcane",
+        "D": "Wheat"
+      },
+      "answer": "B",
+      "page": 17,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-1707",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-1707"
+      ],
+      [
+        0.454,
+        "upsc-pre-2145"
+      ],
+      [
+        0.43,
+        "upsc-pre-1706"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 22,
+      "stem": "\u201cSystem of Rice intensification\u201d of cultivation, in which alternate wetting and drying of rice field is practised, results in: 1. Reduced seed requirement 2. Reduced methane production 3. Reduced electricity consumption Select the correct answer using the code given below:",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "D",
+      "page": 17,
+      "optionCount": 4
+    },
+    "ratio": 0.9933481152993349,
+    "id": "upsc-pre-2269",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.993,
+        "upsc-pre-2269"
+      ],
+      [
+        0.393,
+        "upsc-pre-2267"
+      ],
+      [
+        0.332,
+        "upsc-pre-1526"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 23,
+      "stem": "Which one of the following lakes of West Africa has become dry and turned into desert?",
+      "options": {
+        "A": "Lake Victoria",
+        "B": "Lake Faguibine",
+        "C": "Lake Oguta",
+        "D": "Lake Volta"
+      },
+      "answer": "B",
+      "page": 18,
+      "optionCount": 4
+    },
+    "ratio": 0.9929078014184397,
+    "id": "upsc-pre-1521",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.993,
+        "upsc-pre-1521"
+      ],
+      [
+        0.575,
+        "upsc-pre-2020"
+      ],
+      [
+        0.567,
+        "upsc-pre-2418"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 24,
+      "stem": "Gandikota canyon of South India was created by which one of the following rivers?",
+      "options": {
+        "A": "Cauvery",
+        "B": "Manjira",
+        "C": "Pennar",
+        "D": "Tungabhadra"
+      },
+      "answer": "C",
+      "page": 18,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-1448",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-1448"
+      ],
+      [
+        0.519,
+        "upsc-pre-2100"
+      ],
+      [
+        0.489,
+        "upsc-pre-719"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 25,
+      "stem": "Consider the following pairs: Sl. Peak Mountains No. 1. Namcha Barwa : Garhwal Himalaya 2. Nanda Devi : Kumaon Himalaya 3. Nokrek : Sikkim Himalaya Which of the pairs given above is/are correctly matched?",
+      "options": {
+        "A": "1 and 2",
+        "B": "2 only",
+        "C": "1 and 3",
+        "D": "3 only"
+      },
+      "answer": "B",
+      "page": 19,
+      "optionCount": 4
+    },
+    "ratio": 0.9776357827476039,
+    "id": "upsc-pre-1424",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.978,
+        "upsc-pre-1424"
+      ],
+      [
+        0.548,
+        "upsc-pre-1449"
+      ],
+      [
+        0.538,
+        "upsc-pre-1823"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 26,
+      "stem": "The term \u201cLevant\u201d often heard in the news roughly corresponds to which of the following regions?",
+      "options": {
+        "A": "Region along the eastern Mediterranean shores",
+        "B": "Region along North African shores stretching from Egypt to Morocco",
+        "C": "Region along Persian Gulf and Horn of Africa",
+        "D": "The entire coastal areas of Mediterranean Sea"
+      },
+      "answer": "A",
+      "page": 20,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-1523",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": false,
+    "conflict": false,
+    "approved": false,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-1523"
+      ],
+      [
+        0.479,
+        "upsc-pre-719"
+      ],
+      [
+        0.437,
+        "upsc-pre-2100"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 27,
+      "stem": "Consider the following countries: 1. Azerbaijan 2. Kyrgyzstan 3. Tajikistan 4. Turkmenistan 5. Uzbekistan Which of the above have borders with Afghanistan?",
+      "options": {
+        "A": "1, 2 and 5 only",
+        "B": "1, 2, 3 and 4 only",
+        "C": "3, 4 and 5 only",
+        "D": "1, 2, 3, 4 and 5"
+      },
+      "answer": "C",
+      "page": 21,
+      "optionCount": 4
+    },
+    "ratio": 0.9881422924901185,
+    "id": "upsc-pre-1527",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.988,
+        "upsc-pre-1527"
+      ],
+      [
+        0.667,
+        "upsc-pre-2346"
+      ],
+      [
+        0.464,
+        "upsc-pre-1424"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 28,
+      "stem": "With reference to India, consider the following statements: 1. Monazite is a source of rare earths. 2. Monazite contains thorium. 3. Monazite occurs naturally in the entire Indian coastal sands in India. 4. In India, Government bodies only can process or export monazite. Which of the statements given above are correct?",
+      "options": {
+        "A": "1, 2 and 3 only",
+        "B": "1, 2 and 4 only",
+        "C": "3 and 4 only",
+        "D": "1, 2, 3 and 4"
+      },
+      "answer": "B",
+      "page": 21,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-1393",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-1393"
+      ],
+      [
+        0.435,
+        "upsc-pre-1238"
+      ],
+      [
+        0.418,
+        "upsc-pre-1424"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 29,
+      "stem": "In the northern hemisphere, the longest day of the year normally occurs in the:",
+      "options": {
+        "A": "First half of the month of June",
+        "B": "Second half of the month of June",
+        "C": "First half of the month of July",
+        "D": "Second half of the month of July"
+      },
+      "answer": "B",
+      "page": 23,
+      "optionCount": 4
+    },
+    "ratio": 0.984375,
+    "id": "upsc-pre-1310",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.984,
+        "upsc-pre-1310"
+      ],
+      [
+        0.392,
+        "upsc-pre-2268"
+      ],
+      [
+        0.38,
+        "upsc-pre-1523"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 30,
+      "stem": "Consider the following pairs: Sl. Wetland/Lake Location No. 1. Hokera Wetland : Punjab 2. Renuka Wetland : Himachal Pradesh 3. Rudrasagar Lake : Tripura 4. Sasthamkotta Lake : Tamil Nadu How many pairs given above are correctly matched?",
+      "options": {
+        "A": "Only one pair",
+        "B": "Only two pairs",
+        "C": "Only three pairs",
+        "D": "All four pairs"
+      },
+      "answer": "B",
+      "page": 24,
+      "optionCount": 4
+    },
+    "ratio": 0.956989247311828,
+    "id": "upsc-pre-1823",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.957,
+        "upsc-pre-1823"
+      ],
+      [
+        0.619,
+        "upsc-pre-1449"
+      ],
+      [
+        0.572,
+        "upsc-pre-1526"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 31,
+      "stem": "Consider the following: 1. Aarogya Setu 2. COWIN 3.DigiLocker 4. DIKSHA Which of the above are built on top of open-source digital platforms?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2, 3 and 4 only",
+        "C": "1, 3 and 4 only",
+        "D": "1, 2, 3 and 4"
+      },
+      "answer": "D",
+      "page": 25,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-2145",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-2145"
+      ],
+      [
+        0.506,
+        "upsc-pre-2268"
+      ],
+      [
+        0.502,
+        "upsc-pre-2346"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 32,
+      "stem": "With reference to Web 3-0, consider the following statements: 1. Web 3.0 technology enables people to control their own data. 2. In Web 3.0 world, there can be blockchain based social networks. 3. Web 3.0 is operated by users collectively rather than a corporation. Which of the statements given above are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "D",
+      "page": 25,
+      "optionCount": 4
+    },
+    "ratio": 0.9940119760479041,
+    "id": "upsc-pre-2142",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.994,
+        "upsc-pre-2142"
+      ],
+      [
+        0.453,
+        "upsc-pre-1238"
+      ],
+      [
+        0.424,
+        "upsc-pre-1132"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 33,
+      "stem": "With reference to \"Software as a Service (SaaS)\", consider the following statements: 1. SaaS buyers can customise the user interface and can change data fields. 2. SaaS users can access their data through their mobile devices. 3. Outlook, Hotmail and Yahoo! Mail are forms of SaaS. Which of the statements given above are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "D",
+      "page": 26,
+      "optionCount": 4
+    },
+    "ratio": 0.9961832061068703,
+    "id": "upsc-pre-2143",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.996,
+        "upsc-pre-2143"
+      ],
+      [
+        0.409,
+        "upsc-pre-1238"
+      ],
+      [
+        0.396,
+        "upsc-pre-1132"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 34,
+      "stem": "Which one of the following statements best reflects the idea behind the \"Fractional Orbital Bombardment System\" often talked about in media?",
+      "options": {
+        "A": "A hypersonic missile is launched into space to counter the asteroid approaching the Earth and explode it in space.",
+        "B": "A spacecraft lands on another planet after making several orbital motions.",
+        "C": "A missile is put into a stable orbit around the Earth and deorbits over a target on the Earth.",
+        "D": "A spacecraft moves along a comet with the same speed and places a probe on its surface."
+      },
+      "answer": "C",
+      "page": 27,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-2205",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-2205"
+      ],
+      [
+        0.629,
+        "upsc-pre-417"
+      ],
+      [
+        0.562,
+        "upsc-pre-1522"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 35,
+      "stem": "Which one of the following is the context in which the term \u201cQubit\u201d is mentioned?",
+      "options": {
+        "A": "Cloud Services",
+        "B": "Quantum computing",
+        "C": "Visible light communication technologies",
+        "D": "Wireless Communication Technologies"
+      },
+      "answer": "B",
+      "page": 28,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-2174",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-2174"
+      ],
+      [
+        0.644,
+        "upsc-pre-1682"
+      ],
+      [
+        0.549,
+        "upsc-pre-1522"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 36,
+      "stem": "Consider the following communication Technologies: 1. Closed- Circuit Television 2. Radio Frequency Identification 3. Wireless Local area Network Which of the above are considered short-range devices/technologies?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "D",
+      "page": 28,
+      "optionCount": 4
+    },
+    "ratio": 0.9651474530831099,
+    "id": "upsc-pre-2146",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.965,
+        "upsc-pre-2146"
+      ],
+      [
+        0.464,
+        "upsc-pre-1527"
+      ],
+      [
+        0.435,
+        "upsc-pre-1706"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 37,
+      "stem": "Consider the following statements: 1. Biofilms can form on medical implants within human tissues. 2. Biofilms can form on food and food processing surfaces. 3. Biofilms can exhibit antibiotic resistance. Which of the statements given above are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "D",
+      "page": 29,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-2134",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-2134"
+      ],
+      [
+        0.461,
+        "upsc-pre-1424"
+      ],
+      [
+        0.385,
+        "upsc-pre-2346"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 38,
+      "stem": "Consider the following statements in respect of probiotics: 1. Probiotics are made both of bacteria and yeast. 2. The organisms in probiotics are found in foods we ingest but they do not naturally occur in our gut. 3. Probiotics help in the digestion of milk sugars. Which of the statements given above is/are correct?",
+      "options": {
+        "A": "1 only",
+        "B": "2 only",
+        "C": "1 and 3",
+        "D": "2 and 3"
+      },
+      "answer": "C",
+      "page": 30,
+      "optionCount": 4
+    },
+    "ratio": 0.96875,
+    "id": "upsc-pre-1979",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.969,
+        "upsc-pre-1979"
+      ],
+      [
+        0.406,
+        "upsc-pre-1424"
+      ],
+      [
+        0.369,
+        "upsc-pre-698"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 39,
+      "stem": "In the context of vaccines manufactured to prevent COVID-19 pandemic, consider the following statements: 1. The Serum Institute of India produced COVID-19 vaccine named Covishield using mRNA platform. 2. Sputnik V vaccine is manufactured using vector based platform. 3. COVAXIN is an inactivated pathogen based vaccine. Which of the statements given above are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "B",
+      "page": 31,
+      "optionCount": 4
+    },
+    "ratio": 0.9934640522875817,
+    "id": "upsc-pre-2098",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.993,
+        "upsc-pre-2098"
+      ],
+      [
+        0.324,
+        "upsc-pre-1424"
+      ],
+      [
+        0.321,
+        "upsc-pre-1132"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 40,
+      "stem": "If a major solar storm (solar flare) reaches the Earth, which of the following are the possible effects on the Earth? 1. GPS and navigation systems could fail. 2. Tsunamis could occur at equatorial regions. 3. Power grids could be damaged. 4. Intense auroras could occur over much of the Earth. 5. Forest fires could take place over much of the planet. 6. Orbits of the satellites could be disturbed. 7. Shortwave radio communication of the aircraft flying over polar regions could be interrupted. Select the correct answer using the code given below:",
+      "options": {
+        "A": "1, 2, 4 and 5 only",
+        "B": "2, 3, 5, 6 and 7 only",
+        "C": "1, 3, 4, 6 and 7 only",
+        "D": "1, 2, 3, 4, 5, 6 and 7"
+      },
+      "answer": "C",
+      "page": 32,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-2039",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-2039"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 41,
+      "stem": "\"Climate Action Tracker\" which monitors the emission reduction Pledges of different countries is a:",
+      "options": {
+        "A": "Database created by coalition of research organisations",
+        "B": "Wing of \u2018International Panel of Climate Change\u201d",
+        "C": "Committee under \u201cUnited Nations Framework Convention on Climate Change\u201d",
+        "D": "Agency promoted and financed by United Nations Environment Programme and World Bank"
+      },
+      "answer": "A",
+      "page": 33,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-1760",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": false,
+    "conflict": false,
+    "approved": false,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-1760"
+      ],
+      [
+        0.404,
+        "upsc-pre-1707"
+      ],
+      [
+        0.39,
+        "upsc-pre-417"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 42,
+      "stem": "Consider the following statements: 1. \u201cThe Climate Group\u201d is an international non-profit organization that drives climate action by building large networks and runs them. 2. The International Energy Agency in partnership with the Climate Group launched a global initiative \u201cEP100\u201d. 3. EP100 brings together leading companies committed to driving innovation in energy efficiency and increasing competitiveness while delivering on emission reduction goals. 4. Some Indian companies are members of EP100. 5. The International Energy Agency is the Secretariat to the \u201cUnder2 Coalition\u201d. Which of the statements given above are correct?",
+      "options": {
+        "A": "1, 2, 4 and 5",
+        "B": "1, 3 and 4 only",
+        "C": "2, 3 and 5 only",
+        "D": "1, 2, 3, 4 and 5"
+      },
+      "answer": "B",
+      "page": 33,
+      "optionCount": 4
+    },
+    "ratio": 0.9885714285714285,
+    "id": "upsc-pre-1798",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.989,
+        "upsc-pre-1798"
+      ],
+      [
+        0.32,
+        "upsc-pre-2146"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 43,
+      "stem": "\u201cIf rainforests and tropical forests are the lungs of the Earth, then surely wetlands function as its kidneys.\u201d Which one of the following functions of wetlands best reflects the above statement?",
+      "options": {
+        "A": "The water cycle in wetlands involves surface runoff, subsoil percolation and evaporation.",
+        "B": "Algae form the nutrient base upon which fish, crustaceans, molluscs, birds, reptiles and mammals thrive.",
+        "C": "Wetlands play a vital role in maintaining sedimentation balance and Soil stabilization.",
+        "D": "Aquatic plants absorb heavy metals and excess nutrients."
+      },
+      "answer": "D",
+      "page": 35,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-1629",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": false,
+    "conflict": false,
+    "approved": false,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-1629"
+      ],
+      [
+        0.495,
+        "upsc-pre-264"
+      ],
+      [
+        0.403,
+        "upsc-pre-1523"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 44,
+      "stem": "In the context of WHO Air Quality Guidelines, consider the following statements: 1. The 24-hour mean of PM2.5 should not exceed 15 \u00b5g/m3 and annual mean of PM2.5 should not exceed 5 \u00b5g/m3. 2. In a year, the highest levels of ozone pollution occur during the periods of inclement weather. 3. PM10 can penetrate the lung barrier and enter the bloodstream. 4. Excessive ozone in the air can trigger asthma. Which of the statements given above are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "1 and 4 only",
+        "C": "2, 3 and 4"
+      },
+      "answer": "B",
+      "page": 35,
+      "optionCount": 3
+    },
+    "ratio": 0.9914285714285714,
+    "id": "upsc-pre-1705",
+    "perm": null,
+    "options_exact": false,
+    "conflict": false,
+    "approved": false,
+    "top": [
+      [
+        0.991,
+        "upsc-pre-1705"
+      ],
+      [
+        0.304,
+        "upsc-pre-1449"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 45,
+      "stem": "With reference to \u201cGucchi\u201d sometimes mentioned in the news, consider the following statements: 1. It is a fungus. 2. It grows in some Himalayan forest areas. 3. It is commercially cultivated in the Himalayan foothills of north-eastern India. Which of the statements given above is/are correct?",
+      "options": {
+        "A": "1 only",
+        "B": "3 only",
+        "C": "1 and 2",
+        "D": "2 and 3"
+      },
+      "answer": "C",
+      "page": 36,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-1869",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-1869"
+      ],
+      [
+        0.448,
+        "upsc-pre-1424"
+      ],
+      [
+        0.388,
+        "upsc-pre-1526"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 46,
+      "stem": "With reference to polyethylene terephthalate, the use of which is so widespread in our daily lives, consider the following statements: 1. Its fibres can be blended with wool and cotton fibres to reinforce their properties. 2. Containers made of it can be used to store any alcoholic beverage. 3. Bottles made of it can be recycled into other products. 4. Articles made of it can be easily disposed of by incineration without causing greenhouse gas emissions. Which of the statements given above are correct?",
+      "options": {
+        "A": "1 and 3",
+        "B": "2 and 4",
+        "C": "1 and 4",
+        "D": "2 and 3"
+      },
+      "answer": "A",
+      "page": 37,
+      "optionCount": 4
+    },
+    "ratio": 0.8942857142857142,
+    "id": "upsc-pre-1734",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.894,
+        "upsc-pre-1734"
+      ],
+      [
+        0.327,
+        "upsc-pre-1238"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 47,
+      "stem": "Which of the following is not a bird?",
+      "options": {
+        "A": "Golden Mahseer",
+        "B": "Indian Nightjar",
+        "C": "Spoonbill",
+        "D": "White Ibis"
+      },
+      "answer": "A",
+      "page": 38,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-1870",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-1870"
+      ],
+      [
+        0.605,
+        "upsc-pre-2418"
+      ],
+      [
+        0.578,
+        "upsc-pre-1682"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 48,
+      "stem": "Which of the following are nitrogen-fixing plants? 1. Alfalfa 2. Amaranth 3. Chickpea 4. Clover 5. Purslane (Kulfa) 6. Spinach Select the correct answer using the code given below:",
+      "options": {
+        "A": "1, 3 and 4 only",
+        "B": "1, 3, 5 and 6 only",
+        "C": "2, 4, 5 and 6 only",
+        "D": "1, 2, 4, 5 and 6"
+      },
+      "answer": "A",
+      "page": 38,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-2267",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-2267"
+      ],
+      [
+        0.441,
+        "upsc-pre-1202"
+      ],
+      [
+        0.384,
+        "upsc-pre-2418"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 49,
+      "stem": "\u201cBiorock technology\u201d is talked about in which one of the following situations?",
+      "options": {
+        "A": "Restoration of damaged coral reefs",
+        "B": "Development of building materials using plant residues",
+        "C": "Identification of areas for exploration/extraction of shale gas",
+        "D": "Providing salt licks for wild animals in forests/protected areas"
+      },
+      "answer": "A",
+      "page": 39,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-2100",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-2100"
+      ],
+      [
+        0.519,
+        "upsc-pre-1448"
+      ],
+      [
+        0.475,
+        "upsc-pre-1682"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 50,
+      "stem": "The \u201cMiyawaki method\u201d is well known for the:",
+      "options": {
+        "A": "Promotion of commercial farming in arid and semi-arid areas",
+        "B": "Development of gardens using genetically modified flora",
+        "C": "Creation of mini forests in urban areas",
+        "D": "Harvesting wind energy on coastal areas and on sea surfaces"
+      },
+      "answer": "C",
+      "page": 40,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-1650",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-1650"
+      ],
+      [
+        0.319,
+        "upsc-pre-1871"
+      ],
+      [
+        0.308,
+        "upsc-pre-2020"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 51,
+      "stem": "In the Government of India Act 1919, the functions of Provincial Government were divided into \"Reserved\" and \"Transferred\" subjects. Which of the following were treated as \"Reserved\" subjects? 1. Administration of Justice 2. Local Self-Government 3. Land Revenue 4. Police Select the correct answer using the code given below:",
+      "options": {
+        "A": "1, 2 and 3",
+        "B": "2, 3 and 4",
+        "C": "1, 3 and 4",
+        "D": "1, 2 and 4"
+      },
+      "answer": "C",
+      "page": 40,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-840",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-840"
+      ],
+      [
+        0.45,
+        "upsc-pre-2267"
+      ],
+      [
+        0.328,
+        "upsc-pre-1238"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 52,
+      "stem": "In medieval India, the term \"Fanam\" referred to:",
+      "options": {
+        "A": "Clothing",
+        "B": "Coins",
+        "C": "Ornaments",
+        "D": "Weapons"
+      },
+      "answer": "B",
+      "page": 41,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-773",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-773"
+      ],
+      [
+        0.352,
+        "upsc-pre-1682"
+      ],
+      [
+        0.337,
+        "upsc-pre-2174"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 53,
+      "stem": "Consider the following freedom fighters: 1. Barindra Kumar Ghosh 2. Jogesh Chandra Chatterjee 3. Rash Behari Bose Who of the above was/were actively associated with the Ghadar Party?",
+      "options": {
+        "A": "3 only",
+        "B": "2 only",
+        "C": "1 and 3"
+      },
+      "answer": "D",
+      "page": 42,
+      "optionCount": 3
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-885",
+    "perm": null,
+    "options_exact": false,
+    "conflict": false,
+    "approved": false,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-885"
+      ],
+      [
+        0.496,
+        "upsc-pre-2268"
+      ],
+      [
+        0.437,
+        "upsc-pre-1449"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 54,
+      "stem": "With reference to the proposals of Cripps Mission, consider the following statements: 1. The Constituent Assembly would have members nominated by the Provincial Assemblies as well as the Princely States. 2. Any Province, which is not prepared to accept the new Constitution would have the right to sign a separate agreement with Britain regarding its future status. Which of the statements given above is/are correct?",
+      "options": {
+        "A": "1 only",
+        "B": "2 only",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "answer": "B",
+      "page": 42,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-953",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-953"
+      ],
+      [
+        0.379,
+        "upsc-pre-1132"
+      ],
+      [
+        0.356,
+        "upsc-pre-1526"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 55,
+      "stem": "With reference to Indian history, consider the following texts: 1. Nettipakarana 2. Parishishtaparvan 3. Avadanashataka 4. Trishashtilakshana Mahapurana Which of the above are Jaina texts?",
+      "options": {
+        "A": "1, 2 and 3",
+        "B": "2 and 4 only",
+        "C": "1, 3 and 4",
+        "D": "2, 3 and 4"
+      },
+      "answer": "B",
+      "page": 43,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-1132",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-1132"
+      ],
+      [
+        0.481,
+        "upsc-pre-1527"
+      ],
+      [
+        0.479,
+        "upsc-pre-2346"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 56,
+      "stem": "With reference to Indian history, consider the following pairs: Sl. Historical person Known as No. 1. Aryadeva : Jaina scholar 2. Dignaga : Buddhist scholar 3. Nathamuni : Vaishnava scholar How many pairs given above are correctly matched?",
+      "options": {
+        "A": "None of the pairs",
+        "B": "Only one pair",
+        "C": "Only two pairs",
+        "D": "All three pairs"
+      },
+      "answer": "C",
+      "page": 44,
+      "optionCount": 4
+    },
+    "ratio": 0.9868073878627969,
+    "id": "upsc-pre-1238",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.987,
+        "upsc-pre-1238"
+      ],
+      [
+        0.53,
+        "upsc-pre-698"
+      ],
+      [
+        0.503,
+        "upsc-pre-1526"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 57,
+      "stem": "With reference to Indian history, consider the following statements: 1. The first Mongol Invasion of India happened during the reign of Jalal-ud-din Khalji. 2. During the reign of Ala-ud-din Khalji, one Mongol assault marched up to Delhi and besieged the city. 3. Muhammad-bin-Tughlaq temporarily lost portions of north-west of his kingdom to Mongols. Which of the statements given above is/are correct?",
+      "options": {
+        "A": "1 and 2",
+        "B": "2 only",
+        "C": "1 and 3",
+        "D": "3 only"
+      },
+      "answer": "B",
+      "page": 45,
+      "optionCount": 4
+    },
+    "ratio": 0.9954058192955589,
+    "id": "upsc-pre-718",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.995,
+        "upsc-pre-718"
+      ],
+      [
+        0.378,
+        "upsc-pre-1132"
+      ],
+      [
+        0.351,
+        "upsc-pre-1238"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 58,
+      "stem": "With reference to Indian history, who of the following were known as \"Kulah-Daran\"?",
+      "options": {
+        "A": "Arab merchants",
+        "B": "Qalandars",
+        "C": "Persian calligraphists",
+        "D": "Sayyids"
+      },
+      "answer": "D",
+      "page": 46,
+      "optionCount": 4
+    },
+    "ratio": 0.9701492537313433,
+    "id": "upsc-pre-719",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.97,
+        "upsc-pre-719"
+      ],
+      [
+        0.524,
+        "upsc-pre-1871"
+      ],
+      [
+        0.467,
+        "upsc-pre-1682"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 59,
+      "stem": "With reference to Indian history, consider the following statements: 1. The Dutch established their factories/warehouses on the east coast on lands granted to them by Gajapati rulers. 2. Alfonso de Albuquerque captured Goa from the Bijapur Sultanate. 3. The English East India Company established a factory at Madras on a plot of land leased from a representative of the Vijayanagara empire. Which of the statements given above are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "B",
+      "page": 47,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-791",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-791"
+      ],
+      [
+        0.383,
+        "upsc-pre-1238"
+      ],
+      [
+        0.371,
+        "upsc-pre-1132"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 60,
+      "stem": "According to Kautilya\u2019s Arthashastra, which of the following are correct? 1. A person could be a slave as a result of a judicial punishment. 2. If a female slave bore her master a son, she was legally free. 3. If a son born to a female slave was fathered by her master, the son was entitled to the legal status of the master's son. Which of the statements given above are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "D",
+      "page": 47,
+      "optionCount": 4
+    },
+    "ratio": 0.9915397631133672,
+    "id": "upsc-pre-1203",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": true,
+    "approved": false,
+    "top": [
+      [
+        0.992,
+        "upsc-pre-1203"
+      ],
+      [
+        0.33,
+        "upsc-pre-1424"
+      ],
+      [
+        0.319,
+        "upsc-pre-2343"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 61,
+      "stem": "Consider the following statements: 1. Tight monetary policy of US Federal Reserve could lead to capital flight. 2. Capital flight may increase the interest cost of firms with existing External Commercial Borrowings (ECBs). 3. Devaluation of domestic currency decreases the currency risk associated with ECBs. Which of the statements given above are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "A",
+      "page": 48,
+      "optionCount": 4
+    },
+    "ratio": 0.9882352941176471,
+    "id": "upsc-pre-562",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": true,
+    "approved": false,
+    "top": [
+      [
+        0.988,
+        "upsc-pre-562"
+      ],
+      [
+        0.371,
+        "upsc-pre-1424"
+      ],
+      [
+        0.32,
+        "upsc-pre-1823"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 62,
+      "stem": "Consider the following States: 1. Andhra Pradesh 2. Kerala 3. Himachal Pradesh 4. Tripura How many of the above are generally known as tea-producing States?",
+      "options": {
+        "A": "Only one State",
+        "B": "Only two States",
+        "C": "Only three States",
+        "D": "All four States"
+      },
+      "answer": "C",
+      "page": 49,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-2268",
+    "perm": null,
+    "options_exact": false,
+    "conflict": false,
+    "approved": false,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-2268"
+      ],
+      [
+        0.531,
+        "upsc-pre-2346"
+      ],
+      [
+        0.489,
+        "upsc-pre-1823"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 63,
+      "stem": "Consider the following statements: 1. In India, credit rating agencies are regulated by Reserve Bank of India. 2. The rating agency popularly known as ICRA is a public limited company. 3. Brickwork Ratings is an Indian credit rating agency. Which of the statements given above are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "B",
+      "page": 50,
+      "optionCount": 4
+    },
+    "ratio": 0.9936305732484076,
+    "id": "upsc-pre-563",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.994,
+        "upsc-pre-563"
+      ],
+      [
+        0.39,
+        "upsc-pre-1823"
+      ],
+      [
+        0.381,
+        "upsc-pre-2343"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 64,
+      "stem": "With reference to the \u2018Banks Board Bureau (BBB), which of the following statements are correct? 1. The Governor of RBI is the Chairman of BBB. 2. BBB recommends for the selection of heads for Public Sector Banks. 3. BBB helps the Public Sector Banks in developing strategies and capital raising plans. Select the correct answer using the code given below:",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "B",
+      "page": 51,
+      "optionCount": 4
+    },
+    "ratio": 0.9120287253141831,
+    "id": "upsc-pre-561",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.912,
+        "upsc-pre-561"
+      ],
+      [
+        0.381,
+        "upsc-pre-2267"
+      ],
+      [
+        0.322,
+        "upsc-pre-2020"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 65,
+      "stem": "With reference to Convertible Bonds, consider the following statements: 1. As there is an option to exchange the bond for equity, Convertible Bonds pay a lower rate of interest. 2. The option to convert to equity affords the bondholder a degree of indexation to rising consumer prices. Which of the statements given above is/are correct?",
+      "options": {
+        "A": "1 only",
+        "B": "2 only",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "answer": "C",
+      "page": 52,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-505",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-505"
+      ],
+      [
+        0.381,
+        "upsc-pre-1132"
+      ],
+      [
+        0.374,
+        "upsc-pre-2343"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 66,
+      "stem": "Consider the following: 1. Asian Infrastructure Investment Bank 2. Missile Technology Control Regime 3. Shanghai Cooperation Organisation India is a member of which of the above?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "3 only",
+        "C": "2 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "D",
+      "page": 52,
+      "optionCount": 4
+    },
+    "ratio": 0.9966329966329966,
+    "id": "upsc-pre-2343",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.997,
+        "upsc-pre-2343"
+      ],
+      [
+        0.444,
+        "upsc-pre-1526"
+      ],
+      [
+        0.423,
+        "upsc-pre-1527"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 67,
+      "stem": "Consider the following statements: 1. Vietnam has been one of the fastest growing economies in the world in the recent years. 2. Vietnam is led by a multi-party-political system. 3. Vietnam\u2019s economic growth is linked to its integration with global supply chains and focus on exports. 4. For a long time, Vietnam\u2019s low labour costs and stable exchange rates have attracted global manufacturers. 5. Vietnam has the most productive e-service sector in the Indo-Pacific region. Which of the statements given above are correct?",
+      "options": {
+        "A": "2 and 4",
+        "B": "3 and 5",
+        "C": "1, 3 and 4",
+        "D": "1 and 2"
+      },
+      "answer": "C",
+      "page": 53,
+      "optionCount": 4
+    },
+    "ratio": 0.9914285714285714,
+    "id": "upsc-pre-2450",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.991,
+        "upsc-pre-2450"
+      ],
+      [
+        0.329,
+        "upsc-pre-1526"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 68,
+      "stem": "In India, which one of the following is responsible for maintaining price stability by controlling inflation?",
+      "options": {
+        "A": "Department of Consumer Affairs",
+        "B": "Expenditure Management Commission",
+        "C": "Financial Stability and Development Council",
+        "D": "Reserve Bank of India"
+      },
+      "answer": "D",
+      "page": 54,
+      "optionCount": 4
+    },
+    "ratio": 0.983957219251337,
+    "id": "upsc-pre-393",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.984,
+        "upsc-pre-393"
+      ],
+      [
+        0.474,
+        "upsc-pre-2174"
+      ],
+      [
+        0.471,
+        "upsc-pre-1771"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 69,
+      "stem": "With reference to Non-Fungible Tokens (NFTs), consider the following statements: 1. They enable the digital representation of physical assets. 2. They are unique cryptographic tokens that exist on a blockchain. 3. They can be traded or exchanged at equivalency and therefore can be used as a medium of commercial transactions. Which of the statements given above are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "A",
+      "page": 55,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-2213",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-2213"
+      ],
+      [
+        0.419,
+        "upsc-pre-1132"
+      ],
+      [
+        0.397,
+        "upsc-pre-1424"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 70,
+      "stem": "Consider the following pairs: Sl. Reservoirs States No. 1. Ghataprabha : Telangana 2. Gandhi Sagar : Madhya Pradesh 3. Indira Sagar : Andhra Pradesh 4. Maithon : Chhattisgarh How many pairs given above are not correctly matched?",
+      "options": {
+        "A": "Only one pair",
+        "B": "Only two pairs",
+        "C": "Only three pairs",
+        "D": "All four pairs"
+      },
+      "answer": "C",
+      "page": 56,
+      "optionCount": 4
+    },
+    "ratio": 0.9887640449438202,
+    "id": "upsc-pre-1449",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.989,
+        "upsc-pre-1449"
+      ],
+      [
+        0.568,
+        "upsc-pre-1823"
+      ],
+      [
+        0.56,
+        "upsc-pre-698"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 71,
+      "stem": "In India, which one of the following compiles information on industrial disputes, closures, entrenchments and lay-offs in factories employing workers?",
+      "options": {
+        "A": "Central Statistics Office",
+        "B": "Department for Promotion of Industry and Internal Trade",
+        "C": "Labour Bureau",
+        "D": "National Technical Manpower Information System"
+      },
+      "answer": "C",
+      "page": 57,
+      "optionCount": 4
+    },
+    "ratio": 0.9920634920634921,
+    "id": "upsc-pre-636",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.992,
+        "upsc-pre-636"
+      ],
+      [
+        0.422,
+        "upsc-pre-1682"
+      ],
+      [
+        0.412,
+        "upsc-pre-417"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 72,
+      "stem": "In India, what is the role of the Coal Controller\u2019s Organization (CCO)? 1. CCO is the major source of Coal Statistics in Government of India. 2. It monitors progress of development of Captive Coal/Lignite blocks. 3. It hears any objection to the Government\u2019s notification relating to acquisition of coal-bearing areas. 4. It ensures that coal mining companies deliver the coal to end users in the prescribed time. Select the correct answer using the code given below:",
+      "options": {
+        "A": "1, 2 and 3",
+        "B": "3 and 4 only",
+        "C": "1 and 2 only",
+        "D": "1, 2 and 4"
+      },
+      "answer": "A",
+      "page": 58,
+      "optionCount": 4
+    },
+    "ratio": 0.9371428571428572,
+    "id": "upsc-pre-384",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.937,
+        "upsc-pre-384"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 73,
+      "stem": "If a particular area is brought under the Fifth Schedule of the Constitution of India, which one of the following statements best reflects the consequence of it?",
+      "options": {
+        "A": "This would prevent the transfer of land of tribal people to non-tribal people.",
+        "B": "This would create a local self-governing body in that area.",
+        "C": "This would convert that area into a Union Territory.",
+        "D": "The State having such areas would be declared a Special Category State."
+      },
+      "answer": "A",
+      "page": 58,
+      "optionCount": 4
+    },
+    "ratio": 0.9925373134328358,
+    "id": "upsc-pre-264",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": false,
+    "conflict": false,
+    "approved": false,
+    "top": [
+      [
+        0.993,
+        "upsc-pre-264"
+      ],
+      [
+        0.532,
+        "upsc-pre-1629"
+      ],
+      [
+        0.474,
+        "upsc-pre-2418"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 74,
+      "stem": "Consider the following statements: 1. The India Sanitation Coalition is a platform to promote sustainable sanitation and is funded by the Government of India and the World Health Organization. 2. The National Institute of Urban Affairs is an apex body of the Ministry of Housing and Urban Affairs in Government of India and provides innovative solutions to address the challenges of Urban India. Which of the statements given above is/are correct?",
+      "options": {
+        "A": "1 only",
+        "B": "2 only",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "answer": "B",
+      "page": 59,
+      "optionCount": 4
+    },
+    "ratio": 0.9885714285714285,
+    "id": "upsc-pre-1651",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": true,
+    "approved": false,
+    "top": [
+      [
+        0.989,
+        "upsc-pre-1651"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 75,
+      "stem": "Which one of the following has been constituted under the Environment (Protection) Act, 1986?",
+      "options": {
+        "A": "Central Water Commission",
+        "B": "Central Ground Water Board",
+        "C": "Central Ground Water Authority",
+        "D": "National Water Development Agency"
+      },
+      "answer": "C",
+      "page": 60,
+      "optionCount": 4
+    },
+    "ratio": 0.987012987012987,
+    "id": "upsc-pre-1771",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.987,
+        "upsc-pre-1771"
+      ],
+      [
+        0.6,
+        "upsc-pre-2174"
+      ],
+      [
+        0.531,
+        "upsc-pre-1521"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 76,
+      "stem": "With reference to the \u201cUnited Nations Credentials Committee\u201d, consider the following statements: 1. It is a committee set up by the UN Security Council and works under its supervision. 2. It traditionally meets in March, June and September every year. 3. It assesses the credentials of all UN members before submitting a report to the General Assembly for approval. Which of the statements given above is/are correct?",
+      "options": {
+        "A": "3 only",
+        "B": "1 and 3",
+        "C": "2 and 3",
+        "D": "1 and 2"
+      },
+      "answer": "A",
+      "page": 60,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-2342",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-2342"
+      ],
+      [
+        0.346,
+        "upsc-pre-1238"
+      ],
+      [
+        0.344,
+        "upsc-pre-1823"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 77,
+      "stem": "Which one of the following statements best describes the \u2018Polar Code\u2019?",
+      "options": {
+        "A": "It is the international code of safety for ships operating in polar waters.",
+        "B": "It is the agreement of the countries around the North Pole regarding the demarcation of their territories in the polar region.",
+        "C": "It is a set of norms to be followed by the countries whose scientists undertake research studies in the North Pole and South Pole.",
+        "D": "It is a trade and security agreement of the member countries of the Arctic Council."
+      },
+      "answer": "A",
+      "page": 61,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-2418",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-2418"
+      ],
+      [
+        0.771,
+        "upsc-pre-2020"
+      ],
+      [
+        0.703,
+        "upsc-pre-1682"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 78,
+      "stem": "With reference to the United Nations General Assembly, consider the following statements: 1. The UN General Assembly can grant observer status to the non-member States. 2. Inter-governmental organisations can seek observer status in the UN General Assembly. 3. Permanent Observers in the UN General Assembly can maintain missions at the UN headquarters. Which of the statements given above are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "D",
+      "page": 62,
+      "optionCount": 4
+    },
+    "ratio": 0.995475113122172,
+    "id": "upsc-pre-2347",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.995,
+        "upsc-pre-2347"
+      ],
+      [
+        0.366,
+        "upsc-pre-1449"
+      ],
+      [
+        0.356,
+        "upsc-pre-1132"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 79,
+      "stem": "With reference to the \u201cTea Board\u201d in India, consider the following statements: 1. The Tea Board is a statutory body. 2. It is a regulatory body attached to the Ministry of Agriculture and Farmers Welfare. 3. The Tea Board\u2019s Head Office is situated in Bengaluru. 4. The Board has overseas offices at Dubai and Moscow. Which of the statements given above are correct?",
+      "options": {
+        "A": "1 and 3",
+        "B": "2 and 4",
+        "C": "3 and 4",
+        "D": "1 and 4"
+      },
+      "answer": "D",
+      "page": 63,
+      "optionCount": 4
+    },
+    "ratio": 0.9879101899827288,
+    "id": "upsc-pre-383",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.988,
+        "upsc-pre-383"
+      ],
+      [
+        0.39,
+        "upsc-pre-1132"
+      ],
+      [
+        0.39,
+        "upsc-pre-1238"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 80,
+      "stem": "Which one of the following best describes the term \u201cgreenwashing\u201d?",
+      "options": {
+        "A": "Conveying a false impression that a company\u2019s products are eco-friendly and environmentally sound",
+        "B": "Non-inclusion of ecological/environmental costs in the Annual Financial Statements of a country",
+        "C": "Ignoring the disastrous ecological consequences while undertaking infrastructure development",
+        "D": "Making mandatory provisions for environmental costs in a government project/programme"
+      },
+      "answer": "A",
+      "page": 63,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-1682",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": false,
+    "conflict": false,
+    "approved": false,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-1682"
+      ],
+      [
+        0.703,
+        "upsc-pre-2418"
+      ],
+      [
+        0.644,
+        "upsc-pre-2174"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 81,
+      "stem": "Consider the following statements: 1. High clouds primarily reflect solar radiation and cool the surface of the Earth. 2. Low clouds have a high absorption of infrared radiation emanating from the Earth\u2019s surface and thus cause warming effect. Which of the statements given above is/are correct?",
+      "options": {
+        "A": "1 only",
+        "B": "2 only",
+        "C": "Both 1 and 2",
+        "D": "Neither 1 nor 2"
+      },
+      "answer": "D",
+      "page": 64,
+      "optionCount": 4
+    },
+    "ratio": 0.9979381443298969,
+    "id": "upsc-pre-1311",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.998,
+        "upsc-pre-1311"
+      ],
+      [
+        0.435,
+        "upsc-pre-1424"
+      ],
+      [
+        0.406,
+        "upsc-pre-1132"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 82,
+      "stem": "Consider the following statements: 1. Bidibidi is a large refugee settlement in north-western Kenya. 2. Some people who fled from South Sudan civil war live in Bidibidi. 3. Some people who fled from civil war in Somalia live in Dadaab refugee complex in Kenya. Which of the statements given above is/are correct?",
+      "options": {
+        "A": "1 and 2",
+        "B": "2 only",
+        "C": "2 and 3",
+        "D": "3 only"
+      },
+      "answer": "C",
+      "page": 65,
+      "optionCount": 4
+    },
+    "ratio": 0.9881889763779528,
+    "id": "upsc-pre-1524",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.988,
+        "upsc-pre-1524"
+      ],
+      [
+        0.402,
+        "upsc-pre-1526"
+      ],
+      [
+        0.386,
+        "upsc-pre-1424"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 83,
+      "stem": "Consider the following countries: 1. Armenia 2. Azerbaijan 3. Croatia 4. Romania 5. Uzbekistan Which of the above are members of the Organization of Turkic States?",
+      "options": {
+        "A": "1, 2 and 4",
+        "B": "1 and 3",
+        "C": "2 and 5",
+        "D": "3, 4 and 5"
+      },
+      "answer": "C",
+      "page": 65,
+      "optionCount": 4
+    },
+    "ratio": 0.9923664122137404,
+    "id": "upsc-pre-2346",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.992,
+        "upsc-pre-2346"
+      ],
+      [
+        0.669,
+        "upsc-pre-1527"
+      ],
+      [
+        0.523,
+        "upsc-pre-2268"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 84,
+      "stem": "Consider the following statements: 1. Gujarat has the largest solar park in India. 2. Kerala has a fully solar powered International Airport. 3. Goa has the largest floating solar photovoltaic project in India. Which of the statements given above is/are correct?",
+      "options": {
+        "A": "1 and 2",
+        "B": "2 only",
+        "C": "1 and 3",
+        "D": "3 only"
+      },
+      "answer": "B",
+      "page": 66,
+      "optionCount": 4
+    },
+    "ratio": 0.902542372881356,
+    "id": "upsc-pre-1670",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.903,
+        "upsc-pre-1670"
+      ],
+      [
+        0.448,
+        "upsc-pre-1424"
+      ],
+      [
+        0.401,
+        "upsc-pre-1449"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 85,
+      "stem": "With reference to the United Nations Convention on the Law of Sea, consider the following statements: 1. A coastal state has the right to establish the breadth of its territorial sea up to a limit not exceeding 12 nautical miles, measured from baseline determined in accordance with the convention. 2. Ships of all states, whether coastal or land-locked, enjoy the right of innocent passage through the territorial sea. 3. The Exclusive Economic Zone shall not extend beyond 200 nautical miles from the baseline from which the breadth of the territorial sea in measure. Which of the statements given above are correct?",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "D",
+      "page": 67,
+      "optionCount": 4
+    },
+    "ratio": 0.9914285714285714,
+    "id": "upsc-pre-2341",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.991,
+        "upsc-pre-2341"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 86,
+      "stem": "Which one of the following statements best reflects the issue with Senkaku Islands, sometimes mentioned in the news?",
+      "options": {
+        "A": "It is generally believed that they are artificial islands made by a country around South China Sea.",
+        "B": "China and Japan engage in maritime disputes over these islands in East China Sea.",
+        "C": "A permanent American military base has been set up there to help Taiwan to increase its defence capabilities.",
+        "D": "Though International Court of Justice declared them as no man\u2019s land, some South-East Asian countries claim them."
+      },
+      "answer": "B",
+      "page": 68,
+      "optionCount": 4
+    },
+    "ratio": 0.9847715736040609,
+    "id": "upsc-pre-1522",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": false,
+    "conflict": false,
+    "approved": false,
+    "top": [
+      [
+        0.985,
+        "upsc-pre-1522"
+      ],
+      [
+        0.598,
+        "upsc-pre-2205"
+      ],
+      [
+        0.597,
+        "upsc-pre-2418"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 87,
+      "stem": "Consider the following pairs: Sl. Country Important reason for being in the news No. recently 1. Chad : Setting up of permanent military base by China 2. Guinea : Suspension of Constitution and Government by military 3. Lebanon : Severe and prolonged economic depression 4. Tunisia : Suspension of Parliament by President How many pairs given above are correctly matched?",
+      "options": {
+        "A": "Only one pair",
+        "B": "Only two pairs",
+        "C": "Only three pairs",
+        "D": "All four pairs"
+      },
+      "answer": "C",
+      "page": 69,
+      "optionCount": 4
+    },
+    "ratio": 0.9817578772802653,
+    "id": "upsc-pre-1525",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.982,
+        "upsc-pre-1525"
+      ],
+      [
+        0.445,
+        "upsc-pre-1449"
+      ],
+      [
+        0.437,
+        "upsc-pre-1424"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 88,
+      "stem": "Consider the following pairs: Sl. Region often Country No. mentioned in the news 1. Anatolia : Turkey 2. Amhara : Ethiopia 3. Cabo Delgado : Spain 4. Catalonia : Italy How many pairs given above are correctly matched?",
+      "options": {
+        "A": "Only one pair",
+        "B": "Only two pairs",
+        "C": "Only three pairs",
+        "D": "All four pairs"
+      },
+      "answer": "B",
+      "page": 70,
+      "optionCount": 4
+    },
+    "ratio": 0.9373134328358209,
+    "id": "upsc-pre-1526",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.937,
+        "upsc-pre-1526"
+      ],
+      [
+        0.552,
+        "upsc-pre-1449"
+      ],
+      [
+        0.543,
+        "upsc-pre-698"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 89,
+      "stem": "With reference to Indian laws about wildlife protection, consider the following statements: 1. Wild animals are the sole property of the government. 2. When a wild animal is declared protected, such animal is entitled for equal protection whether it is found in protected areas or outside. 3. Apprehension of a protected wild animal becoming a danger to human life is sufficient ground for its capture or killing. Which of the statements given above is/are correct?",
+      "options": {
+        "A": "1 and 2",
+        "B": "2 only",
+        "C": "1 and 3",
+        "D": "3 only"
+      },
+      "answer": "A",
+      "page": 71,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-1770",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": true,
+    "approved": false,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-1770"
+      ],
+      [
+        0.347,
+        "upsc-pre-1132"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 90,
+      "stem": "Certain species of which one of the following organisms are well known as cultivators of fungi?",
+      "options": {
+        "A": "Ant",
+        "B": "Cockroach",
+        "C": "Crab",
+        "D": "Spider"
+      },
+      "answer": "A",
+      "page": 72,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-1871",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-1871"
+      ],
+      [
+        0.544,
+        "upsc-pre-719"
+      ],
+      [
+        0.481,
+        "upsc-pre-1870"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 91,
+      "stem": "Consider the following pairs: Sl. Site of Ashoka\u2019s major rock Location in the State of No. edicts 1. Dhauli : Odisha 2. Erragudi : Andhra Pradesh 3. Jaugada : Madhya Pradesh 4. Kalsi : Karnataka How many pairs given above are correctly matched?",
+      "options": {
+        "A": "Only one pair",
+        "B": "Only two pairs",
+        "C": "Only three pairs",
+        "D": "All four pairs"
+      },
+      "answer": "B",
+      "page": 72,
+      "optionCount": 4
+    },
+    "ratio": 0.5507246376811594,
+    "id": "upsc-pre-698",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": false,
+    "top": [
+      [
+        0.573,
+        "upsc-pre-1526"
+      ],
+      [
+        0.551,
+        "upsc-pre-698"
+      ],
+      [
+        0.544,
+        "upsc-pre-1823"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 92,
+      "stem": "Consider the following pairs: Sl. King Dynasty No. 1. Nannuka : Chandela 2. Jayashakti : Paramara 3. Nagabhata II : Gurajara-Pratihara 4. Bhoja : Rashtrakuta How many pairs given above are correctly matched?",
+      "options": {
+        "A": "Only one pair",
+        "B": "Only two pairs",
+        "C": "Only three pairs",
+        "D": "All four pairs"
+      },
+      "answer": "B",
+      "page": 73,
+      "optionCount": 4
+    },
+    "ratio": 0.9811320754716981,
+    "id": "upsc-pre-698",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.981,
+        "upsc-pre-698"
+      ],
+      [
+        0.574,
+        "upsc-pre-1449"
+      ],
+      [
+        0.563,
+        "upsc-pre-1823"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 93,
+      "stem": "Which one of the following statements about Sangam literature in ancient South India is correct?",
+      "options": {
+        "A": "Sangam poems are devoid of any reference to material culture.",
+        "B": "The social classification of Varna was known to Sangam poets.",
+        "C": "Sangam poems have no reference to warrior ethic.",
+        "D": "Sangam literature refers to magical forces as irrational."
+      },
+      "answer": "B",
+      "page": 74,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-1202",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": false,
+    "conflict": false,
+    "approved": false,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-1202"
+      ],
+      [
+        0.638,
+        "upsc-pre-2418"
+      ],
+      [
+        0.548,
+        "upsc-pre-1682"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 94,
+      "stem": "\u201cYogavasistha\u201d was translated into Persian by Nizamuddin Panipati during the reign of:",
+      "options": {
+        "A": "Akbar",
+        "B": "Humayun",
+        "C": "Shahjahan",
+        "D": "Aurangzeb"
+      },
+      "answer": "A",
+      "page": 75,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-1201",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": false,
+    "conflict": false,
+    "approved": false,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-1201"
+      ],
+      [
+        0.318,
+        "upsc-pre-2344"
+      ],
+      [
+        0.308,
+        "upsc-pre-2343"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 95,
+      "stem": "The world\u2019s second tallest statue in sitting pose of Ramanuja was inaugurated by the Prime Minister of India at Hyderabad recently. Which one of the following statements correctly represents the teachings of Ramanuja?",
+      "options": {
+        "A": "The best means of salvation was devotion.",
+        "B": "Vedas are eternal, self-existent and wholly authoritative.",
+        "C": "Logical arguments were essential means for the highest bliss.",
+        "D": "Salvation was to be obtained through meditation."
+      },
+      "answer": "A",
+      "page": 75,
+      "optionCount": 4
+    },
+    "ratio": 0.9918256130790191,
+    "id": "upsc-pre-1251",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.992,
+        "upsc-pre-1251"
+      ],
+      [
+        0.416,
+        "upsc-pre-264"
+      ],
+      [
+        0.364,
+        "upsc-pre-2344"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 96,
+      "stem": "The Prime Minister recently inaugurated the new Circuit House near Somnath Temple at Veraval. Which of the following statements are correct regarding Somnath Temple? 1. Somnath Temple is one of the Jyotirlinga shrines. 2. A description of Somnath Temple was given by Al-Biruni. 3. Pran Pratishtha of Somnath Temple (installation of the present day temple) was done by President S. Radhakrishnan. Select the correct answer using the code given below:",
+      "options": {
+        "A": "1 and 2 only",
+        "B": "2 and 3 only",
+        "C": "1 and 3 only",
+        "D": "1, 2 and 3"
+      },
+      "answer": "A",
+      "page": 76,
+      "optionCount": 4
+    },
+    "ratio": 0.9885714285714285,
+    "id": "upsc-pre-1168",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.989,
+        "upsc-pre-1168"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 97,
+      "stem": "Which one of the following statements best describes the role of B cells and T cells in the human body?",
+      "options": {
+        "A": "They protect the body from environmental allergens.",
+        "B": "They alleviate the body's pain and inflammation.",
+        "C": "They act as immunosuppressants in the body.",
+        "D": "They protect the body from the diseases caused by pathogens."
+      },
+      "answer": "D",
+      "page": 77,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-2020",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-2020"
+      ],
+      [
+        0.757,
+        "upsc-pre-2418"
+      ],
+      [
+        0.642,
+        "upsc-pre-1682"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 98,
+      "stem": "Consider the following statements: 1. Other than those made by humans, nanoparticles do not exist in nature. 2. Nanoparticles of some metallic oxides are used in manufacture of some cosmetics 3. Nanoparticles of some commercial products which enter environment are unsafe for humans. Which of the statements given above is/are correct?",
+      "options": {
+        "A": "1 only",
+        "B": "3 only",
+        "C": "1 and 2",
+        "D": "2 and 3"
+      },
+      "answer": "D",
+      "page": 77,
+      "optionCount": 4
+    },
+    "ratio": 0.7289048473967684,
+    "id": "upsc-pre-2175",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": false,
+    "top": [
+      [
+        0.729,
+        "upsc-pre-2175"
+      ],
+      [
+        0.401,
+        "upsc-pre-1424"
+      ],
+      [
+        0.337,
+        "upsc-pre-1706"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 99,
+      "stem": "Consider the following statements: DNA Barcoding can be a tool to: 1. assess the age of a plant or animal. 2. distinguish among species that look alike. 3. identify undesirable animal or plant materials in processed foods. Which of the statements given above is/are correct?",
+      "options": {
+        "A": "1 only",
+        "B": "3 only",
+        "C": "1 and 2",
+        "D": "2 and 3"
+      },
+      "answer": "D",
+      "page": 78,
+      "optionCount": 4
+    },
+    "ratio": 1.0,
+    "id": "upsc-pre-2099",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        1.0,
+        "upsc-pre-2099"
+      ],
+      [
+        0.461,
+        "upsc-pre-1424"
+      ],
+      [
+        0.424,
+        "upsc-pre-1526"
+      ]
+    ]
+  },
+  {
+    "q": {
+      "n": 100,
+      "stem": "Consider the following: 1. Carbon monoxide 2. Nitrogen oxide 3. Ozone 4. Sulphur dioxide Excess of which of the above in the environment is/are cause(s) of acid rain?",
+      "options": {
+        "A": "1, 2 and 3",
+        "B": "2 and 4 only",
+        "C": "4 only",
+        "D": "1, 3 and 4"
+      },
+      "answer": "B",
+      "page": 79,
+      "optionCount": 4
+    },
+    "ratio": 0.9885931558935361,
+    "id": "upsc-pre-1706",
+    "perm": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "options_exact": true,
+    "conflict": false,
+    "approved": true,
+    "top": [
+      [
+        0.989,
+        "upsc-pre-1706"
+      ],
+      [
+        0.471,
+        "upsc-pre-2145"
+      ],
+      [
+        0.444,
+        "upsc-pre-2346"
+      ]
+    ]
+  }
+]

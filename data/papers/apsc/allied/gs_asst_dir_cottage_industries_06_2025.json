@@ -1,0 +1,239 @@
+{
+  "paperId": "apsc-gs-asst-dir-cottage-industries-06-2025",
+  "authority": "APSC",
+  "exam": "Assistant Director – Cottage Industries",
+  "year": 2025,
+  "paper": "General Studies / General Knowledge",
+  "series": "A",
+  "session": null,
+  "durationSec": 7200,
+  "totalQuestions": 100,
+  "maximumMarks": 200,
+  "positiveMarks": 2.0,
+  "negativeMarks": null,
+  "source": "GS_Asst_Dir_Cottage_Industries_06_2025(1).pdf",
+  "sourceSha256": "a7c6fd263a51ffec3bbb483ba0eaa024bbe2ca1b1e842cde535fd90072e2f337",
+  "status": "review_pending",
+  "answerKeyStatus": "not_independently_verified",
+  "matchedCount": 23,
+  "candidateCount": 23,
+  "mode": "apsc_mode",
+  "questions": [
+    {
+      "position": 1,
+      "questionId": "pre-adci-25-q1",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 2,
+      "questionId": "pre-adci-25-q2",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 3,
+      "questionId": "pre-adci-25-q3",
+      "sourcePage": 2,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "position": 4,
+      "questionId": "pre-adci-25-q4",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.88,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 5,
+      "questionId": "pre-adci-25-q5",
+      "sourcePage": 2,
+      "matchStatus": "source_ocr_compared",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "normalized_ocr_exact",
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "globalStemScore": 1.0,
+      "fullStemSimilarity": 1.0,
+      "optionMinSimilarity": 1.0,
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "position": 6,
+      "questionId": "pre-adci-25-q6",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 7,
+      "questionId": "pre-adci-25-q7",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 8,
+      "questionId": "pre-adci-25-q8",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 9,
+      "questionId": "pre-adci-25-q9",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 10,
+      "questionId": "pre-adci-25-q10",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 11,
+      "questionId": "pre-adci-25-q11",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 12,
+      "questionId": "pre-adci-25-q12",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 13,
+      "questionId": "pre-adci-25-q13",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 14,
+      "questionId": "pre-adci-25-q14",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 15,
+      "questionId": "pre-adci-25-q15",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 16,
+      "questionId": "pre-adci-25-q16",
+      "sourcePage": 5,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 17,
+      "questionId": "pre-adci-25-q17",
+      "sourcePage": 5,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 18,
+      "questionId": "pre-adci-25-q18",
+      "sourcePage": 5,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 19,
+      "questionId": "pre-adci-25-q19",
+      "sourcePage": 5,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 20,
+      "questionId": "pre-adci-25-q20",
+      "sourcePage": 6,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 21,
+      "questionId": "pre-adci-25-q21",
+      "sourcePage": 6,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 96,
+      "questionId": "pre-adci-25-q96",
+      "sourcePage": 21,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 100,
+      "questionId": "pre-adci-25-q100",
+      "sourcePage": 21,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    }
+  ],
+  "notes": "Draft only. Existing question numbers and OCR stem evidence are candidate positions, not certified original sequence or option order. Source-specific answer keys, marking, metadata and missing positions require review.",
+  "metadataVerification": "provisional_from_filename_and_cover_OCR"
+}

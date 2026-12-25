@@ -1,0 +1,601 @@
+{
+  "paperId": "apsc-gs-asst-architect-pwd-02-2025",
+  "authority": "APSC",
+  "exam": "Assistant Architect – PWD",
+  "year": 2025,
+  "paper": "General Studies / General Knowledge",
+  "series": "A",
+  "session": null,
+  "durationSec": 7200,
+  "totalQuestions": 100,
+  "maximumMarks": 100,
+  "positiveMarks": 1.0,
+  "negativeMarks": null,
+  "source": "GS_Asst_Architect_PWD_02_2025(1).pdf",
+  "sourceSha256": "e58b92b9631240250c94de0e830ff32d7ddc62769b6a0eae6eeb19416043e1c2",
+  "status": "review_pending",
+  "answerKeyStatus": "not_independently_verified",
+  "matchedCount": 65,
+  "candidateCount": 72,
+  "mode": "apsc_mode",
+  "questions": [
+    {
+      "position": 1,
+      "questionId": "pre-asst-architect-25-q1",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 3,
+      "questionId": "pre-asst-architect-25-q3",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 4,
+      "questionId": "pre-asst-architect-25-q4",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 5,
+      "questionId": "pre-asst-architect-25-q5",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 6,
+      "questionId": "pre-asst-architect-25-q6",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 7,
+      "questionId": "pre-asst-architect-25-q7",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 8,
+      "questionId": "pre-asst-architect-25-q8",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 9,
+      "questionId": "pre-asst-architect-25-q9",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 10,
+      "questionId": "pre-asst-architect-25-q10",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 11,
+      "questionId": "pre-asst-architect-25-q11",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 12,
+      "questionId": "pre-asst-architect-25-q12",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 13,
+      "questionId": "pre-asst-architect-25-q13",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 14,
+      "questionId": "pre-asst-architect-25-q14",
+      "sourcePage": 5,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 15,
+      "questionId": "pre-asst-architect-25-q15",
+      "sourcePage": 5,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 16,
+      "questionId": "pre-asst-architect-25-q16",
+      "sourcePage": 5,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 17,
+      "questionId": "pre-asst-architect-25-q17",
+      "sourcePage": 5,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 19,
+      "questionId": "pre-asst-architect-25-q19",
+      "sourcePage": 6,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 20,
+      "questionId": "pre-asst-architect-25-q20",
+      "sourcePage": 6,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 21,
+      "questionId": "pre-asst-architect-25-q21",
+      "sourcePage": 6,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 22,
+      "questionId": "pre-asst-architect-25-q22",
+      "sourcePage": 6,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 23,
+      "questionId": "pre-asst-architect-25-q23",
+      "sourcePage": 7,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 24,
+      "questionId": "pre-asst-architect-25-q24",
+      "sourcePage": 7,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 25,
+      "questionId": "pre-asst-architect-25-q25",
+      "sourcePage": 7,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 26,
+      "questionId": "pre-asst-architect-25-q26",
+      "sourcePage": 7,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 27,
+      "questionId": "pre-asst-architect-25-q27",
+      "sourcePage": 7,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 28,
+      "questionId": "pre-asst-architect-25-q28",
+      "sourcePage": 8,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 29,
+      "questionId": "pre-asst-architect-25-q29",
+      "sourcePage": 8,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 30,
+      "questionId": "pre-asst-architect-25-q30",
+      "sourcePage": 8,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 31,
+      "questionId": "pre-asst-architect-25-q31",
+      "sourcePage": 8,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 32,
+      "questionId": "pre-asst-architect-25-q32",
+      "sourcePage": 8,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 33,
+      "questionId": "pre-asst-architect-25-q33",
+      "sourcePage": 9,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.8,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 34,
+      "questionId": "pre-asst-architect-25-q34",
+      "sourcePage": 9,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 35,
+      "questionId": "pre-asst-architect-25-q35",
+      "sourcePage": 9,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 36,
+      "questionId": "pre-asst-architect-25-q36",
+      "sourcePage": 9,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.72,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 37,
+      "questionId": "pre-asst-architect-25-q37",
+      "sourcePage": 10,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.92,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 38,
+      "questionId": "pre-asst-architect-25-q38",
+      "sourcePage": 10,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.947,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 39,
+      "questionId": "pre-asst-architect-25-q39",
+      "sourcePage": 10,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 40,
+      "questionId": "pre-asst-architect-25-q40",
+      "sourcePage": 10,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 41,
+      "questionId": "pre-asst-architect-25-q41",
+      "sourcePage": 10,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.92,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 52,
+      "questionId": "pre-asst-architect-25-q52",
+      "sourcePage": 12,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 53,
+      "questionId": "pre-asst-architect-25-q53",
+      "sourcePage": 12,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.84,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 54,
+      "questionId": "pre-asst-architect-25-q54",
+      "sourcePage": 12,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 55,
+      "questionId": "pre-asst-architect-25-q55",
+      "sourcePage": 13,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 57,
+      "questionId": "pre-asst-architect-25-q57",
+      "sourcePage": 13,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 58,
+      "questionId": "pre-asst-architect-25-q58",
+      "sourcePage": 13,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 60,
+      "questionId": "pre-asst-architect-25-q60",
+      "sourcePage": 14,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 61,
+      "questionId": "pre-asst-architect-25-q61",
+      "sourcePage": 14,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.9,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 64,
+      "questionId": "pre-asst-architect-25-q64",
+      "sourcePage": 14,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 67,
+      "questionId": "pre-asst-architect-25-q67",
+      "sourcePage": 15,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 70,
+      "questionId": "pre-asst-architect-25-q70",
+      "sourcePage": 15,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.8,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 72,
+      "questionId": "pre-asst-architect-25-q72",
+      "sourcePage": 16,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 73,
+      "questionId": "pre-asst-architect-25-q73",
+      "sourcePage": 16,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 74,
+      "questionId": "pre-asst-architect-25-q74",
+      "sourcePage": 16,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 75,
+      "questionId": "pre-asst-architect-25-q75",
+      "sourcePage": 16,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 76,
+      "questionId": "pre-asst-architect-25-q76",
+      "sourcePage": 17,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 77,
+      "questionId": "pre-asst-architect-25-q77",
+      "sourcePage": 17,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 78,
+      "questionId": "pre-asst-architect-25-q78",
+      "sourcePage": 17,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 79,
+      "questionId": "pre-asst-architect-25-q79",
+      "sourcePage": 17,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 84,
+      "questionId": "pre-asst-architect-25-q84",
+      "sourcePage": 19,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 85,
+      "questionId": "pre-asst-architect-25-q85",
+      "sourcePage": 19,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.92,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 88,
+      "questionId": "pre-asst-architect-25-q88",
+      "sourcePage": 20,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 89,
+      "questionId": "pre-asst-architect-25-q89",
+      "sourcePage": 20,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 90,
+      "questionId": "pre-asst-architect-25-q90",
+      "sourcePage": 20,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 92,
+      "questionId": "pre-asst-architect-25-q92",
+      "sourcePage": 20,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 93,
+      "questionId": "pre-asst-architect-25-q93",
+      "sourcePage": 21,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.8,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 94,
+      "questionId": "pre-asst-architect-25-q94",
+      "sourcePage": 21,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.72,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 95,
+      "questionId": "pre-asst-architect-25-q95",
+      "sourcePage": 21,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.72,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 96,
+      "questionId": "pre-asst-architect-25-q96",
+      "sourcePage": 21,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 97,
+      "questionId": "pre-asst-architect-25-q97",
+      "sourcePage": 22,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 98,
+      "questionId": "pre-asst-architect-25-q98",
+      "sourcePage": 22,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 99,
+      "questionId": "pre-asst-architect-25-q99",
+      "sourcePage": 22,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 100,
+      "questionId": "pre-asst-architect-25-q100",
+      "sourcePage": 22,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "optionOrderStatus": "needs_review"
+    }
+  ],
+  "notes": "Draft only. Existing question numbers and OCR stem evidence are candidate positions, not certified original sequence or option order. Source-specific answer keys, marking, metadata and missing positions require review.",
+  "metadataVerification": "provisional_from_filename_and_cover_OCR"
+}

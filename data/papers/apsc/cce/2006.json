@@ -1,0 +1,1223 @@
+{
+  "paperId": "apsc-cce-2006-gs-a",
+  "authority": "APSC",
+  "exam": "CCE",
+  "year": 2006,
+  "paper": "General Studies",
+  "series": "A",
+  "durationSec": 7200,
+  "totalQuestions": 100,
+  "maximumMarks": 200,
+  "positiveMarks": 2.0,
+  "negativeMarks": null,
+  "source": "APSC GS Paper 2006.pdf",
+  "status": "review_pending",
+  "answerKeyStatus": "not_independently_verified",
+  "matchedCount": 53,
+  "candidateCount": 94,
+  "mode": "apsc_mode",
+  "questions": [
+    {
+      "position": 1,
+      "questionId": "pre-cce-2006-q1",
+      "sourcePage": 2,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.636,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 2,
+      "questionId": "pre-cce-2006-q2",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 3,
+      "questionId": "pre-cce-2006-q3",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 4,
+      "questionId": "pre-cce-2006-q4",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.9,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 5,
+      "questionId": "pre-cce-2006-q5",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.941,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 6,
+      "questionId": "pre-cce-2006-q6",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 7,
+      "questionId": "pre-cce-2006-q7",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 8,
+      "questionId": "pre-cce-2006-q8",
+      "sourcePage": 2,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 9,
+      "questionId": "pre-cce-2006-q9",
+      "sourcePage": 4,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 10,
+      "questionId": "pre-cce-2006-q10",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.909,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 11,
+      "questionId": "pre-cce-2006-q11",
+      "sourcePage": 2,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.96,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 12,
+      "questionId": "pre-cce-2006-q12",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 13,
+      "questionId": "pre-cce-2006-q13",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 14,
+      "questionId": "pre-cce-2006-q14",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 15,
+      "questionId": "pre-cce-2006-q15",
+      "sourcePage": 2,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.857,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 16,
+      "questionId": "pre-cce-2006-q16",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.96,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 17,
+      "questionId": "pre-cce-2006-q17",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 18,
+      "questionId": "pre-cce-2006-q18",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 19,
+      "questionId": "pre-cce-2006-q19",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 20,
+      "questionId": "pre-cce-2006-q20",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 21,
+      "questionId": "pre-cce-2006-q21",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 22,
+      "questionId": "pre-cce-2006-q22",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.842,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 23,
+      "questionId": "pre-cce-2006-q23",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 24,
+      "questionId": "pre-cce-2006-q24",
+      "sourcePage": 2,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.769,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 25,
+      "questionId": "pre-cce-2006-q25",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.947,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 26,
+      "questionId": "pre-cce-2006-q26",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 27,
+      "questionId": "pre-cce-2006-q27",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 28,
+      "questionId": "pre-cce-2006-q28",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 29,
+      "questionId": "pre-cce-2006-q29",
+      "sourcePage": 2,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 30,
+      "questionId": "pre-cce-2006-q30",
+      "sourcePage": 2,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.818,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 31,
+      "questionId": "pre-cce-2006-q31",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.7,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 32,
+      "questionId": "pre-cce-2006-q32",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.947,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 34,
+      "questionId": "pre-cce-2006-q34",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.889,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 35,
+      "questionId": "pre-cce-2006-q35",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 36,
+      "questionId": "pre-cce-2006-q36",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 37,
+      "questionId": "pre-cce-2006-q37",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 38,
+      "questionId": "pre-cce-2006-q38",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.889,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 39,
+      "questionId": "pre-cce-2006-q39",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.743,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 40,
+      "questionId": "pre-cce-2006-q40",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.957,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 41,
+      "questionId": "pre-cce-2006-q41",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 42,
+      "questionId": "pre-cce-2006-q42",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 43,
+      "questionId": "pre-cce-2006-q43",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 44,
+      "questionId": "pre-cce-2006-q44",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.919,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 45,
+      "questionId": "pre-cce-2006-q45",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 47,
+      "questionId": "pre-cce-2006-q47",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.462,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 48,
+      "questionId": "pre-cce-2006-q48",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.714,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 49,
+      "questionId": "pre-cce-2006-q49",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 50,
+      "questionId": "pre-cce-2006-q50",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.88,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 51,
+      "questionId": "pre-cce-2006-q51",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 52,
+      "questionId": "pre-cce-2006-q52",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 53,
+      "questionId": "pre-cce-2006-q53",
+      "sourcePage": 3,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 54,
+      "questionId": "pre-cce-2006-q54",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.476,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 55,
+      "questionId": "pre-cce-2006-q55",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.909,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 56,
+      "questionId": "pre-cce-2006-q56",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 57,
+      "questionId": "pre-cce-2006-q57",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.923,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 58,
+      "questionId": "pre-cce-2006-q58",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 59,
+      "questionId": "pre-cce-2006-q59",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 60,
+      "questionId": "pre-cce-2006-q60",
+      "sourcePage": 3,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.867,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": [
+        "B",
+        "A",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 62,
+      "questionId": "pre-cce-2006-q62",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 63,
+      "questionId": "pre-cce-2006-q63",
+      "sourcePage": 4,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.857,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 64,
+      "questionId": "pre-cce-2006-q64",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.923,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "C",
+        "A",
+        "B",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 65,
+      "questionId": "pre-cce-2006-q65",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 66,
+      "questionId": "pre-cce-2006-q66",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 67,
+      "questionId": "pre-cce-2006-q67",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 69,
+      "questionId": "pre-cce-2006-q69",
+      "sourcePage": 4,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 70,
+      "questionId": "pre-cce-2006-q70",
+      "sourcePage": 4,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 71,
+      "questionId": "pre-cce-2006-q71",
+      "sourcePage": 4,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 72,
+      "questionId": "pre-cce-2006-q72",
+      "sourcePage": 4,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": [
+        "B",
+        "D",
+        "A",
+        "C"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 73,
+      "questionId": "pre-cce-2006-q73",
+      "sourcePage": 4,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 74,
+      "questionId": "pre-cce-2006-q74",
+      "sourcePage": 4,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 76,
+      "questionId": "pre-cce-2006-q76",
+      "sourcePage": 2,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.6,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 77,
+      "questionId": "pre-cce-2006-q77",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.933,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 78,
+      "questionId": "pre-cce-2006-q78",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 79,
+      "questionId": "pre-cce-2006-q79",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 80,
+      "questionId": "pre-cce-2006-q80",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 81,
+      "questionId": "pre-cce-2006-q81",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 83,
+      "questionId": "pre-cce-2006-q83",
+      "sourcePage": 4,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.929,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 84,
+      "questionId": "pre-cce-2006-q84",
+      "sourcePage": 4,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 0.917,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 85,
+      "questionId": "pre-cce-2006-q85",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 86,
+      "questionId": "pre-cce-2006-q86",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 87,
+      "questionId": "pre-cce-2006-q87",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.933,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 88,
+      "questionId": "pre-cce-2006-q88",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 89,
+      "questionId": "pre-cce-2006-q89",
+      "sourcePage": 4,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.909,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 90,
+      "questionId": "pre-cce-2006-q90",
+      "sourcePage": 5,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 91,
+      "questionId": "pre-cce-2006-q91",
+      "sourcePage": 5,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 92,
+      "questionId": "pre-cce-2006-q92",
+      "sourcePage": 5,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 93,
+      "questionId": "pre-cce-2006-q93",
+      "sourcePage": 5,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.909,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 94,
+      "questionId": "pre-cce-2006-q94",
+      "sourcePage": 5,
+      "matchStatus": "candidate",
+      "stemOCRScore": 0.842,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 95,
+      "questionId": "pre-cce-2006-q95",
+      "sourcePage": 5,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 96,
+      "questionId": "pre-cce-2006-q96",
+      "sourcePage": 5,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 97,
+      "questionId": "pre-cce-2006-q97",
+      "sourcePage": 5,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 98,
+      "questionId": "pre-cce-2006-q98",
+      "sourcePage": 5,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 99,
+      "questionId": "pre-cce-2006-q99",
+      "sourcePage": 5,
+      "matchStatus": "needs_review",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": false,
+      "optionOrderCandidate": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "optionOrderStatus": "needs_review"
+    },
+    {
+      "position": 100,
+      "questionId": "pre-cce-2006-q100",
+      "sourcePage": 5,
+      "matchStatus": "candidate",
+      "stemOCRScore": 1.0,
+      "sourceNumberObserved": true,
+      "optionOrderCandidate": null,
+      "optionOrderStatus": "needs_review"
+    }
+  ],
+  "notes": "OCR candidates only. Full text, order and marking rules require academic approval; no student launch until ready.",
+  "session": null
+}

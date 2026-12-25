@@ -1,0 +1,1527 @@
+{
+  "paperId": "upsc-cse-2022-gs1-secondary",
+  "authority": "UPSC",
+  "exam": "CSE",
+  "year": 2022,
+  "paper": "General Studies Paper I",
+  "series": null,
+  "session": null,
+  "durationSec": 7200,
+  "totalQuestions": 100,
+  "maximumMarks": 200,
+  "positiveMarks": 2,
+  "negativeMarks": 0.6666666666666666,
+  "source": "UPSC-prelims-2022-Answer-key-with-explanation.pdf",
+  "answerKeySource": "UPSC-prelims-2022-Answer-key-with-explanation.pdf",
+  "status": "pilot",
+  "answerKeyStatus": "secondary_vajiram_ravi_unverified_with_canonical_conflicts",
+  "matchedCount": 99,
+  "candidateCount": 100,
+  "mode": "upsc_mode",
+  "unscoredCount": 7,
+  "sourceSha256": "7e5718baf50584506d91dd87dd49ec69b13b0f7facf28c87a4161f47d97a30bf",
+  "answerKeySha256": "c4515179a3d07e2acc1aae96b908f2f07ba781bc067156bc65e04ccc60cf1a86",
+  "newCanonicalCount": 2,
+  "questions": [
+    {
+      "position": 1,
+      "questionId": "upsc-pre-2344",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 1,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 2,
+      "questionId": "upsc-pre-391",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 1,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 3,
+      "questionId": "upsc-pre-392",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 2,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 4,
+      "questionId": "upsc-pre-2345",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 3,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 5,
+      "questionId": "upsc-pre-504",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 4,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 6,
+      "questionId": "upsc-pre-446",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 5,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_conflict",
+      "unscored": true,
+      "reviewReason": "Canonical answer conflicts with Vajiram & Ravi secondary key"
+    },
+    {
+      "position": 7,
+      "questionId": "upsc-pre-447",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 5,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 8,
+      "questionId": "upsc-pre-417",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 6,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 9,
+      "questionId": "upsc-pre-523",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 7,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 10,
+      "questionId": "upsc-pre-560",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 8,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 11,
+      "questionId": "upsc-pre-194",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 9,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 12,
+      "questionId": "upsc-pre-192",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 10,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 13,
+      "questionId": "upsc-pre-77",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 10,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 14,
+      "questionId": "upsc-pre-128",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 11,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 15,
+      "questionId": "upsc-pre-146",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 12,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 16,
+      "questionId": "upsc-pre-145",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 13,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 17,
+      "questionId": "upsc-pre-275",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 13,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 18,
+      "questionId": "upsc-pre-32",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 14,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_conflict",
+      "unscored": true,
+      "reviewReason": "Canonical answer conflicts with Vajiram & Ravi secondary key"
+    },
+    {
+      "position": 19,
+      "questionId": "upsc-pre-2144",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 15,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 20,
+      "questionId": "upsc-pre-144",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 16,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 21,
+      "questionId": "upsc-pre-1707",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 17,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 22,
+      "questionId": "upsc-pre-2269",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 17,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 23,
+      "questionId": "upsc-pre-1521",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 18,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 24,
+      "questionId": "upsc-pre-1448",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 18,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 25,
+      "questionId": "upsc-pre-1424",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 19,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 26,
+      "questionId": "upsc-pre-1523",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 20,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 27,
+      "questionId": "upsc-pre-1527",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 21,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 28,
+      "questionId": "upsc-pre-1393",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 21,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 29,
+      "questionId": "upsc-pre-1310",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 23,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 30,
+      "questionId": "upsc-pre-1823",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 24,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 31,
+      "questionId": "upsc-pre-2145",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 25,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 32,
+      "questionId": "upsc-pre-2142",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 25,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 33,
+      "questionId": "upsc-pre-2143",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 26,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 34,
+      "questionId": "upsc-pre-2205",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 27,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 35,
+      "questionId": "upsc-pre-2174",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 28,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 36,
+      "questionId": "upsc-pre-2146",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 28,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 37,
+      "questionId": "upsc-pre-2134",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 29,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 38,
+      "questionId": "upsc-pre-1979",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 30,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 39,
+      "questionId": "upsc-pre-2098",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 31,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 40,
+      "questionId": "upsc-pre-2039",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 32,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 41,
+      "questionId": "upsc-pre-1760",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 33,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 42,
+      "questionId": "upsc-pre-1798",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 33,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 43,
+      "questionId": "upsc-pre-1629",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 35,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 44,
+      "questionId": "upsc-pre-1705",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 35,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 45,
+      "questionId": "upsc-pre-1869",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 36,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 46,
+      "questionId": "upsc-pre-1734",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 37,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 47,
+      "questionId": "upsc-pre-1870",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 38,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 48,
+      "questionId": "upsc-pre-2267",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 38,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 49,
+      "questionId": "upsc-pre-2100",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 39,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 50,
+      "questionId": "upsc-pre-1650",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 40,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 51,
+      "questionId": "upsc-pre-840",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 40,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 52,
+      "questionId": "upsc-pre-773",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 41,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 53,
+      "questionId": "upsc-pre-885",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 42,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 54,
+      "questionId": "upsc-pre-953",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 42,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 55,
+      "questionId": "upsc-pre-1132",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 43,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 56,
+      "questionId": "upsc-pre-1238",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 44,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 57,
+      "questionId": "upsc-pre-718",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 45,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 58,
+      "questionId": "upsc-pre-719",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 46,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 59,
+      "questionId": "upsc-pre-791",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 47,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 60,
+      "questionId": "upsc-pre-1203",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 47,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_conflict",
+      "unscored": true,
+      "reviewReason": "Canonical answer conflicts with Vajiram & Ravi secondary key"
+    },
+    {
+      "position": 61,
+      "questionId": "upsc-pre-562",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 48,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_conflict",
+      "unscored": true,
+      "reviewReason": "Canonical answer conflicts with Vajiram & Ravi secondary key"
+    },
+    {
+      "position": 62,
+      "questionId": "upsc-pre-2268",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 49,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 63,
+      "questionId": "upsc-pre-563",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 50,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 64,
+      "questionId": "upsc-pre-561",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 51,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 65,
+      "questionId": "upsc-pre-505",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 52,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 66,
+      "questionId": "upsc-pre-2343",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 52,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 67,
+      "questionId": "upsc-pre-2450",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 53,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 68,
+      "questionId": "upsc-pre-393",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 54,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 69,
+      "questionId": "upsc-pre-2213",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 55,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 70,
+      "questionId": "upsc-pre-1449",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 56,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 71,
+      "questionId": "upsc-pre-636",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 57,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 72,
+      "questionId": "upsc-pre-384",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 58,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 73,
+      "questionId": "upsc-pre-264",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 58,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 74,
+      "questionId": "upsc-pre-1651",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 59,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_conflict",
+      "unscored": true,
+      "reviewReason": "Canonical answer conflicts with Vajiram & Ravi secondary key"
+    },
+    {
+      "position": 75,
+      "questionId": "upsc-pre-1771",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 60,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 76,
+      "questionId": "upsc-pre-2342",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 60,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 77,
+      "questionId": "upsc-pre-2418",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 61,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 78,
+      "questionId": "upsc-pre-2347",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 62,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 79,
+      "questionId": "upsc-pre-383",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 63,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 80,
+      "questionId": "upsc-pre-1682",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 63,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 81,
+      "questionId": "upsc-pre-1311",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 64,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 82,
+      "questionId": "upsc-pre-1524",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 65,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 83,
+      "questionId": "upsc-pre-2346",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 65,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 84,
+      "questionId": "upsc-pre-1670",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 66,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 85,
+      "questionId": "upsc-pre-2341",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 67,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 86,
+      "questionId": "upsc-pre-1522",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 68,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 87,
+      "questionId": "upsc-pre-1525",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 69,
+      "printedKey": "C",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 88,
+      "questionId": "upsc-pre-1526",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 70,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 89,
+      "questionId": "upsc-pre-1770",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 71,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_conflict",
+      "unscored": true,
+      "reviewReason": "Canonical answer conflicts with Vajiram & Ravi secondary key"
+    },
+    {
+      "position": 90,
+      "questionId": "upsc-pre-1871",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 72,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 91,
+      "questionId": "upsc-cse-2022-gs1-q091",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 72,
+      "printedKey": "B",
+      "answerReviewStatus": "new_editorial_review",
+      "unscored": true,
+      "reviewReason": "New canonical record requires editorial review and official key verification"
+    },
+    {
+      "position": 92,
+      "questionId": "upsc-pre-698",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 73,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 93,
+      "questionId": "upsc-pre-1202",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 74,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 94,
+      "questionId": "upsc-pre-1201",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 75,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 95,
+      "questionId": "upsc-pre-1251",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 75,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 96,
+      "questionId": "upsc-pre-1168",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 76,
+      "printedKey": "A",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 97,
+      "questionId": "upsc-pre-2020",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 77,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 98,
+      "questionId": "upsc-pre-2175",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 77,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 99,
+      "questionId": "upsc-pre-2099",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 78,
+      "printedKey": "D",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    },
+    {
+      "position": 100,
+      "questionId": "upsc-pre-1706",
+      "optionOrder": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "sourcePage": 79,
+      "printedKey": "B",
+      "answerReviewStatus": "secondary_agrees_with_canonical",
+      "unscored": false,
+      "reviewReason": null
+    }
+  ]
+}

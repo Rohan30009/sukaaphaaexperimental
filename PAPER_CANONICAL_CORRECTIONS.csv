@@ -1,0 +1,66 @@
+question_id,field,previous,corrected,verification
+pre-2023-q5,A,a b c d 7 1 2 3 4,"a–1, b–2, c–3, d–4",Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q5,C,a b c d 3 4 a4 2,"a–3, b–4, c–1, d–2",Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q6,A,(-(iii)-{ii)H{iv),(i)–(iii)–(ii)–(iv),Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q6,B,(ii)-{iii}+(i}H{iv),(ii)–(iii)–(i)–(iv),Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q6,C,(i)-{iv)-(iii)-(),(ii)–(iv)–(iii)–(i),Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q6,D,()-(ii)-{iii)-{iv),(i)–(ii)–(iii)–(iv),Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q8,A,(ii){iti)-(iv|-(),(ii)–(iii)–(iv)–(i),Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q8,B,(ii)+{i)-(iii)+{iv),(ii)–(i)–(iii)–(iv),Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q8,C,(i)H{iv)-(i)-(aii),(ii)–(iv)–(i)–(iii),Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q8,D,(ii)-(i)-{iv|-(iii),(ii)–(i)–(iv)–(iii),Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q99,A,(i) and (ii) only ~,(i) and (ii) only,Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q99,C,(ii) only,(iii) only,Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q4,C,a b e d a 2 4 3,"a–1, b–2, c–4, d–3",Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q75,C,"a–2, b–4, c–1, d–3","a–2, b–1, c–4, d–3",Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q15,D,"(i), (ii), (ii) and (iv)","(i), (ii), (iii) and (iv)",Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q16,D,"(i), (ii), Gil) and (iv)","(i), (ii), (iii) and (iv)",Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q18,D,"(i), (A) and (iii)","(i), (ii) and (iii)",Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q68,A,(iii)-(iv)-(ii)-(@),(iii)–(iv)–(ii)–(i),Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q68,B,_ (iv)-(iti)H{ii)-(i),(iv)–(iii)–(ii)–(i),Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q68,C,_ (iti)-(i)-(iv)-(i),(iii)–(ii)–(iv)–(i),Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q68,D,_ (iv)-(iii}-(i)-{ii),(iv)–(iii)–(i)–(ii),Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q73,B,() and (iii) only,(i) and (iii) only,Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q73,D,"@), (ii), (ii) and (iv)","(i), (ii), (iii) and (iv)",Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q34,B,"@, (ii) and (ii) only","(i), (ii) and (iii) only",Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q51,B,(i) and (iii) only,(ii) and (iii) only,Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q74,C,"a–2, b–3, c–1, d–4","a–4, b–3, c–1, d–2",Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q35,D,"(i), (ii) and (iii) (1) 11","(i), (ii) and (iii)",Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q29,C,"(i), (ii), (ii) and (iv)","(i), (ii), (iii) and (iv)",Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q29,D,(ii) and (iii) only ) LP.T.0,(ii) and (iii) only,Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q30,stem/figure,OCR text without graphical relationship,Original diagram restored; existing key retained but quarantined,Source page 10; not scored
+pre-2023-q31,D,"(ii), (ii) and (iv) only","(ii), (iii) and (iv) only",Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q63,A,@) only,(i) only,Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q63,C,"(i), (ii) and (iii). only","(i), (ii) and (iii) only",Visually compared to supplied Series A scan; answer letter unchanged
+pre-2023-q96,D,(ii) and (iv) only 7 [P-T.o,(ii) and (iv) only,Visually compared to supplied Series A scan; answer letter unchanged
+pre-2022-q78,A,"(i), (i) and (ii)","(i), (ii) and (iii)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q1,C,Only (i,Only (i),Visually compared to Series D scan; answer letter unchanged
+pre-2022-q5,D,"(i), (ii), (ii) and (iv)","(i), (ii), (iii) and (iv)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q8,D,"(i), (ii), (ii) and (iv)","(i), (ii), (iii) and (iv)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q10,D,"(i, (ii) and (iii)","(i), (ii) and (iii)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q12,B,"(i), (i), (iv), (iii)","(i), (ii), (iv), (iii)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q12,C,"(ii), (i), (ii), (iv)","(ii), (i), (iii), (iv)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q12,D,"(ii), (ii), (i), (iv)","(ii), (iii), (i), (iv)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q13,A,a b c d 2 L 3 4,"a–2, b–1, c–3, d–4",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q13,B,a b cy d 1 2 4 3,"a–1, b–2, c–4, d–3",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q14,A,"(ii), (i), (iii), Gv)","(ii), (i), (iii), (iv)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q14,B,"(i), (ii), (iv), (iii) '","(i), (ii), (iv), (iii)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q14,C,"(ii), (i), (iv), (ii)","(ii), (i), (iv), (iii)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q14,D,"(i), (i), (iii), (iv)","(i), (ii), (iii), (iv)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q15,A,"(i), (ii), (ii), (iv)","(i), (ii), (iii)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q15,B,"(i), (iv), (ii), (iii)","(ii), (iii), (i)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q15,C,"(ii), (i), iv), (ii)","(ii), (i), (iii)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q15,D,"(i), (ii), (iv), Gili)","(iii), (i), (ii)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q15,stem,"Arrange the following anti-British uprisings in chronological order : (i) |Patharughat Uprising (ii) Phulaguri Uprising (iii) Rangiya Uprising Select the correct answer using the codes given below. (A), (ii), Gi (B) (ii), (iii), @ (C) (ii), (i), (iii) (D) (iii), (i), (ii) , 16. Arrange . the following external invasions of Assam in chronological order : ’ (i) Invasion of Bakhtiyar Khilji (ii) Invasion of Turbak (iii) Invasion of Mir Jumla (iv) Invasion of Sikandar Shah Select the correct answer using the codes given below.",Arrange the following anti-British uprisings in chronological order: (i) Patharughat Uprising (ii) Phulaguri Uprising (iii) Rangiya Uprising. Select the correct answer using the codes given below.,Source page 5; prior key remains quarantined pending official key review
+pre-2022-q45,B,Only (i) and (ii) Ly,Only (i) and (ii),Visually compared to Series D scan; answer letter unchanged
+pre-2022-q45,D,"(i), (i) and (iii)","(i), (ii) and (iii)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q82,A,Only (i) and (ii) ‘,Only (i) and (ii),Visually compared to Series D scan; answer letter unchanged
+pre-2022-q82,C,"Only (i), (ii) and (iv) ‘","Only (i), (ii) and (iv)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q20,A,"(i), (iv), (ii), (ii)","(i), (iv), (ii), (iii)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q20,B,"(i), (ii), (ii), (tv)","(i), (ii), (iii), (iv)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q20,C,"(i), (ii), (iv), (ui)","(i), (iii), (iv), (ii)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q20,D,"(i); (ii), (iv), (iii)","(i), (ii), (iv), (iii)",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q21,A,a b o d 4 1 2 3,"a–4, b–1, c–2, d–3",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q21,D,a b G d 3 4 1 2,"a–3, b–4, c–1, d–2",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q24,B,a b c d 2 3 ik 4,"a–2, b–3, c–1, d–4",Visually compared to Series D scan; answer letter unchanged
+pre-2022-q24,C,a b e d 3 2 4 1,"a–3, b–2, c–4, d–1",Visually compared to Series D scan; answer letter unchanged

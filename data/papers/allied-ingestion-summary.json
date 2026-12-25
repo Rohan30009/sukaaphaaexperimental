@@ -1,0 +1,298 @@
+{
+  "baseline": 9327,
+  "addedIds": [
+    "pre-home-guards-26-q42",
+    "pre-home-guards-26-q43",
+    "pre-home-guards-26-q44",
+    "pre-home-guards-26-q48",
+    "pre-home-guards-26-q49",
+    "pre-home-guards-26-q68",
+    "pre-home-guards-26-q70",
+    "pre-home-guards-26-q71",
+    "pre-home-guards-26-q87",
+    "pre-home-guards-26-q89",
+    "pre-home-guards-26-q92",
+    "pre-home-guards-26-q73",
+    "pre-home-guards-26-q75",
+    "pre-home-guards-26-q76",
+    "pre-home-guards-26-q78",
+    "pre-home-guards-26-q79",
+    "pre-home-guards-26-q80",
+    "pre-home-guards-26-q81",
+    "pre-home-guards-26-q82",
+    "pre-home-guards-26-q83"
+  ],
+  "total": 9347,
+  "newCards": [
+    "FC-GEO-M019-PYQ2026-042",
+    "FC-GEO-M015-PYQ2026-043",
+    "FC-GEO-M016-PYQ2026-044",
+    "FC-GEO-M015-PYQ2026-048",
+    "FC-SCI-M030-PYQ2026-068",
+    "FC-POL-M020-PYQ2026-070",
+    "FC-POL-M029-PYQ2026-071",
+    "FC-ECO-M015-PYQ2026-087",
+    "FC-HIS-M037-PYQ2026-092",
+    "FC-POL-M036-HG2026-073",
+    "FC-POL-M030-HG2026-078",
+    "FC-ECO-M063-HG2026-080",
+    "FC-POL-M026-HG2026-081",
+    "FC-ECO-M053-HG2026-082"
+  ],
+  "reusedCards": [
+    "FC-HIS-M001-003",
+    "FC-HIS-M002-007",
+    "FC-POL-M023-006",
+    "FC-POL-M036-011",
+    "FC-ECO-M025-003",
+    "FC-ECO-M040-004"
+  ],
+  "recallModules": [
+    "ECO-M015",
+    "ECO-M025",
+    "ECO-M040",
+    "ECO-M053",
+    "ECO-M063",
+    "GEO-M015",
+    "GEO-M016",
+    "GEO-M019",
+    "HIS-M001",
+    "HIS-M002",
+    "HIS-M037",
+    "POL-M020",
+    "POL-M023",
+    "POL-M026",
+    "POL-M029",
+    "POL-M030",
+    "POL-M036",
+    "SCI-M030"
+  ],
+  "papers": [
+    [
+      "Assistant Manager – AEGCL",
+      2023,
+      100,
+      12,
+      8,
+      0,
+      88
+    ],
+    [
+      "Assistant Manager – APDCL",
+      2023,
+      100,
+      11,
+      10,
+      0,
+      89
+    ],
+    [
+      "Assistant Manager (HR) – APDCL",
+      2023,
+      100,
+      0,
+      0,
+      0,
+      100
+    ],
+    [
+      "Assistant Manager – APGCL",
+      2023,
+      100,
+      11,
+      7,
+      0,
+      89
+    ],
+    [
+      "Cultural Development Officer",
+      2024,
+      100,
+      0,
+      0,
+      0,
+      100
+    ],
+    [
+      "Forest Ranger",
+      2025,
+      100,
+      73,
+      57,
+      0,
+      27
+    ],
+    [
+      "Excise recruitment – General Awareness, Acts & Rules",
+      2024,
+      100,
+      0,
+      0,
+      0,
+      100
+    ],
+    [
+      "Assistant Engineer – PHE",
+      2024,
+      100,
+      0,
+      0,
+      0,
+      100
+    ],
+    [
+      "Assistant Architect – PWD",
+      2025,
+      100,
+      72,
+      65,
+      0,
+      28
+    ],
+    [
+      "Assistant Director – Cottage Industries",
+      2025,
+      100,
+      23,
+      23,
+      0,
+      77
+    ],
+    [
+      "Assistant Geologist",
+      2026,
+      100,
+      100,
+      92,
+      0,
+      0
+    ],
+    [
+      "Junior Manager – AEGCL",
+      2023,
+      100,
+      28,
+      26,
+      0,
+      72
+    ],
+    [
+      "Junior Manager – APGCL",
+      2023,
+      100,
+      25,
+      25,
+      0,
+      75
+    ],
+    [
+      "Home Guards",
+      2026,
+      100,
+      23,
+      20,
+      20,
+      77
+    ],
+    [
+      "Inspector of Statistics",
+      2023,
+      100,
+      29,
+      20,
+      0,
+      71
+    ],
+    [
+      "Inspector of Schools",
+      2025,
+      100,
+      49,
+      39,
+      0,
+      51
+    ],
+    [
+      "Junior Manager – APDCL",
+      2023,
+      100,
+      19,
+      16,
+      0,
+      81
+    ],
+    [
+      "Assistant Accounts Officer – APDCL",
+      2025,
+      50,
+      47,
+      46,
+      0,
+      3
+    ],
+    [
+      "Assistant Accounts Officer – AEGCL",
+      2025,
+      50,
+      39,
+      35,
+      0,
+      11
+    ],
+    [
+      "Soil Conservation Ranger",
+      2026,
+      100,
+      66,
+      66,
+      13,
+      34
+    ],
+    [
+      "Urban Technical Officer",
+      2023,
+      100,
+      26,
+      12,
+      0,
+      74
+    ]
+  ],
+  "globalParsedBlocks": 141,
+  "strongOptionCandidates": 67,
+  "extraCanonicalReferences": 0,
+  "answerKeyPass": {
+    "papersWithOfficialProvisionalKeys": 8,
+    "officialProvisionalPositions": 750,
+    "canonicalAgreements": 128,
+    "canonicalConflicts": 10,
+    "priorMappedPositions": 577,
+    "newMappedPositions": 76,
+    "newCanonicalIds": 9,
+    "remainingUnmappedPositions": 1347,
+    "fullyVerifiedNewPapers": 0,
+    "newRecallModulesLinked": [
+      "ECO-M025",
+      "ECO-M040",
+      "ECO-M053",
+      "ECO-M063",
+      "POL-M023",
+      "POL-M026",
+      "POL-M030",
+      "POL-M036"
+    ],
+    "newConceptCards": [
+      "FC-POL-M036-HG2026-073",
+      "FC-POL-M030-HG2026-078",
+      "FC-ECO-M063-HG2026-080",
+      "FC-POL-M026-HG2026-081",
+      "FC-ECO-M053-HG2026-082"
+    ],
+    "reusedConceptCards": [
+      "FC-POL-M023-006",
+      "FC-POL-M036-011",
+      "FC-ECO-M025-003",
+      "FC-ECO-M040-004"
+    ]
+  }
+}
